@@ -69,16 +69,21 @@ function initHeroWordSlider() {
             return;
         }
 
+        const prevWord = sequence[index].word;
+        const prevFinale = sequence[index].finale;
         index = (index + 1) % sequence.length;
         const { word: nextWord, finale: nextFinale } = sequence[index];
-        word.classList.add("is-changing");
-        finale.classList.add("is-changing");
+        const wordChanged = nextWord !== prevWord;
+        const finaleChanged = nextFinale !== prevFinale;
+
+        if (wordChanged) word.classList.add("is-changing");
+        if (finaleChanged) finale.classList.add("is-changing");
         window.setTimeout(() => {
-            word.textContent = nextWord;
-            finale.textContent = nextFinale;
+            if (wordChanged) word.textContent = nextWord;
+            if (finaleChanged) finale.textContent = nextFinale;
             window.requestAnimationFrame(() => {
-                word.classList.remove("is-changing");
-                finale.classList.remove("is-changing");
+                if (wordChanged) word.classList.remove("is-changing");
+                if (finaleChanged) finale.classList.remove("is-changing");
                 scheduleNext();
             });
         }, 360);

@@ -110,12 +110,12 @@ test('home hero uses the approved rotating headline, copy, and social row', () =
   assert.match(mainCss, /background-attachment: fixed, fixed/);
   assert.match(responsiveCss, /\.banner-home::after\s*\{\s*background-attachment: scroll, scroll/);
   assert.match(mainCss, /width: min\(100%, 1340px\)/);
-  assert.match(mainCss, /min-height: calc\(100svh - 120px\)/);
+  assert.match(mainCss, /min-height: 100svh/);
   assert.match(responsiveCss, /min-height: calc\(100svh - 100px\)/);
 });
 
 test('the transparent header sticks and gains a readable translucent surface after scrolling', () => {
-  assert.match(mainCss, /\.site-header\s*\{[\s\S]*?position:\s*sticky;[\s\S]*?top:\s*0;[\s\S]*?background-color:\s*transparent/);
+  assert.match(mainCss, /\.site-header\s*\{[\s\S]*?position:\s*fixed;[\s\S]*?top:\s*0;[\s\S]*?background-color:\s*transparent/);
   assert.match(mainCss, /\.site-header\.is-scrolled\s*\{[\s\S]*?background-color:\s*rgba\(12, 12, 12, 0\.72\)[\s\S]*?backdrop-filter:\s*blur\(14px\)/);
   assert.match(navScript, /header\.classList\.toggle\("is-scrolled", window\.scrollY > 8\)/);
   assert.match(navScript, /window\.addEventListener\("scroll"[\s\S]*?\{ passive: true \}/);

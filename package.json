@@ -10,6 +10,7 @@
     "web:build": "npm --prefix apps/web run build",
     "ooda:score": "python3 tools/jeffrydev_ooda_score.py",
     "ingest": "python3 tools/jeffrydev_tree_ingest.py",
+    "cache:stats": "python3 tools/jeffrydev_dev_cache.py stats",
     "seal": "node tools/release-seal.mjs"
   },
   "dependencies": {

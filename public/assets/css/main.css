@@ -4523,8 +4523,9 @@ body {
     gap: clamp(180px, 21vw, 400px);
     align-items: center;
     justify-content: center;
+    place-items: center;
     width: min(100%, 1340px);
-    margin-inline: auto;
+    margin: auto;
 }
 
 .banner-home__hero-title {
@@ -4622,7 +4623,8 @@ body {
 
 @media (min-width: 992px) {
     .banner-home__hero-name-container {
-        margin-top: clamp(28px, 5vh, 56px);
+        margin-top: auto;
+        margin-bottom: clamp(12px, 2.5vh, 28px);
     }
 }
 

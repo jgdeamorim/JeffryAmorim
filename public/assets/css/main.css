@@ -4487,14 +4487,15 @@ body {
     }
 }
 
-/* Homepage hero — one-screen composition starting under the transparent header. */
+/* Homepage hero — replicated from reference/maxel/assets/css/main.css with centered 1500x1000 portrait. */
 .banner-home {
     min-height: 100svh;
-    background-attachment: scroll;
+    background-attachment: fixed;
     background-color: #000000;
-    background-image: none;
-    background-position: 50% 0%;
-    background-size: 70% auto;
+    background-image: url('../images/hero-jeferson.webp');
+    background-position: center 0px;
+    background-repeat: no-repeat;
+    background-size: 105% auto;
     isolation: isolate;
     overflow: hidden;
 }
@@ -4504,16 +4505,7 @@ body {
 }
 
 .banner-home::after {
-    position: absolute;
-    z-index: 0;
-    inset: 0;
-    content: "";
-    background-image: radial-gradient(ellipse 48% 70% at 50% 40%, transparent 58%, rgba(0, 0, 0, 0.96) 100%), url('../images/hero-jeferson.webp');
-    background-repeat: no-repeat;
-    background-size: 100% 100%, 70% auto;
-    background-position: center, 50% 0%;
-    background-attachment: fixed, fixed;
-    pointer-events: none;
+    content: none;
 }
 
 .banner-home__page-layout {

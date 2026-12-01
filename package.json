@@ -1,0 +1,19 @@
+{
+  "name": "jeffrydev",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --check public/assets/js/script.js && node tests/site-smoke.test.mjs",
+    "web:install": "npm --prefix apps/web install",
+    "web:dev": "npm --prefix apps/web run dev",
+    "web:build": "npm --prefix apps/web run build",
+    "ooda:score": "python3 tools/jeffrydev_ooda_score.py",
+    "ingest": "python3 tools/jeffrydev_tree_ingest.py",
+    "seal": "node tools/release-seal.mjs"
+  },
+  "dependencies": {
+    "@noble/hashes": "^2.4.0",
+    "ioredis": "^6.1.0"
+  }
+}

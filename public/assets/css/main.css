@@ -4483,8 +4483,8 @@ body {
     background-attachment: scroll;
     background-color: #080808;
     background-image: none;
-    background-position: 19% 22%;
-    background-size: 70% auto;
+    background-position: 37% 18%;
+    background-size: 49% auto;
     isolation: isolate;
     overflow: hidden;
 }
@@ -4500,8 +4500,8 @@ body {
     content: "";
     background-image: radial-gradient(ellipse 48% 70% at 50% 42%, transparent 58%, rgba(8, 8, 8, 0.96) 100%), url('../images/hero-jeferson.webp');
     background-repeat: no-repeat;
-    background-size: 100% 100%, 70% auto;
-    background-position: center, 19% 22%;
+    background-size: 100% 100%, 49% auto;
+    background-position: center, 37% 18%;
     background-attachment: fixed, fixed;
     pointer-events: none;
 }

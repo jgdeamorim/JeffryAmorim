@@ -4481,7 +4481,7 @@ body {
 .banner-home {
     min-height: 100svh;
     background-attachment: scroll;
-    background-color: #080808;
+    background-color: #000000;
     background-image: none;
     background-position: 37% 18%;
     background-size: 49% auto;
@@ -4491,6 +4491,8 @@ body {
 
 .banner-home::before {
     z-index: 1;
+    background: none;
+    background-color: transparent;
 }
 
 .banner-home::after {
@@ -4498,7 +4500,7 @@ body {
     z-index: 0;
     inset: 0;
     content: "";
-    background-image: radial-gradient(ellipse 48% 70% at 50% 42%, transparent 58%, rgba(8, 8, 8, 0.96) 100%), url('../images/hero-jeferson.webp');
+    background-image: radial-gradient(ellipse 21% 52% at 48% 45%, transparent 32%, #000000 88%), url('../images/hero-jeferson.webp');
     background-repeat: no-repeat;
     background-size: 100% 100%, 49% auto;
     background-position: center, 37% 18%;

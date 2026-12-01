@@ -4483,7 +4483,7 @@ body {
     background-attachment: scroll;
     background-color: #080808;
     background-image: none;
-    background-position: 50% 14%;
+    background-position: 19% 22%;
     background-size: 70% auto;
     isolation: isolate;
     overflow: hidden;
@@ -4501,7 +4501,7 @@ body {
     background-image: radial-gradient(ellipse 48% 70% at 50% 42%, transparent 58%, rgba(8, 8, 8, 0.96) 100%), url('../images/hero-jeferson.webp');
     background-repeat: no-repeat;
     background-size: 100% 100%, 70% auto;
-    background-position: center, 50% 14%;
+    background-position: center, 19% 22%;
     background-attachment: fixed, fixed;
     pointer-events: none;
 }
@@ -4511,7 +4511,7 @@ body {
     z-index: 2;
     min-height: 100svh;
     gap: clamp(14px, 2.2vh, 24px);
-    padding: clamp(128px, 16svh, 168px) 0 24px;
+    padding: clamp(148px, 18svh, 185px) 0 24px;
 }
 
 .banner-home__hero-heading-container {

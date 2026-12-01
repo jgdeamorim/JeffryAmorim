@@ -104,9 +104,9 @@ test('home hero uses the approved rotating headline, copy, and social row', () =
   assert.match(navScript, /prefers-reduced-motion: reduce/);
   assert.match(responsiveCss, /max-width: 767\.98px[\s\S]*?\.home-cta-social-container[\s\S]*?flex-direction: row/);
   assert.match(mainCss, /background-size: 70% auto/);
-  assert.match(mainCss, /background-position: 50% 14%/);
+  assert.match(mainCss, /background-position: 19% 22%/);
   assert.match(mainCss, /background-size: 100% 100%, 70% auto/);
-  assert.match(mainCss, /background-position: center, 50% 14%/);
+  assert.match(mainCss, /background-position: center, 19% 22%/);
   assert.match(mainCss, /background-attachment: fixed, fixed/);
   assert.match(responsiveCss, /\.banner-home::after\s*\{\s*background-attachment: scroll, scroll/);
   assert.match(mainCss, /width: min\(100%, 1340px\)/);

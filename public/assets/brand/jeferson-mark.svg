@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title">
+  <title id="title">Jeferson Amorim</title>
+  <circle cx="64" cy="64" r="61" fill="#00FFC2" />
+  <circle cx="64" cy="64" r="54" fill="none" stroke="#07110F" stroke-opacity=".14" stroke-width="1.5" />
+  <text x="64" y="91" fill="#07110F" font-family="Georgia, 'Times New Roman', serif" font-size="91" font-style="italic" font-weight="700" text-anchor="middle">J</text>
+</svg>

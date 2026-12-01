@@ -1,0 +1,128 @@
+import assert from 'node:assert/strict';
+import { access, readFile, readdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import path from 'node:path';
+import test from 'node:test';
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const site = path.join(root, 'public');
+const html = await readFile(path.join(site, 'index.html'), 'utf8');
+const mainCss = await readFile(path.join(site, 'assets/css/main.css'), 'utf8');
+const responsiveCss = await readFile(path.join(site, 'assets/css/responsive.css'), 'utf8');
+const navScript = await readFile(path.join(site, 'assets/js/script.js'), 'utf8');
+const publicEntries = await readdir(site);
+
+test('the root page uses Jeferson’s identity and intended Pages domain', () => {
+  assert.match(html, /<html lang="pt-BR">/);
+  assert.match(html, /<title>Jeferson Amorim — Web Design &amp; Desenvolvimento<\/title>/);
+  assert.match(html, /jeffryamorim\.pages\.dev\//);
+  assert.match(html, /hero-name">Jeferson Amorim/);
+  assert.match(html, /src="\.\/assets\/brand\/jeferson-amorim\.svg"/);
+  assert.match(html, /href="\.\/assets\/brand\/jeferson-mark\.svg"/);
+  assert.doesNotMatch(html, /Maxel-Logo|Maxel-Favicon/);
+});
+
+test('the reference site was copied into the Pages output as the user requested', async () => {
+  for (const page of ['about.html', 'service.html', 'service-detail.html', 'portfolio.html', 'portfolio-detail.html', 'contact.html', 'faq.html']) {
+    await access(path.join(site, page));
+  }
+  await access(path.join(site, 'assets/css/main.css'));
+  await access(path.join(site, 'assets/css/responsive.css'));
+  await access(path.join(site, 'assets/js/script.js'));
+  assert.ok(publicEntries.includes('index.html'));
+});
+
+test('personal portrait is the hero image and the accent matches the reference', async () => {
+  assert.match(mainCss, /url\('\.\.\/images\/hero-jeferson\.webp'\)/);
+  assert.match(html, /hero-jeferson\.webp/);
+  assert.match(mainCss, /--accent-color\s*:\s*#00FFC2/i);
+  await access(path.join(site, 'assets/images/hero-jeferson.webp'));
+  await access(path.join(site, 'assets/images/hero-jeferson.png'));
+  await access(path.join(site, 'assets/brand/jeferson-amorim.svg'));
+});
+
+test('local resources used by the copied HTML pages resolve from the Pages output', async () => {
+  const pages = (await readdir(site)).filter((name) => name.endsWith('.html'));
+  assert.ok(pages.length >= 15, `expected the complete reference page set; found ${pages.length}`);
+  for (const name of pages) {
+    const pagePath = path.join(site, name);
+    const source = await readFile(pagePath, 'utf8');
+    for (const [, reference] of source.matchAll(/\b(?:src|href)="((?:\.\/|\.\.\/)?assets\/[^"#?]+)"/g)) {
+      const resource = path.resolve(path.dirname(pagePath), reference);
+      assert.doesNotReject(access(resource), `missing ${reference} referenced by ${name}`);
+    }
+  }
+});
+
+test('desktop and mobile navigation use the requested Portuguese labels and destinations', async () => {
+  const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'coming-soon.html'].includes(name));
+  const servicePage = await readFile(path.join(site, 'service.html'), 'utf8');
+  const serviceIds = new Set([...servicePage.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
+  const requiredServices = ['desenvolvimento-web', 'lojas-virtuais', 'automacao-erp', 'agentes-ia', 'hiper-automacao'];
+
+  for (const name of pages) {
+    const source = await readFile(path.join(site, name), 'utf8');
+    const header = source.match(/<header[\s\S]*?<\/header>/)?.[0] ?? '';
+    assert.ok(header, `missing header in ${name}`);
+    assert.match(header, /aria-label="Navegação principal"/);
+    assert.match(header, />Sobre mim<\/a>/);
+    assert.match(header, />Cases<\/a>/);
+    assert.match(header, />Contato<\/a>/);
+    assert.match(header, />Lançar Projeto<\/span>/);
+    assert.match(header, /Testar Agentes[\s\S]*?agents-sparkles/);
+    assert.match(source, /aria-label="Navegação móvel" aria-hidden="true" inert/);
+    assert.match(source, /aria-controls="mobile-navigation" aria-expanded="false"/);
+    assert.doesNotMatch(header, />Home<\/a>/);
+    assert.doesNotMatch(header, />\s*Pages\s*</);
+    assert.doesNotMatch(header, />Start a Project/);
+    for (const id of requiredServices) {
+      assert.match(source, new RegExp(`service\\.html#${id}`), `missing service destination #${id} in ${name}`);
+    }
+  }
+  for (const id of requiredServices) assert.ok(serviceIds.has(id), `missing target #${id} in service.html`);
+  assert.match(mainCss, /\.agents-sparkles/);
+  assert.match(mainCss, /\.site-header \.navbar-nav \.nav-link[\s\S]*?min-height:\s*48px/);
+  assert.match(responsiveCss, /max-width:\s*991\.98px[\s\S]*?\.mobile-menu-layer \.sidebar/);
+  assert.match(navScript, /aria-expanded/);
+  assert.match(navScript, /event\.key === "Escape"/);
+  assert.match(navScript, /sidebar\.inert = true/);
+});
+
+test('home hero uses the approved rotating headline, copy, and social row', () => {
+  assert.match(html, /aria-label="Build Digital Futures — inteligência, adaptação, evolução e agora\."/);
+  assert.match(html, /data-hero-word aria-hidden="true">Digital</);
+  assert.match(html, /data-hero-finale aria-hidden="true">Futures</);
+  assert.match(html, /Inove\. Desenvolva\. Tenha sucesso\. Rapidamente\./);
+  assert.match(html, /Transforme suas ideias em soluções web de ponta\. Desenvolvimento Web e Automações de alto desempenho, personalizados para o seu negócio\./);
+  assert.match(html, /aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes/);
+  assert.match(html, /aria-label="Falar no WhatsApp — número de contato a definir" title="Número do WhatsApp ainda não informado">Falar no WhatsApp/);
+  for (const profile of ['Instagram', 'LinkedIn', 'Behance']) {
+    assert.match(html, new RegExp(`home-cta-social-item[\\s\\S]*?${profile}`));
+  }
+  assert.match(navScript, /word: "Intelligence", finale: "Futures", hold: 2000[\s\S]*?word: "Adaptive", finale: "Futures", hold: 2000[\s\S]*?word: "Evolution", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Now\.", hold: 5000/);
+  assert.match(navScript, /window\.setTimeout\(advance, sequence\[index\]\.hold\)/);
+  assert.match(navScript, /prefers-reduced-motion: reduce/);
+  assert.match(responsiveCss, /max-width: 767\.98px[\s\S]*?\.home-cta-social-container[\s\S]*?flex-direction: row/);
+  assert.match(mainCss, /background-size: 70% auto/);
+  assert.match(mainCss, /background-position: 17% 25%/);
+  assert.match(mainCss, /background-size: 100% 100%, 70% auto/);
+  assert.match(mainCss, /background-position: center, 17% 25%/);
+  assert.match(mainCss, /background-attachment: fixed, fixed/);
+  assert.match(responsiveCss, /\.banner-home::after\s*\{\s*background-attachment: scroll, scroll/);
+  assert.match(mainCss, /width: min\(100%, 1340px\)/);
+  assert.match(mainCss, /min-height: calc\(100svh - 120px\)/);
+  assert.match(responsiveCss, /min-height: calc\(100svh - 100px\)/);
+});
+
+test('the transparent header sticks and gains a readable translucent surface after scrolling', () => {
+  assert.match(mainCss, /\.site-header\s*\{[\s\S]*?position:\s*sticky;[\s\S]*?top:\s*0;[\s\S]*?background-color:\s*transparent/);
+  assert.match(mainCss, /\.site-header\.is-scrolled\s*\{[\s\S]*?background-color:\s*rgba\(12, 12, 12, 0\.72\)[\s\S]*?backdrop-filter:\s*blur\(14px\)/);
+  assert.match(navScript, /header\.classList\.toggle\("is-scrolled", window\.scrollY > 8\)/);
+  assert.match(navScript, /window\.addEventListener\("scroll"[\s\S]*?\{ passive: true \}/);
+});
+
+test('the imported template remains marked as a local draft pending review', async () => {
+  const readme = await readFile(path.join(root, 'README.md'), 'utf8');
+  assert.match(readme, /não uma versão pronta para publicação/i);
+  assert.match(readme, /licença.*não foi confirmada/i);
+});

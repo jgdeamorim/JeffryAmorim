@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coming Soon - Maxel - Web Development & Portfolio</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="shortcut icon" href="./assets/images/Maxel-Favicon-150x150.png" type="image/x-icon">
+</head>
+<body>
+
+    <!-- Main Section -->
+    <main>
+        <!-- Coming Soon Section -->
+        <section class="section coming-soon-section">
+            <div class="hero-container">
+                <div class="coming-soon__page-layout">
+
+                    <div class="coming-soon__header">
+                        <div class="sub-heading-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                            <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                            <span class="sub-heading">Coming Soon</span>
+                        </div>
+    
+                        <h2 class="coming-soon__heading heading-md animation-box anim-normal anim-delay-100" data-animation="fade-in">The next version of this website will deliver better design, performance, and experience. Stay tuned — it's almost ready.</h2>
+                    </div>
+
+                    <div class="coming-soon__countdown animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                        <div class="card card-countdown">
+                            <span class="card-countdown__value" id="countdown-days">365</span>
+                            <span class="card-countdown__label">Days</span>
+                        </div>
+                        <div class="card card-countdown">
+                            <span class="card-countdown__value" id="countdown-hours">00</span>
+                            <span class="card-countdown__label">Hours</span>
+                        </div>
+                        <div class="card card-countdown">
+                            <span class="card-countdown__value" id="countdown-minutes">00</span>
+                            <span class="card-countdown__label">Minutes</span>
+                        </div>
+                        <div class="card card-countdown">
+                            <span class="card-countdown__value" id="countdown-seconds">00</span>
+                            <span class="card-countdown__label">Seconds</span>
+                        </div>
+                    </div>
+
+                    <div class="coming-soon__notify animation-box anim-normal anim-delay-500" data-animation="fade-in">
+                        <h3 class="heading-xs">Get Notified When We Launch</h3>
+
+                        <div class="alert success success-message-notify hidden">
+                            <span class="check-icon"><i class="fa-solid fa-2xl fa-check"></i></span>
+                            <p>Thank you! Form submitted successfully.</p>
+                        </div>
+                        
+                        <div class="alert error error-message-notify hidden">
+                            <span class="cross-icon"><i class="fa-solid fa-2xl fa-xmark"></i></span>
+                            <p>Oops! Form submission failed. Please try again.</p>
+                        </div>
+
+                        <form action="./assets/php/form-validation.php" method="post" class="coming-soon__notify-form form" id="notify-form">
+                            <input type="email" name="email" class="coming-soon__notify-input" placeholder="Enter your email address">
+                            <button type="button" class="btn btn-accent">Notify Me</button>
+                        </form>
+                    </div>
+
+                    <div class="coming-soon__social animation-box anim-normal anim-delay-900" data-animation="fade-in">
+                        <a href="https://github.com/" class="coming-soon__social-item">
+                            <div class="coming-soon__social-icon">
+                                <i class="fa-brands fa-github"></i>
+                            </div>
+                            <span class="heading-xxs">GitHub</span>
+                        </a>
+                        <a href="https://dribbble.com/" class="coming-soon__social-item">
+                            <div class="coming-soon__social-icon">
+                                <i class="fa-brands fa-dribbble"></i>
+                            </div>
+                            <span class="heading-xxs">Dribbble</span>
+                        </a>
+                        <a href="https://linkedin.com/" class="coming-soon__social-item">
+                            <div class="coming-soon__social-icon">
+                                <i class="fa-brands fa-linkedin"></i>
+                            </div>
+                            <span class="heading-xxs">Linkedin</span>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- JavaScript Files -->
+    <script src="./assets/js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/vendor/swiper.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/form-script.js"></script>
+    <script src="./assets/js/swiper-script.js"></script>
+</body>
+</html>

@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Maxel - Web Development & Portfolio</title>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="shortcut icon" href="./assets/brand/jeferson-mark.svg" type="image/x-icon">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="navbar-container">
+            <div class="hero-container">
+                <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+                    <div class="navbar-nav-container">
+                        <div class="navbar-logo-container">
+                            <a class="navbar-brand" href="./index.html" aria-label="Jeferson Amorim — início">
+                                <img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim" class="img-fluid" width="512" height="250">
+                            </a>
+                        </div>
+                        <div class="nav-link-container">
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav mx-auto">
+                                    <li class="nav-item"><a class="nav-link" href="./about.html">Sobre mim</a></li>
+                                    <li class="nav-item dropdown">
+                                        <button class="nav-link dropdown-toggle" id="navbar-services-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="navbar-services-menu">Serviços <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                                        <ul class="dropdown-menu" id="navbar-services-menu" aria-labelledby="navbar-services-toggle">
+                                            <li><a class="dropdown-item" href="./service.html#desenvolvimento-web">Desenvolvimento Web</a></li>
+                                            <li><a class="dropdown-item" href="./service.html#lojas-virtuais">Lojas Virtuais</a></li>
+                                            <li><a class="dropdown-item" href="./service.html#automacao-erp">Automação ERP</a></li>
+                                            <li><a class="dropdown-item" href="./service.html#agentes-ia">Agentes de IA</a></li>
+                                            <li><a class="dropdown-item" href="./service.html#hiper-automacao">Hiper Automação</a></li>
+                                        </ul>
+                                    </li>
+                                    <li class="nav-item"><a class="nav-link" href="./portfolio.html">Cases</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./contact.html">Contato</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="navbar-cta-container">
+                            <div class="header-actions">
+                                <button class="agents-test-link" type="button" disabled aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes <svg class="agents-sparkles" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.1 1.1 14 5.7l4.8 1.8L14 9.3l-1.9 4.7-1.8-4.7-4.8-1.8 4.8-1.8 1.8-4.6ZM4.1 11.4l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7L3 16.3.3 15.2 3 14.1l1.1-2.7Zm12.5-.4.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7.7-1.7Z"/></svg></button>
+                                <a href="./contact.html" class="btn btn-accent-outline btn--icon project-launch-link"><span>Lançar Projeto</span><i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <button class="nav-btn" type="button" aria-controls="mobile-navigation" aria-expanded="false" aria-label="Abrir navegação"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação móvel -->
+    <aside class="mobile-menu-layer">
+        <div class="sidebar-overlay" aria-hidden="true"></div>
+        <nav class="sidebar" id="mobile-navigation" aria-label="Navegação móvel" aria-hidden="true" inert>
+            <div class="sidebar-header">
+                <a class="image-container sidebar-logo" href="./index.html" aria-label="Jeferson Amorim — início"><img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim" width="512" height="250"></a>
+                <button class="sidebar-close-btn" type="button" aria-label="Fechar navegação"><span aria-hidden="true">×</span></button>
+            </div>
+            <button class="agents-test-link mobile-agents-test" type="button" disabled aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes <svg class="agents-sparkles" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.1 1.1 14 5.7l4.8 1.8L14 9.3l-1.9 4.7-1.8-4.7-4.8-1.8 4.8-1.8 1.8-4.6ZM4.1 11.4l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7L3 16.3.3 15.2 3 14.1l1.1-2.7Zm12.5-.4.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7.7-1.7Z"/></svg></button>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="./about.html" class="sidebar-link">Sobre mim</a></li>
+                <li class="sidebar-dropdown">
+                    <button class="sidebar-dropdown-trigger" type="button" aria-expanded="false" aria-controls="mobile-services-menu">Serviços <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                    <ul class="sidebar-dropdown-menu" id="mobile-services-menu">
+                        <li><a href="./service.html#desenvolvimento-web">Desenvolvimento Web</a></li>
+                        <li><a href="./service.html#lojas-virtuais">Lojas Virtuais</a></li>
+                        <li><a href="./service.html#automacao-erp">Automação ERP</a></li>
+                        <li><a href="./service.html#agentes-ia">Agentes de IA</a></li>
+                        <li><a href="./service.html#hiper-automacao">Hiper Automação</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-item"><a href="./portfolio.html" class="sidebar-link">Cases</a></li>
+                <li class="sidebar-item"><a href="./contact.html" class="sidebar-link">Contato</a></li>
+            </ul>
+            <a href="./contact.html" class="btn btn-accent-outline mobile-project-cta">Lançar Projeto <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <main>
+        <!-- Banner Inner Page Section -->
+        <section class="section banner-inner-page">
+            <div class="hero-container">
+                <div class="banner-inner__page-layout">
+                    <div class="banner-inner__page-title">
+                        <div class="sub-heading-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                            <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                            <span class="sub-heading">Selected Works</span>
+                        </div>
+                        <h1 class="animation-box anim-normal anim-delay-100" data-animation="fade-in">Recent Client Projects</h1>
+                    </div>
+                    <div class="banner-inner__page-breadcrumb animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                        <nav class="breadcrumb">
+                            <a href="./index.html" class="home-link">Home</a>
+                            <span class="separator">/</span>
+                            <a href="./portfolio.html">Project</a>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="section pt-0">
+            <div class="hero-container">
+                <div class="portfolio__page-layout">
+                    <div class="row row-cols-md-2 row-cols-1 grid-gap-2">
+                        <div class="col col-md-4">
+                            <div class="sub-heading-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                                <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                                <span class="sub-heading">Selected Projects</span>
+                            </div>
+                        </div>
+                        <div class="col col-md-8">
+                            <div class="portfolio-heading-container">
+                                <div class="portfolio-section-title animation-box anim-normal anim-delay-100" data-animation="fade-in">
+                                    <h2>Crafting Scalable Digital Products That Perform</h2>
+                                </div>
+                                <div class="portfolio-section-description animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                                    <p>Each project reflects a strategic approach to problem solving and user experience. I focus on building fast, scalable, and visually refined web solutions.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="portfolio-content-list-grid">
+
+                        <div class="portfolio-content animation-box anim-normal anim-delay-400" data-animation="fade-in">
+                            <div class="portfolio-content-image corporate-bussiness">
+                                <div class="portfolio-cta-container">
+                                    <h3 class="heading-xxs">Web Development</h3>
+                                    <a href="./portfolio-detail.html" class="portfolio-cta-icon">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-content-detail">
+                                <h4>
+                                    <a href="./portfolio-detail.html" class="portfolio-title">Corporate Business Website</a>
+                                </h4>
+
+                                <div class="d-flex flex-row align-items-center justify-content-center justify-content-md-end flex-gap-2">
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Corporate</span>
+                                    </div>
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Responsive</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content animation-box anim-normal anim-delay-500" data-animation="fade-in">
+                            <div class="portfolio-content-image saas-product">
+                                <div class="portfolio-cta-container">
+                                    <h3 class="heading-xxs">UI UX</h3>
+                                    <a href="./portfolio-detail.html" class="portfolio-cta-icon">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-content-detail">
+                                <h4>
+                                    <a href="./portfolio-detail.html" class="portfolio-title">SaaS Product Dashboard</a>
+                                </h4>
+
+                                <div class="d-flex flex-row align-items-center justify-content-center justify-content-md-end flex-gap-2">
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Saas</span>
+                                    </div>
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Interface</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content animation-box anim-normal anim-delay-600" data-animation="fade-in">
+                            <div class="portfolio-content-image landing-page">
+                                <div class="portfolio-cta-container">
+                                    <h3 class="heading-xxs">UI UX</h3>
+                                    <a href="./portfolio-detail.html" class="portfolio-cta-icon">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-content-detail">
+                                <h4>
+                                    <a href="./portfolio-detail.html" class="portfolio-title">Startup Landing Page</a>
+                                </h4>
+
+                                <div class="d-flex flex-row align-items-center justify-content-center justify-content-md-end flex-gap-2">
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Startup</span>
+                                    </div>
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Conversion</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="portfolio-content animation-box anim-normal anim-delay-700" data-animation="fade-in">
+                            <div class="portfolio-content-image ecommerce-platform">
+                                <div class="portfolio-cta-container">
+                                    <h3 class="heading-xxs">Web Development</h3>
+                                    <a href="./portfolio-detail.html" class="portfolio-cta-icon">
+                                        <i class="fa-solid fa-arrow-right"></i>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="portfolio-content-detail">
+                                <h4>
+                                    <a href="./portfolio-detail.html" class="portfolio-title">E-Commerce Platform Build</a>
+                                </h4>
+
+                                <div class="d-flex flex-row align-items-center justify-content-center justify-content-md-end flex-gap-2">
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Ecommerce</span>
+                                    </div>
+                                    <div class="portfolio-tag">
+                                        <span class="portfolio-tag-title">Scalable</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                    <p class="portfolio-section-cta">Have a project in mind? <a href="./contact.html" class="portfolio-section-cta-highlight">Let's Work Together</a></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact CTA Section -->
+        <section class="section contact-cta-banner">
+            <div class="hero-container">
+                <div class="contact-cta__page-layout">
+                    <div class="card card-cta-rating">
+                        <div class="cta-rating-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                            <i class="fa-solid fa-star cta-rating"></i>
+                            <i class="fa-solid fa-star cta-rating"></i>
+                            <i class="fa-solid fa-star cta-rating"></i>
+                            <i class="fa-solid fa-star cta-rating"></i>
+                            <i class="fa-solid fa-star cta-rating"></i>
+                        </div>
+
+                        <span class="cta-rating-text animation-box anim-normal anim-delay-0 counter" data-animation="fade-in" data-count="4.8">0</span>
+
+                        <h4 class="primary-accent animation-box anim-normal anim-delay-0" data-animation="fade-in">Trusted Feedback From Real Clients</h4>
+                    </div>
+                    <div class="contact-cta__content-container">
+                        <div class="contact-cta__content-heading-container">
+                            <div class="sub-heading-container">
+                                <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                                <span class="sub-heading">Let's Work Together</span>
+                            </div>
+                            <h2>Ready to Build Your Next Digital Project</h2>
+                            <div>
+                                <a href="./contact.html" class="btn btn-accent-outline">Start a Project</a>
+                            </div>
+                        </div>
+                        <div class="contact-cta-description animation-box anim-normal anim-delay-300" data-animation="fade-in">
+                            <p>Have an idea or a project in mind? Let's turn your vision into a high-performing digital solution. I'm open to collaborations, startups, and long-term partnerships.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonial Section -->
+        <section class="section testimonial-banner">
+            <div class="hero-container">
+                <div class="d-flex flex-column flex-gap-3">
+                    <div class="row row-cols-lg-2 row-cols-1 grid-gap-3">
+                        <div class="col">
+                            <div class="d-flex flex-column flex-md-row flex-lg-column flex-gap-4 flex-gap-md-2 flex-gap-lg-4">
+                                <div class="testimonial-title-container">
+                                    <div class="sub-heading-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                                        <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                                        <span class="sub-heading">Client Feedback Highlight</span>
+                                    </div>
+                                    <h2 class="animation-box anim-normal anim-delay-100" data-animation="fade-in">Client Feedback & Experiences</h2>
+                                </div>
+                                <div class="testimonial__trust-badge animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                                    <div class="testimonial__trust-avatars">
+                                        <img src="./assets/images/composite-collage-of-people-expressing-positive-em-JJYFLK3.jpg" alt="About avatar" class="testimonial-image-avatar">
+                                        <img src="./assets/images/Photo-13.jpg" alt="About avatar" class="testimonial-image-avatar">
+                                        <img src="./assets/images/Photo-12.jpg" alt="About avatar" class="testimonial-image-avatar">
+                                        <div class="testimonial-image-avatar-plus-icon">
+                                            <i class="fa-solid fa-plus"></i>
+                                        </div>
+                                    </div>
+                                    <h3 class="heading-xs">12k+ people trust us</h3>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col">
+                            <div class="overflow-hidden animation-box anim-normal anim-delay-300" data-animation="fade-in">
+                                <div class="swiper swiper-testimonial">
+                                    <div class="swiper-wrapper">
+                                        <div class="swiper-slide">
+                                            <div class="card card-testimonial">
+                                                <p class="testimonial-quote">
+                                                    "Working with Maxel was a great experience from start to finish.
+                                                    The project was delivered on time with excellent attention to detail.
+                                                    Communication was clear, professional, and very responsive."
+                                                </p>
+                                                <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
+                                                    <div class="d-flex flex-row align-items-center flex-gap-2">
+                                                        <div class="image-container testimonial-image">
+                                                            <img src="./assets/images/composite-collage-of-people-expressing-positive-em-JJYFLK3.jpg" alt="Testimonial Image">
+                                                        </div>
+    
+                                                        <div class="d-flex flex-column flex-gap-1">
+                                                            <span class="testimonial-name">Daniel Roberts</span>
+                                                            <span class="testimonial-designation">Startup Founder</span>
+                                                        </div>
+                                                    </div>
+    
+                                                    <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="card card-testimonial">
+                                                <p class="testimonial-quote">
+                                                    “Maxel understood our requirements quickly and translated them into a clean solution. 
+                                                    The website performance and structure exceeded our expectations. 
+                                                    Highly reliable and easy to collaborate with.”
+                                                </p>
+                                                <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
+                                                    <div class="d-flex flex-row align-items-center flex-gap-2">
+                                                        <div class="image-container testimonial-image">
+                                                            <img src="./assets/images/Photo-13.jpg" alt="Testimonial Image">
+                                                        </div>
+    
+                                                        <div class="d-flex flex-column flex-gap-1">
+                                                            <span class="testimonial-name">Sarah Mitchell</span>
+                                                            <span class="testimonial-designation">Marketing Manager</span>
+                                                        </div>
+                                                    </div>
+    
+                                                    <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <div class="card card-testimonial">
+                                                <p class="testimonial-quote">
+                                                    “The development process was smooth and well-organized throughout the project. 
+                                                    Maxel delivered a modern, scalable website that fits our business needs. 
+                                                    I would confidently recommend his services.”
+                                                </p>
+                                                <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
+                                                    <div class="d-flex flex-row align-items-center flex-gap-2">
+                                                        <div class="image-container testimonial-image">
+                                                            <img src="./assets/images/Photo-12.jpg" alt="Testimonial Image">
+                                                        </div>
+    
+                                                        <div class="d-flex flex-column flex-gap-1">
+                                                            <span class="testimonial-name">Kevin Turner</span>
+                                                            <span class="testimonial-designation">Business Owner</span>
+                                                        </div>
+                                                    </div>
+    
+                                                    <i class="fa-solid fa-quote-right testimonial-quote-icon"></i>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-contend-divider"></div>
+
+                    <div class="overflow-hidden animation-box anim-normal anim-delay-400" data-animation="fade-in">
+                        <div class="swiper swiper-partner">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-1.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-2.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-3.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-4.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-5.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-6.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-7.png" alt="Partner Image" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/Client-8.png" alt="Partner Image" class="partner-img">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer>
+        <div class="footer-section">
+            
+            <div class="footer-container">
+            
+                <div class="footer__main">
+                    <div class="hero-container">
+                        <div class="footer__main-container">
+                            
+                            <!-- Footer Brand -->
+                            <div class="footer__brand">
+                                <a href="#" class="footer__logo">
+                                    <div class="image-container footer__logo-image">
+                                        <img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim">
+                                    </div>
+                                </a>
+                                <h4 class="footer__tagline">Crafting high performance Your websites & digital products</h4>
+                    
+                                <div class="footer__divider"></div>
+                    
+                                <div class="footer__contact-group">
+                                    <div class="footer__contact-col">
+                                        <h5 class="footer__contact-heading">Contact Us</h5>
+                                        <p class="footer__contact-value">+1 (800) 234-5678</p>
+                                        <h5 class="footer__contact-heading">Email</h5>
+                                        <p class="footer__contact-value">hello@maxelstudio.com</p>
+                                    </div>
+                                    <div class="footer__contact-col">
+                                        <h5 class="footer__contact-heading">Office</h5>
+                                        <p class="footer__contact-value">123 MaXel Agency Bulevard., Los Angeles, CA 90210</p>
+                                    </div>
+                                </div>
+                            </div>
+                    
+                            <!-- Footer Nav -->
+                            <div class="footer__nav">
+                                <div class="footer__nav-group">
+                                    <h4 class="footer__nav-heading">Quick Links</h4>
+                                    <div class="footer__divider"></div>
+                                    <ul class="footer__nav-list">
+                                        <li>
+                                            <a href="./index.html" class="footer__nav-link">Home</a>
+                                        </li>
+                                        <li>
+                                            <a href="./about.html" class="footer__nav-link">About</a>
+                                        </li>
+                                        <li>
+                                            <a href="./service.html" class="footer__nav-link">Services</a>
+                                        </li>
+                                        <li>
+                                            <a href="./career.html" class="footer__nav-link">Works</a>
+                                        </li>
+                                        <li>
+                                            <a href="./blog.html" class="footer__nav-link">Insight</a>
+                                        </li>
+                                        <li>
+                                            <a href="./pricing.html" class="footer__nav-link">Pricing</a>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                    
+                            <!-- Footer Newsletter & Social -->
+                            <div class="footer__newsletter">
+                                <h4 class="footer__newsletter-heading">Subscribe to our newsletter for the latest updates</h4>
+
+                                <div class="alert success success-message-newsletter hidden">
+                                    <span class="check-icon"><i class="fa-solid fa-2xl fa-check"></i></span>
+                                    <p>Thank you! Form submitted successfully.</p>
+                                </div>
+                                
+                                <div class="alert error error-message-newsletter hidden">
+                                    <span class="cross-icon"><i class="fa-solid fa-2xl fa-xmark"></i></span>
+                                    <p>Oops! Form submission failed. Please try again.</p>
+                                </div>
+                    
+                                <form action="./assets/php/form-validation.php" id="newsletter-form" class="form newsletter-form">
+                                    <input type="email" name="newsletter" id="newsletter" class="footer__newsletter-input" placeholder="hello@maxelstudio.com">
+                                    <button type="button" class="btn btn-accent">Subscribe Now</button>
+                                </form>
+                    
+                                <div class="footer__social">
+                                    <h5 class="footer__social-label">Social Icon</h5>
+                                    <div class="footer__social-icons">
+                                        <a href="https://linkedin.com/" class="footer__social-icon">
+                                            <i class="fa-brands fa-linkedin"></i>
+                                        </a>
+                                        <a href="https://github.com/" class="footer__social-icon">
+                                            <i class="fa-brands fa-github"></i>
+                                        </a>
+                                        <a href="https://dribbble.com/" class="footer__social-icon">
+                                            <i class="fa-brands fa-dribbble"></i>
+                                        </a>
+                                        <a href="https://x.com/" class="footer__social-icon">
+                                            <i class="fa-brands fa-x-twitter"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+            
+                        </div>
+                    </div>
+            
+            
+                </div>
+            
+                <!-- Highlight Text -->
+                <div class="footer__highlight-text-container">
+                    <span class="footer__highlight-text footer__highlight-text--outline">Work</span>
+                    <span class="footer__highlight-text footer__highlight-text--solid">Together</span>
+                </div>
+            
+            </div>
+            
+            <!-- Copyright -->
+            <div class="footer__copyright-container">
+                <p class="footer__copyright">Fox Creation © 2025 MaXel. All rights reserved.</p>
+                <div class="footer__legal">
+                    <a href="#" class="footer__legal-link">Privacy Policy</a>
+                    <a href="#" class="footer__legal-link">Terms & Conditions</a>
+                </div>
+            </div>
+
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="./assets/js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/vendor/swiper.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/form-script.js"></script>
+    <script src="./assets/js/swiper-script.js"></script>
+</body>
+</html>

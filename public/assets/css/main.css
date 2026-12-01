@@ -4304,6 +4304,7 @@ body {
 
 .site-header .navbar-nav-container {
     display: grid;
+    width: 100%;
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
     gap: clamp(12px, 1.5vw, 24px);

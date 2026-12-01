@@ -1,40 +1,25 @@
-import { Code2, Layers, Terminal } from 'lucide-react'
+import { domAnimation, LazyMotion, MotionConfig } from 'motion/react'
+import { HeroSection } from '@/components/HeroSection'
+import { SiteHeader } from '@/components/SiteHeader'
 
 export default function App() {
   return (
-    <main className="min-h-screen flex items-center justify-center px-6 py-16">
-      <section className="max-w-2xl w-full space-y-6 border border-neutral-800 bg-neutral-900/60 rounded-2xl p-8">
-        <div className="inline-flex items-center gap-2 text-xs font-mono uppercase tracking-widest text-accent">
-          <Terminal className="w-4 h-4" />
-          <span>jeffryamorim.pages.dev</span>
+    <MotionConfig reducedMotion="user">
+      <LazyMotion features={domAnimation} strict>
+        <div className="min-h-screen bg-surface text-neutral-100">
+          <SiteHeader />
+          <main>
+            <HeroSection />
+            <section id="sobre" className="mx-auto max-w-[1340px] px-5 py-20 border-t border-white/10">
+              <p className="text-xs font-mono uppercase tracking-widest text-accent">Em preparação — Fase 3</p>
+              <h2 className="mt-2 text-2xl font-semibold text-white">Seções autorais em migração gradual</h2>
+              <p className="mt-2 max-w-2xl text-sm text-neutral-400">
+                Base React 19.3 + Vite 8.4 + Tailwind CSS v4 + shadcn/ui + Motion validada conforme ADR-0002.
+              </p>
+            </section>
+          </main>
         </div>
-
-        <h1 className="text-3xl sm:text-4xl font-semibold tracking-tight text-white">
-          Jeferson Amorim
-        </h1>
-
-        <p className="text-neutral-300 leading-relaxed">
-          Base moderna React 19.3 + Vite 8.4 + Tailwind CSS 4.3 preparada para evolução gradual, mantendo{' '}
-          <code className="text-accent">public/</code> como saída estática atual.
-        </p>
-
-        <div className="grid sm:grid-cols-2 gap-4 pt-2">
-          <div className="rounded-xl border border-neutral-800 bg-neutral-950/60 p-4 space-y-1">
-            <div className="flex items-center gap-2 text-sm font-medium text-white">
-              <Code2 className="w-4 h-4 text-accent" />
-              <span>Stack Latest</span>
-            </div>
-            <p className="text-xs text-neutral-400">React 19.3, TypeScript, Vite 8.4 e Tailwind CSS v4.</p>
-          </div>
-          <div className="rounded-xl border border-neutral-800 bg-neutral-950/60 p-4 space-y-1">
-            <div className="flex items-center gap-2 text-sm font-medium text-white">
-              <Layers className="w-4 h-4 text-accent" />
-              <span>Governança BLAKE3</span>
-            </div>
-            <p className="text-xs text-neutral-400">OODA-BOA, TensorURN e selo determinístico em Redis/Qdrant.</p>
-          </div>
-        </div>
-      </section>
-    </main>
+      </LazyMotion>
+    </MotionConfig>
   )
 }

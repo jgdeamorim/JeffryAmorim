@@ -4292,6 +4292,12 @@ body {
     padding-block: 16px;
 }
 
+.site-header .hero-container {
+    width: 100%;
+    max-width: 100%;
+    padding-inline: clamp(20px, 3vw, 48px);
+}
+
 .site-header .navbar-nav-container {
     display: grid;
     grid-template-columns: minmax(150px, 1fr) minmax(360px, 2.2fr) minmax(300px, 1.3fr);

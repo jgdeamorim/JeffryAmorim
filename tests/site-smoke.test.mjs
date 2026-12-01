@@ -94,8 +94,7 @@ test('home hero uses the approved rotating headline, copy, and social row', () =
   assert.match(html, /data-hero-finale aria-hidden="true">Futures</);
   assert.match(html, /Inove\. Desenvolva\. Tenha sucesso\. Rapidamente\./);
   assert.match(html, /Transforme suas ideias em soluções web de ponta\. Desenvolvimento Web e Automações de alto desempenho, personalizados para o seu negócio\./);
-  assert.match(html, /aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes/);
-  assert.match(html, /aria-label="Falar no WhatsApp — número de contato a definir" title="Número do WhatsApp ainda não informado">Falar no WhatsApp/);
+  assert.match(html, /aria-label="Agendar Call — contato a definir" title="Contato ainda não informado">Agendar Call/);
   for (const profile of ['Instagram', 'LinkedIn', 'Behance']) {
     assert.match(html, new RegExp(`home-cta-social-item[\\s\\S]*?${profile}`));
   }

@@ -4496,7 +4496,7 @@ body {
     background-image: url('../images/hero-jeferson.webp');
     background-position: center 0px;
     background-repeat: no-repeat;
-    background-size: 94.5% auto;
+    background-size: 80.3% auto;
     isolation: isolate;
     overflow: hidden;
 }
@@ -4520,7 +4520,7 @@ body {
 .banner-home__hero-heading-container {
     display: grid;
     grid-template-columns: minmax(0, 1fr) minmax(320px, 1fr);
-    gap: clamp(170px, 25.6vw, 482px);
+    gap: clamp(162px, 24.3vw, 458px);
     align-items: center;
     justify-content: center;
     place-items: center;

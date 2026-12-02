@@ -2509,7 +2509,7 @@ ul{
 .work-process__heading-container{
     width: 28%;
     height: 100%;
-    top: 110px;
+    top: 132px;
     position: sticky;
     display: flex;
     flex-direction: column;
@@ -2641,7 +2641,7 @@ ul{
     display: flex;
     flex-direction: column;
     gap: 20px;
-    top: 110px;
+    top: 132px;
     position: sticky;
 }
 
@@ -3903,7 +3903,7 @@ ul{
 .single-post__sidebar{
     width: 30%;
     height: 100%;
-    top: 110px;
+    top: 132px;
     position: sticky;
     display: flex;
     flex-direction: column;

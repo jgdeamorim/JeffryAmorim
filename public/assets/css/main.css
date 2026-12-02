@@ -5094,3 +5094,32 @@ body {
         transform: none !important;
     }
 }
+
+/* Platform Tech Stack SVG Logos (.swiper-partner) */
+.partner-logo-svg {
+    width: 100%;
+    max-width: 160px;
+    height: 40px;
+    display: block;
+    margin: 0 auto;
+    opacity: 0.72;
+    transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.partner-logo-svg text {
+    fill: #d4d4d4;
+    font-family: var(--font-family-heading);
+    font-size: 18px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    transition: fill 220ms ease;
+}
+
+.partner-logo-svg:hover {
+    opacity: 1;
+    transform: translateY(-1px);
+}
+
+.partner-logo-svg:hover text {
+    fill: var(--accent-color);
+}

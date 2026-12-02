@@ -2227,6 +2227,8 @@ ul{
     text-align: start;
     position: relative;
     z-index: 1;
+    padding-left: 52px;
+    padding-top: 6px;
 }
 
 .about-founder-title{
@@ -2246,22 +2248,24 @@ ul{
 .about-content__checklist-container{
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items: flex-start;
     text-align: start;
-    gap: 20px;
+    gap: 14px;
 }
 
 .about-content-checklist{
-    font-size: 32px;
+    font-size: 24px;
+    flex-shrink: 0;
+    margin-top: 2px;
     color: var(--accent-color);
 }
 
 .about-media-quote-icon{
     position: absolute;
-    top: -12px;
-    left: -12px;
-    width: 50px;
-    min-height: 50px;
+    top: 0;
+    left: 0;
+    width: 40px;
+    min-height: 40px;
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -2269,8 +2273,8 @@ ul{
     background-color: var(--accent-color);
     color: var(--secondary);
     border-radius: 50%;
-    font-size: 24px;
-    transform: rotateZ(-20deg);
+    font-size: 18px;
+    transform: rotateZ(-12deg);
 }
 
 .about-image-avatar-plus-icon{

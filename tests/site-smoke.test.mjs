@@ -23,7 +23,7 @@ test('the root page uses Jeferson’s identity and intended Pages domain', () =>
 });
 
 test('the reference site was copied into the Pages output as the user requested', async () => {
-  for (const page of ['about.html', 'service.html', 'service-detail.html', 'portfolio.html', 'portfolio-detail.html', 'contact.html', 'faq.html']) {
+  for (const page of ['sobre.html', 'servicos.html', 'servico-detalhe.html', 'cases.html', 'case-detalhe.html', 'contato.html', 'perguntas-frequentes.html']) {
     await access(path.join(site, page));
   }
   await access(path.join(site, 'assets/css/main.css'));
@@ -55,8 +55,8 @@ test('local resources used by the copied HTML pages resolve from the Pages outpu
 });
 
 test('desktop and mobile navigation use the requested Portuguese labels and destinations', async () => {
-  const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'coming-soon.html'].includes(name));
-  const servicePage = await readFile(path.join(site, 'service.html'), 'utf8');
+  const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'em-breve.html'].includes(name));
+  const servicePage = await readFile(path.join(site, 'servicos.html'), 'utf8');
   const serviceIds = new Set([...servicePage.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
   const requiredServices = ['desenvolvimento-web', 'lojas-virtuais', 'automacao-erp', 'agentes-ia', 'hiper-automacao'];
 
@@ -76,7 +76,7 @@ test('desktop and mobile navigation use the requested Portuguese labels and dest
     assert.doesNotMatch(header, />\s*Pages\s*</);
     assert.doesNotMatch(header, />Start a Project/);
     for (const id of requiredServices) {
-      assert.match(source, new RegExp(`service\\.html#${id}`), `missing service destination #${id} in ${name}`);
+      assert.match(source, new RegExp(`servicos\\.html#${id}`), `missing service destination #${id} in ${name}`);
     }
   }
   for (const id of requiredServices) assert.ok(serviceIds.has(id), `missing target #${id} in service.html`);

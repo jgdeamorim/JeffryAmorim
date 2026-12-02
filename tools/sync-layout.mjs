@@ -19,7 +19,7 @@ const canonicalHeader = headerMatch[0]
 const canonicalFooter = footerMatch[0]
 
 // Extract canonical shared sections by data-section attribute
-const sharedSectionNames = ['expertise', 'stats', 'contact-cta', 'testimonials']
+const sharedSectionNames = ['expertise', 'stats', 'about', 'contact-cta', 'testimonials']
 const canonicalSections = {}
 for (const name of sharedSectionNames) {
   const re = new RegExp(`<section[^>]*data-section="${name}"[^>]*>[\\s\\S]*?<\\/section>`)
@@ -28,7 +28,7 @@ for (const name of sharedSectionNames) {
 }
 
 const htmlFiles = readdirSync(PUBLIC_DIR)
-  .filter((f) => f.endsWith('.html') && f !== 'index.html' && f !== '404.html' && f !== 'coming-soon.html')
+  .filter((f) => f.endsWith('.html') && f !== 'index.html' && f !== '404.html' && f !== 'em-breve.html')
   .sort()
 
 let updated = 0

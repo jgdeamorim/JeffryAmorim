@@ -5164,12 +5164,74 @@ body {
     color: var(--accent-color);
 }
 
+.blog-search-box {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex: 1 1 280px;
+    max-width: 380px;
+    min-width: 240px;
+}
+
+.blog-search-icon {
+    position: absolute;
+    left: 16px;
+    color: #8f969e;
+    font-size: 14px;
+    pointer-events: none;
+    transition: color 180ms ease;
+}
+
+.blog-search-input {
+    width: 100%;
+    padding: 10px 16px 10px 42px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.04);
+    color: #f3f5f7;
+    font-size: 14px;
+    line-height: 1.4;
+    outline: none;
+    transition: border-color 180ms ease, background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.blog-search-input::placeholder {
+    color: #8f969e;
+}
+
+.blog-search-input:hover {
+    border-color: rgba(255, 255, 255, 0.24);
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.blog-search-input:focus {
+    border-color: var(--accent-color);
+    background: rgba(255, 255, 255, 0.06);
+    box-shadow: 0 0 0 3px rgba(0, 255, 194, 0.14);
+}
+
+.blog-search-box:focus-within .blog-search-icon {
+    color: var(--accent-color);
+}
+
+.blog-search-input::-webkit-search-cancel-button {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 14px;
+    width: 14px;
+    cursor: pointer;
+    background: linear-gradient(45deg, transparent 43%, #8f969e 43%, #8f969e 57%, transparent 57%),
+                linear-gradient(-45deg, transparent 43%, #8f969e 43%, #8f969e 57%, transparent 57%);
+}
+
 .blog-pill-badge {
     display: inline-block;
     padding: 5px 11px;
     border-radius: 999px;
-    background: rgba(0, 255, 194, 0.14);
-    border: 1px solid rgba(0, 255, 194, 0.35);
+    background: rgba(15, 18, 22, 0.78);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    border: 1px solid rgba(0, 255, 194, 0.42);
     color: var(--accent-color);
     font-size: 11px;
     font-weight: 600;

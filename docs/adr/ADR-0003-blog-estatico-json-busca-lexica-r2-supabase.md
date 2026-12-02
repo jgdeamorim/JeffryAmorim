@@ -19,11 +19,12 @@ As páginas `public/artigos.html` e `public/artigo.html` são atualmente HTMLs e
 1. **Fase 1 — JSON Estático + Busca Léxica Client-Side ($0):**
    - Fonte única em `public/data/artigos.json` (`slug`, `title`, `excerpt`, `content`, `category`, `tags`, `cover_image`, `published_at`, `status`, `og_image`).
    - Busca léxica em JS puro normalizando acentos (NFD) e pontuando título, tags e resumo.
-2. **Fase 2 — Cloudflare R2 (`jeffreydev`) + D1 FTS5:**
-   - Capas e imagens `og:image` servidas via bucket R2 `jeffreydev` (Pages Functions com binding `BUCKET: R2Bucket`).
-   - Busca full-text no Edge com SQLite FTS5 (`tokenize='unicode61 remove_diacritics 2'`).
-3. **Fase 3 — Supabase (Postgres + Auth + RLS) + Compartilhamento Social:**
-   - Tabela `public.posts` espelhando o schema do JSON com RLS (`status = 'published'` público; escrita autenticada) e geração de `BlogPosting` JSON-LD + Open Graph para LinkedIn, WhatsApp e X.
+2. **Fase 2 — Cloudflare R2 (`jeffreydev`):**
+   - Capas e imagens `og:image` servidas via bucket R2 `jeffreydev` (Pages Functions com binding `BUCKET: R2Bucket`, egress $0).
+3. **Fase 3 — Banco de Dados (Escolha Única: Supabase OU Cloudflare D1, sem redundância):**
+   - **Caminho A (CMS/Auth pronto — Recomendado se quiser painel):** **Supabase** (`public.posts` com RLS, Auth e Postgres FTS `tsvector` + `GIN`), mantendo imagens no R2.
+   - **Caminho B (100% Cloudflare Edge):** **Cloudflare D1** (`FTS5` com `tokenize='unicode61 remove_diacritics 2'`), sem depender de banco externo.
+   - Em ambos os caminhos: geração de `BlogPosting` JSON-LD + Open Graph para compartilhamento em redes sociais.
 
 ---
 

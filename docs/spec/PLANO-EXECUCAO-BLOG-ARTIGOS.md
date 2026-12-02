@@ -9,10 +9,11 @@
 2. Criar `public/assets/js/blog-engine.js` com normalização NFD (sem acentos), busca léxica por título/categoria/tags e renderização dinâmica em `public/artigos.html` e `public/artigo.html?slug=...`.
 3. Validar `npm run test` e inspeção visual em `http://127.0.0.1:8000/artigos.html`.
 
-## Fase 2 — Cloudflare R2 (`jeffreydev`) + D1 FTS5
-1. Criar/validar bucket `jeffreydev` no Cloudflare R2 e Pages Function `functions/media/[[path]].ts`.
-2. Configurar tabela `posts_fts` no Cloudflare D1 (`FTS5` com `remove_diacritics 2`).
+## Fase 2 — Cloudflare R2 (`jeffreydev`)
+1. Criar/validar bucket `jeffreydev` no Cloudflare R2 e Pages Function `functions/media/[[path]].ts` para capas e `og:image`.
 
-## Fase 3 — Supabase + Compartilhamento Social
-1. Provisionar tabela `public.posts` no Supabase com políticas RLS (`published` público; escrita autenticada).
+## Fase 3 — Banco (Supabase OU D1) + Compartilhamento Social
+1. Escolher **apenas um** banco de evolução (sem redundância):
+   - **Supabase:** tabela `public.posts` com RLS (`published` público; escrita autenticada) + Postgres FTS (`tsvector` + `GIN`); **ou**
+   - **Cloudflare D1:** tabela `posts_fts` (`FTS5` com `remove_diacritics 2`).
 2. Injetar Open Graph (`og:title`, `og:description`, `og:image`) e `BlogPosting` JSON-LD + webhook para redes sociais.

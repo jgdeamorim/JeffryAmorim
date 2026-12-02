@@ -67,7 +67,7 @@ test('desktop and mobile navigation use the requested Portuguese labels and dest
     assert.match(header, /aria-label="Navegação principal"/);
     assert.match(header, />Sobre mim<\/a>/);
     assert.match(header, />Cases<\/a>/);
-    assert.match(header, />Contato<\/a>/);
+    assert.match(header, />Artigos<\/a>/);
     assert.match(header, />Lançar Projeto<\/span>/);
     assert.match(header, /Testar Agentes[\s\S]*?agents-sparkles/);
     assert.match(source, /aria-label="Navegação móvel" aria-hidden="true" inert/);

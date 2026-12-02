@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "arquitetura-edge-cloudflare-pages-seo-geo",
+    "title": "Arquitetura Edge com Cloudflare Pages, SEO e JSON-LD na Prática",
+    "excerpt": "Como estruturar landing pages ultrarrápidas na Cloudflare Edge com dados estruturados JSON-LD e alta taxa de conversão.",
+    "content": [
+      "Sites institucionais e landing pages modernos precisam carregar em menos de 1 segundo e entregar semântica clara para buscadores e motores de IA.",
+      "Ao combinar HTML estático enxuto, Cloudflare Pages e blocos JSON-LD bem definidos, reduzimos o custo de infraestrutura a zero mantendo máxima disponibilidade global.",
+      "No case BBQ do Carioca (bbqcarioca.work), essa base sustentou a landing page, o portal de membros e a indexação regional na Flórida."
+    ],
+    "category": "Web & Conversão",
+    "tags": ["Cloudflare Pages", "SEO", "GEO", "JSON-LD", "Performance"],
+    "cover_image": "./assets/images/young-black-woman-as-software-developer-AAN4TRV-1024x683.jpg",
+    "og_image": "./assets/images/young-black-woman-as-software-developer-AAN4TRV-1024x683.jpg",
+    "published_at": "2026-12-01",
+    "status": "published"
+  },
+  {
+    "slug": "integracao-erp-crm-nfe-sistemas-full-stack",
+    "title": "Integração de ERP, CRM e NF-e em Sistemas Full-Stack Sob Medida",
+    "excerpt": "Eliminando planilhas manuais conectando vendas, faturamento e logística em APIs rápidas e auditáveis.",
+    "content": [
+      "Empresas em crescimento perdem horas diárias copiando dados entre planilhas, emissores de NF-e e ferramentas de atendimento.",
+      "Com APIs bem desenhadas e filas determinísticas, cada pedido aprovado dispara automaticamente a emissão fiscal, atualização de estoque e notificação ao cliente.",
+      "O resultado é previsibilidade operacional com menos erros humanos e visibilidade em tempo real."
+    ],
+    "category": "Sistemas & Operação",
+    "tags": ["ERP", "CRM", "NF-e", "APIs", "Full-Stack"],
+    "cover_image": "./assets/images/young-architects-working-on-project-in-office-H2APJ95-1024x683.jpg",
+    "og_image": "./assets/images/young-architects-working-on-project-in-office-H2APJ95-1024x683.jpg",
+    "published_at": "2026-11-28",
+    "status": "published"
+  },
+  {
+    "slug": "agentes-ia-hiper-automacao-busca-semantica",
+    "title": "Agentes de IA, Hiper Automação e Busca Semântica com Custo Controlado",
+    "excerpt": "Como combinar busca léxica, cache determinístico BLAKE3 e modelos de linguagem apenas onde realmente geram valor.",
+    "content": [
+      "Nem todo problema precisa de uma chamada cara de LLM. Buscas léxicas (BM25/FTS5) e cache por conteúdo (BLAKE3) resolvem a maioria das consultas em milissegundos.",
+      "Reservando o modelo de linguagem para síntese e decisão, conseguimos construir agentes de atendimento e automação confiáveis com custo previsível.",
+      "Essa abordagem permite escalar operações comerciais e suporte sem inflar a fatura de APIs."
+    ],
+    "category": "IA & Hiper Automação",
+    "tags": ["Agentes de IA", "Hiper Automação", "BLAKE3", "Busca Léxica"],
+    "cover_image": "./assets/images/software-programmers-analyzing-html-code-and-datab-9942FNZ-1024x683.jpg",
+    "og_image": "./assets/images/software-programmers-analyzing-html-code-and-datab-9942FNZ-1024x683.jpg",
+    "published_at": "2026-11-25",
+    "status": "published"
+  }
+]

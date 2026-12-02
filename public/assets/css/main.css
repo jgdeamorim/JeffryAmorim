@@ -5090,3 +5090,28 @@ body {
         transform: none !important;
     }
 }
+
+/* Olist-style expand-on-hover accordion for .expertise-media-card */
+@media (min-width: 992px) {
+    .offered-expertise-content .expertise-media-card {
+        transition: flex 480ms cubic-bezier(0.22, 1, 0.36, 1), transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .offered-expertise-content:has(.offered-expertise__image-content:hover) .offered-expertise__image-title {
+        flex: 0.85;
+        opacity: 0.82;
+    }
+
+    .offered-expertise-content:has(.offered-expertise__image-content:hover) .offered-expertise__image-content {
+        flex: 1.45;
+    }
+
+    .offered-expertise-content:has(.offered-expertise__image-title:hover) .offered-expertise__image-title {
+        flex: 1.45;
+    }
+
+    .offered-expertise-content:has(.offered-expertise__image-title:hover) .offered-expertise__image-content {
+        flex: 0.85;
+        opacity: 0.82;
+    }
+}

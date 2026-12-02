@@ -163,22 +163,88 @@
         if (post) {
           document.title = `${post.title} — Jeferson Amorim`
           injectJsonLd(post)
+          const readMins = Math.max(3, Math.ceil((post.content || []).join(' ').split(/\s+/).length / 180))
+          const leadParagraphs = (post.content || []).slice(0, 2)
+          const bodyParagraphs = (post.content || []).slice(2)
           articleRoot.innerHTML = `
-            <div class="sub-heading-container" style="margin-bottom: 14px;">
-              <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
-              <span class="sub-heading">${post.category} · ${post.published_at}</span>
-            </div>
-            <h1 style="margin-bottom: 20px;">${post.title}</h1>
-            <p style="font-size: 18px; color: #cfcfcf; margin-bottom: 24px;">${post.excerpt}</p>
-            <div class="image-container" style="border-radius: 14px; overflow: hidden; margin-bottom: 28px;">
-              <img src="${post.cover_image}" alt="${post.title}" style="width:100%; height:auto;">
-            </div>
-            <div style="display:flex; flex-direction:column; gap:16px;">
-              ${post.content.map((para) => `<p>${para}</p>`).join('')}
-            </div>
-            <div style="margin-top: 32px; display:flex; flex-wrap:wrap; gap:10px;">
-              ${(post.tags || []).map((t) => `<span class="portfolio-tag-title" style="padding:6px 12px; border:1px solid rgba(255,255,255,0.14); border-radius:999px; font-size:12px;">${t}</span>`).join('')}
-            </div>
+            <section class="section banner-inner-page">
+              <div class="hero-container">
+                <div class="banner-inner__page-layout">
+                  <div class="banner-inner__page-title">
+                    <div class="sub-heading-container">
+                      <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                      <span class="sub-heading">${post.category}</span>
+                    </div>
+                    <h1>${post.title}</h1>
+                  </div>
+                  <div class="banner-inner__page-breadcrumb">
+                    <nav class="breadcrumb">
+                      <a href="./index.html" class="home-link">Início</a>
+                      <span class="separator">/</span>
+                      <a href="./artigos.html">Artigos</a>
+                      <span class="separator">/</span>
+                      <span>${post.category}</span>
+                    </nav>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section class="section pt-0">
+              <div class="hero-container">
+                <div class="single-post__page-layout">
+                  <div class="image-container single-post__hero-image">
+                    <img src="${post.cover_image}" alt="${post.title}">
+                  </div>
+
+                  <div class="single-post__content">
+                    <div class="single-post__main-content">
+                      <div class="single-post__header">
+                        <div class="single-post__header-left">
+                          <h2 class="single-post__heading heading-md">${post.title}</h2>
+                          <ul class="single-post__meta-list">
+                            <li class="single-post__meta-item">
+                              <span class="single-post__meta-label">Data:</span>
+                              <span class="single-post__meta-value">${post.published_at}</span>
+                            </li>
+                            <li class="single-post__meta-item">
+                              <span class="single-post__meta-label">Autor:</span>
+                              <span class="single-post__meta-value">${post.author || 'Jeferson Amorim'}</span>
+                            </li>
+                            <li class="single-post__meta-item">
+                              <span class="single-post__meta-label">Tempo de leitura:</span>
+                              <span class="single-post__meta-value">${readMins} min de leitura</span>
+                            </li>
+                            <li class="single-post__meta-item">
+                              <span class="single-post__meta-label">Categoria:</span>
+                              <span class="single-post__meta-value">${post.category}</span>
+                            </li>
+                          </ul>
+                        </div>
+                        <div class="single-post__header-right">
+                          <p>${post.excerpt}</p>
+                          ${leadParagraphs.map((para) => `<p>${para}</p>`).join('')}
+                        </div>
+                      </div>
+
+                      ${bodyParagraphs.length ? `
+                        <div class="single-post__block">
+                          <div class="single-post__block-description">
+                            ${bodyParagraphs.map((para) => `<p>${para}</p>`).join('')}
+                          </div>
+                        </div>
+                      ` : ''}
+
+                      <div class="single-post__block" style="margin-top: 24px;">
+                        <div style="display:flex; flex-wrap:wrap; gap:10px;">
+                          ${(post.tags || []).map((t) => `<span class="blog-pill-badge">${t}</span>`).join('')}
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
           `
         }
       }

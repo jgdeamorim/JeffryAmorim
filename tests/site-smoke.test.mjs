@@ -118,6 +118,28 @@ test('the transparent header sticks and gains a readable translucent surface aft
   assert.match(navScript, /window\.addEventListener\("scroll"[\s\S]*?\{ passive: true \}/);
 });
 
+test('all 12 service detail pages exist, have Service JSON-LD, and are linked in mega-menu', async () => {
+  const serviceSlugs = [
+    'servico-sites-landing-pages.html',
+    'servico-lojas-virtuais.html',
+    'servico-ui-ux-design-systems.html',
+    'servico-seo-aeo-geo-gmb.html',
+    'servico-sistemas-full-stack-saas.html',
+    'servico-automacao-erp-crm-nfe.html',
+    'servico-apis-cloud-edge.html',
+    'servico-busca-dados-inteligentes.html',
+    'servico-agentes-ia.html',
+    'servico-hiper-automacao.html',
+    'servico-conteudo-redes-sociais.html',
+    'servico-trafego-pago-ads-marketplaces.html',
+  ];
+  for (const slug of serviceSlugs) {
+    const content = await readFile(path.join(site, slug), 'utf8');
+    assert.match(content, /"@type":\s*"Service"/, `missing Service JSON-LD in ${slug}`);
+    assert.match(html, new RegExp(slug.replace('.', '\\.')), `missing mega-menu link to ${slug} in index.html`);
+  }
+});
+
 test('the imported template remains marked as a local draft pending review', async () => {
   const readme = await readFile(path.join(root, 'README.md'), 'utf8');
   assert.match(readme, /não uma versão pronta para publicação/i);

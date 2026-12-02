@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentes de IA — Jeferson Amorim</title>
+    <meta name="description" content="Desenvolvimento de agentes de IA autônomos conectados a WhatsApp, CRM, agenda e ERP com guardrails e custo por token controlado.">
+    <link rel="canonical" href="https://jeffryamorim.pages.dev/servico-agentes-ia.html">
+    <meta property="og:title" content="Agentes de IA — Jeferson Amorim">
+    <meta property="og:description" content="Desenvolvimento de agentes de IA autônomos conectados a WhatsApp, CRM, agenda e ERP com guardrails e custo por token controlado.">
+    <meta property="og:type" content="website">
+    <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Service", "name": "Agentes de IA", "description": "Desenvolvimento de agentes de IA autônomos conectados a WhatsApp, CRM, agenda e ERP com guardrails e custo por token controlado.", "provider": {"@type": "Person", "name": "Jeferson Amorim", "url": "https://jeffryamorim.pages.dev/"}, "areaServed": "BR", "serviceType": "IA, Conteúdo & Growth", "url": "https://jeffryamorim.pages.dev/servico-agentes-ia.html"}</script>
+    <link rel="stylesheet" href="./assets/css/main.css">
+    <link rel="stylesheet" href="./assets/css/responsive.css">
+    <link rel="shortcut icon" href="./assets/brand/jeferson-mark.svg" type="image/x-icon">
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="site-header">
+        <div class="navbar-container">
+            <div class="hero-container">
+                <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+                    <div class="navbar-nav-container">
+                        <div class="navbar-logo-container">
+                            <a class="navbar-brand" href="./index.html" aria-label="Jeferson Amorim — início">
+                                <img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim" class="img-fluid" width="512" height="250">
+                            </a>
+                        </div>
+                        <div class="nav-link-container">
+                            <div class="collapse navbar-collapse" id="navbarNav">
+                                <ul class="navbar-nav mx-auto">
+                                    <li class="nav-item"><a class="nav-link" href="./sobre.html">Sobre mim</a></li>
+                                    <li class="nav-item dropdown mega-dropdown">
+                                        <button class="nav-link dropdown-toggle" id="navbar-services-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="navbar-services-menu">Serviços <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                                        <div class="dropdown-menu mega-menu" id="navbar-services-menu" aria-labelledby="navbar-services-toggle">
+                                            <div class="mega-menu__grid">
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">Web &amp; Conversão</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-sites-landing-pages.html">
+                                                        <strong>Sites &amp; Landing Pages</strong>
+                                                        <span>Velocidade, SEO e foco em conversão</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-lojas-virtuais.html">
+                                                        <strong>Lojas Virtuais</strong>
+                                                        <span>E-commerce escalável e integrado</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-ui-ux-design-systems.html">
+                                                        <strong>UI/UX &amp; Design Systems</strong>
+                                                        <span>Interfaces autorais sob medida</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-seo-aeo-geo-gmb.html">
+                                                        <strong>SEO, AEO, GEO &amp; GMB</strong>
+                                                        <span>Visibilidade orgânica, IA e busca local</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">Sistemas &amp; Operação</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-sistemas-full-stack-saas.html">
+                                                        <strong>Sistemas Full-Stack &amp; SaaS</strong>
+                                                        <span>Plataformas web completas</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-automacao-erp-crm-nfe.html">
+                                                        <strong>Automação ERP, CRM &amp; NF-e</strong>
+                                                        <span>Vendas, finanças e logística integradas</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-apis-cloud-edge.html">
+                                                        <strong>APIs &amp; Cloud / Edge</strong>
+                                                        <span>Arquitetura rápida e segura</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-busca-dados-inteligentes.html">
+                                                        <strong>Busca &amp; Dados Inteligentes</strong>
+                                                        <span>Bases de conhecimento em tempo real</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">IA, Conteúdo &amp; Growth</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-agentes-ia.html">
+                                                        <strong>Agentes de IA</strong>
+                                                        <span>Atendimento e operação autônoma</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-hiper-automacao.html">
+                                                        <strong>Hiper Automação</strong>
+                                                        <span>Fluxos inteligentes ponta a ponta</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-conteudo-redes-sociais.html">
+                                                        <strong>Conteúdo &amp; Social Manager</strong>
+                                                        <span>Imagens, carrosséis, vídeos e gestão</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./servico-trafego-pago-ads-marketplaces.html">
+                                                        <strong>Tráfego Pago, Ads &amp; Marketplaces</strong>
+                                                        <span>Google, Meta, YouTube, TikTok Shop e Ads</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__cta">
+                                                    <span class="mega-menu__cta-badge">Consultoria Direta</span>
+                                                    <strong>Tem um projeto ou automação em mente?</strong>
+                                                    <p>Desenhamos a arquitetura ideal para o seu negócio.</p>
+                                                    <a href="https://wa.me/5527999652302" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Agendar Call</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </li>
+                                    <li class="nav-item"><a class="nav-link" href="./cases.html">Cases</a></li>
+                                    <li class="nav-item"><a class="nav-link" href="./artigos.html">Artigos</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="navbar-cta-container">
+                            <div class="header-actions">
+                                <button class="agents-test-link" type="button" disabled aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes <svg class="agents-sparkles" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.1 1.1 14 5.7l4.8 1.8L14 9.3l-1.9 4.7-1.8-4.7-4.8-1.8 4.8-1.8 1.8-4.6ZM4.1 11.4l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7L3 16.3.3 15.2 3 14.1l1.1-2.7Zm12.5-.4.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7.7-1.7Z"/></svg></button>
+                                <a href="./contato.html" class="btn btn-accent-outline btn--icon project-launch-link"><span>Lançar Projeto</span><i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i></a>
+                            </div>
+                        </div>
+                        <button class="nav-btn" type="button" aria-controls="mobile-navigation" aria-expanded="false" aria-label="Abrir navegação"><i class="fa-solid fa-bars" aria-hidden="true"></i></button>
+                    </div>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação móvel -->
+    <aside class="mobile-menu-layer">
+        <div class="sidebar-overlay" aria-hidden="true"></div>
+        <nav class="sidebar" id="mobile-navigation" aria-label="Navegação móvel" aria-hidden="true" inert>
+            <div class="sidebar-header">
+                <a class="image-container sidebar-logo" href="./index.html" aria-label="Jeferson Amorim — início"><img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim" width="512" height="250"></a>
+                <button class="sidebar-close-btn" type="button" aria-label="Fechar navegação"><span aria-hidden="true">×</span></button>
+            </div>
+            <button class="agents-test-link mobile-agents-test" type="button" disabled aria-label="Testar Agentes — demonstração própria a definir" title="Demonstração em preparação">Testar Agentes <svg class="agents-sparkles" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M12.1 1.1 14 5.7l4.8 1.8L14 9.3l-1.9 4.7-1.8-4.7-4.8-1.8 4.8-1.8 1.8-4.6ZM4.1 11.4l1.1 2.7 2.7 1.1-2.7 1.1-1.1 2.7L3 16.3.3 15.2 3 14.1l1.1-2.7Zm12.5-.4.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7.7-1.7Z"/></svg></button>
+            <ul class="sidebar-menu">
+                <li class="sidebar-item"><a href="./sobre.html" class="sidebar-link">Sobre mim</a></li>
+                <li class="sidebar-dropdown">
+                    <button class="sidebar-dropdown-trigger" type="button" aria-expanded="false" aria-controls="mobile-services-menu">Serviços <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
+                    <ul class="sidebar-dropdown-menu" id="mobile-services-menu">
+                        <li><a href="./servicos.html#desenvolvimento-web">Desenvolvimento Web</a></li>
+                        <li><a href="./servicos.html#lojas-virtuais">Lojas Virtuais</a></li>
+                        <li><a href="./servicos.html#automacao-erp">Automação ERP</a></li>
+                        <li><a href="./servicos.html#agentes-ia">Agentes de IA</a></li>
+                        <li><a href="./servicos.html#hiper-automacao">Hiper Automação</a></li>
+                    </ul>
+                </li>
+                <li class="sidebar-item"><a href="./cases.html" class="sidebar-link">Cases</a></li>
+                <li class="sidebar-item"><a href="./contato.html" class="sidebar-link">Contato</a></li>
+            </ul>
+            <a href="./contato.html" class="btn btn-accent-outline mobile-project-cta">Lançar Projeto <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i></a>
+        </nav>
+    </aside>
+
+    <!-- Main Section -->
+    <main>
+        <!-- Banner Inner Page Section -->
+        <section class="section banner-inner-page">
+            <div class="hero-container">
+                <div class="banner-inner__page-layout">
+                    <div class="banner-inner__page-title">
+                        <div class="sub-heading-container animation-box anim-normal anim-delay-0" data-animation="fade-in">
+                            <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
+                            <span class="sub-heading">IA, Conteúdo &amp; Growth</span>
+                        </div>
+                        <h1 class="animation-box anim-normal anim-delay-100" data-animation="fade-in">Agentes de IA</h1>
+                    </div>
+                    <div class="banner-inner__page-breadcrumb animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                        <nav class="breadcrumb">
+                            <a href="./index.html" class="home-link">Início</a>
+                            <span class="separator">/</span>
+                            <a href="./servicos.html">Serviços</a>
+                            <span class="separator">/</span>
+                            <span>Agentes de IA</span>
+                        </nav>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+         <!-- Service Detail Section -->
+        <section class="section service-detail">
+            <div class="hero-container hero-container-wide">
+                <div class="service-detail__page-layout">
+
+                    <div class="service-detail__banner" style="background-image:none; overflow:hidden;">
+                        <img src="./assets/images/servicos/agentes-ia-banner.webp" alt="Agentes de IA" style="width:100%; height:500px; object-fit:cover; display:block; border-radius:20px;">
+                    </div>
+
+                    <div class="service-detail__content">
+                        
+                        <aside class="service-detail__sidebar">
+
+                            <div class="card card-service-detail">
+                                <h2 class="heading-sm">Mais Serviços</h2>
+                                
+                                <div class="divider"></div>
+                                
+                                <a href="./servico-sites-landing-pages.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Sites &amp; Landing Pages</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-lojas-virtuais.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Lojas Virtuais</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-ui-ux-design-systems.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>UI/UX &amp; Design Systems</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-seo-aeo-geo-gmb.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>SEO, AEO, GEO &amp; GMB</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-sistemas-full-stack-saas.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Sistemas Full-Stack &amp; SaaS</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-automacao-erp-crm-nfe.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Automação ERP, CRM &amp; NF-e</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-apis-cloud-edge.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>APIs &amp; Cloud / Edge</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-busca-dados-inteligentes.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Busca &amp; Dados Inteligentes</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-agentes-ia.html" class="btn btn-accent-outline btn--icon w-100">
+                                    <span>Agentes de IA</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-hiper-automacao.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Hiper Automação</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-conteudo-redes-sociais.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Conteúdo &amp; Social Manager</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+
+                                <a href="./servico-trafego-pago-ads-marketplaces.html" class="btn btn-accent-2 btn--icon w-100">
+                                    <span>Tráfego Pago, Ads &amp; Marketplaces</span>
+                                    <i class="fa-solid fa-circle-chevron-right"></i>
+                                </a>
+                            </div>
+
+                            <div class="card card-service-detail">
+                                <h2 class="heading-sm">Iniciar Consultoria</h2>
+                                <p>Vamos conversar sobre o seu projeto e encontrar a melhor solução para as suas necessidades.</p>
+
+                                <div class="alert success success-message-service hidden">
+                                    <span class="check-icon"><i class="fa-solid fa-2xl fa-check"></i></span>
+                                    <p>Obrigado! Envio realizado com sucesso.</p>
+                                </div>
+                                
+                                <div class="alert error error-message-service hidden">
+                                    <span class="cross-icon"><i class="fa-solid fa-2xl fa-xmark"></i></span>
+                                    <p>Ops! Não foi possível enviar. Tente novamente.</p>
+                                </div>
+
+                                <form action="./assets/php/form-validation.php" id="service-detail__form" class="form">
+                                    <div class="form-group">
+                                        <label class="form-label">Nome Completo</label>
+                                        <input type="text" name="name" id="name" placeholder="Seu nome completo">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">E-mail</label>
+                                        <input type="email" name="email" id="email" placeholder="seu@email.com">
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label">Mensagem</label>
+                                        <textarea name="message" id="message" rows="4" placeholder="Vamos iniciar o seu projeto com Jeferson Amorim"></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-accent-2 w-100">Solicitar Consultoria</button>
+                                </form>
+                            </div>
+
+                        </aside>
+
+                        <div class="service-detail__main-content">
+
+                            <div class="service-detail__intro animation-box anim-normal anim-delay-100" data-animation="fade-in">
+                                <h2>Agentes Autônomos Conectados à Sua Operação Real</h2>
+                                <p>Chatbots engessados frustram clientes e prompts sem governança geram custos imprevisíveis. Criamos agentes de IA especializados que consultam seu catálogo, agenda, CRM e ERP em tempo real com regras claras de atuação.</p>
+                                <p>Com guardrails determinísticos, transbordo humano transparente e roteamento inteligente de modelos, o agente resolve demandas 24/7 mantendo precisão e teto de gasto controlado.</p>
+                            </div>
+
+                            <div class="service-detail__block animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                                <div class="service-detail__block-content">
+                                    <h3 class="heading-sm">Projetado para Crescer</h3>
+                                    <ul class="service-detail__checklist">
+                                        <li class="service-detail__checklist-item">
+                                            <i class="fa-solid fa-circle service-detail__checklist-icon"></i>
+                                            <span>Empresas qualificando leads e agendando atendimentos 24/7 no WhatsApp e Web</span>
+                                        </li>
+                                        <li class="service-detail__checklist-item">
+                                            <i class="fa-solid fa-circle service-detail__checklist-icon"></i>
+                                            <span>Equipes de pós-venda automatizando consultas reais de pedido e suporte</span>
+                                        </li>
+                                        <li class="service-detail__checklist-item">
+                                            <i class="fa-solid fa-circle service-detail__checklist-icon"></i>
+                                            <span>Operações internas buscando copilotos ligados a dados e documentos</span>
+                                        </li>
+                                        <li class="service-detail__checklist-item">
+                                            <i class="fa-solid fa-circle service-detail__checklist-icon"></i>
+                                            <span>Negócios que exigem IA auditável, segura e sem alucinações</span>
+                                        </li>
+                                    </ul>
+                                </div>
+                                <div class="service-detail__block-image image-container animation-box anim-normal anim-delay-300" data-animation="fade-in">
+                                    <img src="./assets/images/young-black-woman-as-software-developer-AAN4TRV-1024x683.jpg" alt="Agentes de IA">
+                                </div>
+                            </div>
+
+                            <div class="service-detail__deliverables animation-box anim-normal anim-delay-200" data-animation="fade-in">
+                                <h3 class="heading-sm">Entregáveis do Serviço</h3>
+                                <p>Agentes prontos para produção com ferramentas reais, limites de segurança e visibilidade total de custo.</p>
+
+                                <div class="service-detail__deliverables-row">
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Agentes integrados a WhatsApp, chat web ou canais internos</span>
+                                    </div>
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Tool calling seguro em CRM, agenda, ERP e bancos de dados</span>
+                                    </div>
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Guardrails estruturados e bloqueio de respostas fora de escopo</span>
+                                    </div>
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Transbordo para atendente humano com resumo automático</span>
+                                    </div>
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Roteamento de modelos e cache para custo mínimo por execução</span>
+                                    </div>
+                                    <div class="service-detail__deliverable-item">
+                                        <div class="service-detail__deliverable-icon">
+                                            <i class="fa-solid fa-circle-check"></i>
+                                        </div>
+
+                                        <span class="service-detail__deliverable-heading heading-xxs">Painel de auditoria de conversas e taxa de resolução</span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="service-detail__how-it-works animation-box anim-normal anim-delay-200" data-animation="fade-in">
+
+                                <div class="service-detail__how-image image-container">
+                                    <img src="./assets/images/multi-ethnic-team-collaborating-on-laptop-in-moder-RTPC8ZL-683x1024.jpg" alt="Como Funciona — Agentes de IA">
+                                </div>
+
+                                <div class="service-detail__how-steps">
+                                    <h3 class="heading-sm">Como Funciona</h3>
+
+                                    <div class="service-detail__step">
+                                        <div class="service-detail__step-number">
+                                            <span class="number heading-sm">01</span>
+                                        </div>
+                                        <div class="service-detail__step-body">
+                                            <h4 class="heading-xxs">Escopo e Jornada</h4>
+                                            <p>Definição do que o agente resolve sozinho e quando escala.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-detail__step">
+                                        <div class="service-detail__step-number">
+                                            <span class="number heading-sm">02</span>
+                                        </div>
+                                        <div class="service-detail__step-body">
+                                            <h4 class="heading-xxs">Ferramentas e Contexto</h4>
+                                            <p>Conexão segura com APIs internas, regras e base de dados.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-detail__step">
+                                        <div class="service-detail__step-number">
+                                            <span class="number heading-sm">03</span>
+                                        </div>
+                                        <div class="service-detail__step-body">
+                                            <h4 class="heading-xxs">Guardrails e Sandbox</h4>
+                                            <p>Simulações com casos reais, testes de borda e ajuste de tom.</p>
+                                        </div>
+                                    </div>
+                                    <div class="service-detail__step">
+                                        <div class="service-detail__step-number">
+                                            <span class="number heading-sm">04</span>
+                                        </div>
+                                        <div class="service-detail__step-body">
+                                            <h4 class="heading-xxs">Produção Monitorada</h4>
+                                            <p>Ativação com teto de gasto, logs e otimização contínua.</p>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer Section -->
+    <footer class="footer-redesign">
+        <div class="hero-container">
+            <div class="footer-redesign__grid">
+                <div class="footer-redesign__left">
+                    <a href="./index.html" class="footer__logo" aria-label="Jeferson Amorim — início">
+                        <img src="./assets/brand/jeferson-amorim.svg" alt="Jeferson Amorim" class="footer-redesign__logo">
+                    </a>
+                    <h2 class="footer-redesign__headline">Vamos construir algo <span class="text-accent">extraordinário</span> juntos.</h2>
+                    <div class="footer-redesign__direct">
+                        <a href="https://wa.me/5527999652302" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Agendar Call</a>
+                    </div>
+                </div>
+
+                <div class="footer-redesign__right">
+                    <div class="footer-redesign__cols">
+                        <div class="footer-redesign__col">
+                            <h4 class="footer-redesign__heading">Soluções</h4>
+                            <ul class="footer-redesign__list">
+                                <li><a href="./servicos.html#desenvolvimento-web">Web &amp; Conversão</a></li>
+                                <li><a href="./servicos.html#automacao-erp">Sistemas &amp; Operação</a></li>
+                                <li><a href="./servicos.html#agentes-ia">IA &amp; Hiper Automação</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-redesign__col">
+                            <h4 class="footer-redesign__heading">Portfólio &amp; Conteúdo</h4>
+                            <ul class="footer-redesign__list">
+                                <li><a href="./cases.html">Cases</a></li>
+                                <li><a href="https://bbqcarioca.work/" target="_blank" rel="noopener noreferrer">BBQ do Carioca</a></li>
+                                <li><a href="./artigos.html">Artigos</a></li>
+                            </ul>
+                        </div>
+                        <div class="footer-redesign__col">
+                            <h4 class="footer-redesign__heading">Institucional &amp; Legal</h4>
+                            <ul class="footer-redesign__list">
+                                <li><a href="./sobre.html">Sobre mim</a></li>
+                                <li><a href="./contato.html">Contato</a></li>
+                                <li><a href="./privacidade.html">Política de Privacidade</a></li>
+                                <li><a href="./termos.html">Termos de Serviço</a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="footer-redesign__locations">
+                        <h4 class="footer-redesign__heading">Localização</h4>
+                        <div class="footer-redesign__loc-grid">
+                            <div class="footer-redesign__loc-card">
+                                <strong>Vitória - ES</strong>
+                                <span>R. Misael Pedreira da Silva, 70, Sala 910 — Santa Lúcia</span>
+                                <span>CEP 29.056-230</span>
+                            </div>
+                            <div class="footer-redesign__loc-card">
+                                <strong>Serra - ES</strong>
+                                <span>Rua Santos Dumont, 18 — Valparaíso</span>
+                                <span>CEP 29165-793</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <blockquote class="footer-redesign__quote">
+                <p>“A melhor forma de prever o <span class="text-accent">futuro</span> é inventá-lo.”</p>
+                <cite>— Alan Kay</cite>
+            </blockquote>
+
+            <div class="footer-redesign__bottom">
+                <div class="footer-redesign__socials">
+                    <a href="https://instagram.com/jeffreyamorim" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://linkedin.com/in/jeffreyamorim/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="https://www.behance.net/jeffreyamorim" target="_blank" rel="noopener noreferrer" aria-label="Behance"><i class="fa-brands fa-behance"></i></a>
+                </div>
+                <p class="footer__copyright">PROGESTA CONSTRUCOES E GESTAO LTDA · CNPJ 61.561.191/0001-55 © 2026. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="./assets/js/vendor/jquery-3.7.1.min.js"></script>
+    <script src="./assets/js/vendor/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/vendor/swiper.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+    <script src="./assets/js/form-script.js"></script>
+    <script src="./assets/js/swiper-script.js"></script>
+</body>
+</html>

@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", function() {
         speed: 4500,
         observeParents: true,
         autoplay: {
-            delay: 0,
+            delay: 1,
             delay: 2000,
             disableOnInteraction: false,
             pauseOnMouseEnter: true,

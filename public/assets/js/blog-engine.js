@@ -163,9 +163,15 @@
         if (post) {
           document.title = `${post.title} — Jeferson Amorim`
           injectJsonLd(post)
-          const readMins = Math.max(3, Math.ceil((post.content || []).join(' ').split(/\s+/).length / 180))
-          const leadParagraphs = (post.content || []).slice(0, 2)
-          const bodyParagraphs = (post.content || []).slice(2)
+          const allText = [
+            ...(post.content || []),
+            ...(post.section_paragraphs || []),
+            ...(post.subheading_paragraphs || []),
+            post.quote || '',
+            post.closing_paragraph || ''
+          ].join(' ')
+          const readMins = Math.max(2, Math.round(allText.split(/\s+/).filter(Boolean).length / 160))
+          const leadParagraphs = post.content || []
           const relatedPosts = posts.filter((p) => p.slug !== post.slug).slice(0, 3)
           const allCategories = Array.from(new Set(posts.map((p) => p.category)))
           const allTags = Array.from(new Set(posts.flatMap((p) => p.tags || [])))
@@ -225,15 +231,38 @@
                           </ul>
                         </div>
                         <div class="single-post__header-right">
-                          <p>${post.excerpt}</p>
                           ${leadParagraphs.map((para) => `<p>${para}</p>`).join('')}
                         </div>
                       </div>
 
-                      ${bodyParagraphs.length ? `
+                      ${post.secondary_image ? `
+                        <div class="image-container single-post__block-image">
+                          <img src="${post.secondary_image}" alt="${post.section_heading || post.title}">
+                        </div>
+                      ` : ''}
+
+                      <div class="single-post__block">
+                        ${post.section_heading ? `<h3 class="single-post__block-heading">${post.section_heading}</h3>` : ''}
+                        <div class="single-post__block-description">
+                          ${(post.section_paragraphs || []).map((para) => `<p>${para}</p>`).join('')}
+                          ${post.subheading ? `<h4 class="single-post__subheading-sm">${post.subheading}</h4>` : ''}
+                          ${(post.subheading_paragraphs || []).map((para) => `<p>${para}</p>`).join('')}
+                        </div>
+                      </div>
+
+                      ${post.quote ? `
+                        <div class="single-post__quote">
+                          <div class="single-post__quote-icon">
+                            <i class="fa-solid fa-quote-left"></i>
+                          </div>
+                          <p class="single-post__quote-text">“ ${post.quote} ”</p>
+                        </div>
+                      ` : ''}
+
+                      ${post.closing_paragraph ? `
                         <div class="single-post__block">
                           <div class="single-post__block-description">
-                            ${bodyParagraphs.map((para) => `<p>${para}</p>`).join('')}
+                            <p>${post.closing_paragraph}</p>
                           </div>
                         </div>
                       ` : ''}

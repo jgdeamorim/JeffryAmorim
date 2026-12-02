@@ -33,15 +33,63 @@
                             <div class="collapse navbar-collapse" id="navbarNav">
                                 <ul class="navbar-nav mx-auto">
                                     <li class="nav-item"><a class="nav-link" href="./about.html">Sobre mim</a></li>
-                                    <li class="nav-item dropdown">
+                                    <li class="nav-item dropdown mega-dropdown">
                                         <button class="nav-link dropdown-toggle" id="navbar-services-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-controls="navbar-services-menu">Serviços <i class="fa-solid fa-chevron-down" aria-hidden="true"></i></button>
-                                        <ul class="dropdown-menu" id="navbar-services-menu" aria-labelledby="navbar-services-toggle">
-                                            <li><a class="dropdown-item" href="./service.html#desenvolvimento-web">Desenvolvimento Web</a></li>
-                                            <li><a class="dropdown-item" href="./service.html#lojas-virtuais">Lojas Virtuais</a></li>
-                                            <li><a class="dropdown-item" href="./service.html#automacao-erp">Automação ERP</a></li>
-                                            <li><a class="dropdown-item" href="./service.html#agentes-ia">Agentes de IA</a></li>
-                                            <li><a class="dropdown-item" href="./service.html#hiper-automacao">Hiper Automação</a></li>
-                                        </ul>
+                                        <div class="dropdown-menu mega-menu" id="navbar-services-menu" aria-labelledby="navbar-services-toggle">
+                                            <div class="mega-menu__grid">
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">Web &amp; Conversão</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#desenvolvimento-web">
+                                                        <strong>Sites &amp; Landing Pages</strong>
+                                                        <span>Velocidade, SEO e foco em conversão</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#lojas-virtuais">
+                                                        <strong>Lojas Virtuais</strong>
+                                                        <span>E-commerce escalável e integrado</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#desenvolvimento-web">
+                                                        <strong>UI/UX &amp; Design Systems</strong>
+                                                        <span>Interfaces autorais sob medida</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">Sistemas &amp; Operação</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#automacao-erp">
+                                                        <strong>Sistemas Full-Stack &amp; SaaS</strong>
+                                                        <span>Plataformas web completas</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#automacao-erp">
+                                                        <strong>Automação ERP, CRM &amp; NF-e</strong>
+                                                        <span>Vendas, finanças e logística integradas</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#automacao-erp">
+                                                        <strong>APIs &amp; Cloud / Edge</strong>
+                                                        <span>Arquitetura rápida e segura</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__col">
+                                                    <span class="mega-menu__title">IA &amp; Hiper Automação</span>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#agentes-ia">
+                                                        <strong>Agentes de IA</strong>
+                                                        <span>Atendimento e operação autônoma</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#hiper-automacao">
+                                                        <strong>Hiper Automação</strong>
+                                                        <span>Fluxos inteligentes ponta a ponta</span>
+                                                    </a>
+                                                    <a class="dropdown-item mega-menu__item" href="./service.html#agentes-ia">
+                                                        <strong>Busca &amp; Dados Inteligentes</strong>
+                                                        <span>Bases de conhecimento em tempo real</span>
+                                                    </a>
+                                                </div>
+                                                <div class="mega-menu__cta">
+                                                    <span class="mega-menu__cta-badge">Consultoria Direta</span>
+                                                    <strong>Tem um projeto ou automação em mente?</strong>
+                                                    <p>Desenhamos a arquitetura ideal para o seu negócio.</p>
+                                                    <a href="https://wa.me/5527999652302" target="_blank" rel="noopener noreferrer" class="btn btn-accent">Agendar Call</a>
+                                                </div>
+                                            </div>
+                                        </div>
                                     </li>
                                     <li class="nav-item"><a class="nav-link" href="./portfolio.html">Cases</a></li>
                                     <li class="nav-item"><a class="nav-link" href="./contact.html">Contato</a></li>
@@ -155,34 +203,46 @@
                             <div class="card card-expertise animation-box anim-normal anim-delay-200" data-animation="fade-in">
                                 <div>
                                     <div class="expertise-card-icon">
-                                        <img src="./assets/images/Icon-2.png" alt="Ícone de Desenvolvimento Web">
+                                        <svg class="svg-service-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                            <rect class="svg-draw" x="6" y="10" width="36" height="28" rx="4" stroke="#00FFC2" stroke-width="1.6"/>
+                                            <path d="M6 18H42" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.5"/>
+                                            <path class="svg-draw" d="M18 25L13 29L18 33M30 25L35 29L30 33M26 24L22 34" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-column flex-gap-1">
-                                    <h4 class="heading-xs">Desenvolvimento Web</h4>
-                                    <p>Sites e aplicações sob medida projetados para velocidade e escalabilidade.</p>
+                                    <h4 class="heading-xs">Web &amp; Conversão</h4>
+                                    <p>Sites, landing pages, lojas virtuais e UI/UX sob medida com foco em velocidade e resultado.</p>
                                 </div>
                             </div>
                             <div class="card card-expertise expertise-highlight animation-box anim-normal anim-delay-300" data-animation="fade-in">
                                 <div>
                                     <div class="expertise-card-icon">
-                                        <img src="./assets/images/Icon-4.png" alt="Ícone de UI UX">
+                                        <svg class="svg-service-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                            <circle class="svg-draw" cx="12" cy="14" r="4" stroke="#00FFC2" stroke-width="1.6"/>
+                                            <circle class="svg-draw" cx="36" cy="14" r="4" stroke="#00FFC2" stroke-width="1.6"/>
+                                            <circle class="svg-draw" cx="24" cy="36" r="4" stroke="#00FFC2" stroke-width="1.6"/>
+                                            <path class="svg-draw" d="M15.5 16.5L21.5 32.5M32.5 16.5L26.5 32.5M16 14H32" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.5" stroke-linecap="round"/>
+                                        </svg>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-column flex-gap-1">
-                                    <h4 class="heading-xs">UI &amp; UX</h4>
-                                    <p>Interfaces centradas no usuário que equilibram clareza visual e experiência de uso.</p>
+                                    <h4 class="heading-xs">Sistemas &amp; Operação</h4>
+                                    <p>Sistemas full-stack, SaaS, integração ERP/CRM/NF-e e APIs escaláveis para sua operação.</p>
                                 </div>
                             </div>
                             <div class="card card-expertise animation-box anim-normal anim-delay-400" data-animation="fade-in">
                                 <div>
                                     <div class="expertise-card-icon">
-                                        <img src="./assets/images/Icon-3.png" alt="Ícone de Otimização Web">
+                                        <svg class="svg-service-icon" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+                                            <path class="svg-draw" d="M24 6L27.5 16.5L38 20L27.5 23.5L24 34L20.5 23.5L10 20L20.5 16.5L24 6Z" stroke="#00FFC2" stroke-width="1.6" stroke-linejoin="round"/>
+                                            <path class="svg-draw" d="M37 31L38.8 35.2L43 37L38.8 38.8L37 43L35.2 38.8L31 37L35.2 35.2L37 31Z" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="1.5" stroke-linejoin="round"/>
+                                        </svg>
                                     </div>
                                 </div>
                                 <div class="d-flex flex-column flex-gap-1">
-                                    <h4 class="heading-xs">Otimização Web</h4>
-                                    <p>Performance, SEO e código otimizado para garantir carregamento rápido.</p>
+                                    <h4 class="heading-xs">IA &amp; Hiper Automação</h4>
+                                    <p>Agentes de IA, fluxos autônomos e busca inteligente para escalar atendimento e processos.</p>
                                 </div>
                             </div>
                         </div>
@@ -773,13 +833,13 @@
                         <div class="footer-redesign__loc-grid">
                             <div class="footer-redesign__loc-card">
                                 <strong>Vitória - ES</strong>
-                                <span>R. Misael Pedreira da Silva, 70, Sala 910 — Santa Lúcia, CEP 29.056-230</span>
-                                <a href="https://wa.me/5527999652302" target="_blank" rel="noopener noreferrer">(27) 99965-2302</a>
+                                <span>R. Misael Pedreira da Silva, 70, Sala 910 — Santa Lúcia</span>
+                                <span>CEP 29.056-230</span>
                             </div>
                             <div class="footer-redesign__loc-card">
                                 <strong>Serra - ES</strong>
-                                <span>Rua Santos Dumont, 18 — Valparaíso, CEP 29165-793</span>
-                                <a href="mailto:jeferson@progesta.com.br">jeferson@progesta.com.br</a>
+                                <span>Rua Santos Dumont, 18 — Valparaíso</span>
+                                <span>CEP 29165-793</span>
                             </div>
                         </div>
                     </div>

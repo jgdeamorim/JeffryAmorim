@@ -18,6 +18,15 @@ if (!headerMatch || !footerMatch) {
 const canonicalHeader = headerMatch[0]
 const canonicalFooter = footerMatch[0]
 
+// Extract canonical shared sections by data-section attribute
+const sharedSectionNames = ['expertise', 'stats', 'contact-cta', 'testimonials']
+const canonicalSections = {}
+for (const name of sharedSectionNames) {
+  const re = new RegExp(`<section[^>]*data-section="${name}"[^>]*>[\\s\\S]*?<\\/section>`)
+  const m = indexHtml.match(re)
+  if (m) canonicalSections[name] = m[0]
+}
+
 const htmlFiles = readdirSync(PUBLIC_DIR)
   .filter((f) => f.endsWith('.html') && f !== 'index.html' && f !== '404.html' && f !== 'coming-soon.html')
   .sort()
@@ -25,10 +34,17 @@ const htmlFiles = readdirSync(PUBLIC_DIR)
 let updated = 0
 for (const file of htmlFiles) {
   const fullPath = path.join(PUBLIC_DIR, file)
-  let content = readFileSync(fullPath, 'utf8')
-  const next = content
+  const content = readFileSync(fullPath, 'utf8')
+  let next = content
     .replace(/<header class="site-header">[\s\S]*?<\/header>/, canonicalHeader)
     .replace(/<footer[\s\S]*?<\/footer>/, canonicalFooter)
+
+  for (const [name, block] of Object.entries(canonicalSections)) {
+    const targetRe = new RegExp(`<section[^>]*data-section="${name}"[^>]*>[\\s\\S]*?<\\/section>`)
+    if (targetRe.test(next)) {
+      next = next.replace(targetRe, block)
+    }
+  }
 
   if (next !== content) {
     writeFileSync(fullPath, next, 'utf8')
@@ -39,4 +55,4 @@ for (const file of htmlFiles) {
   }
 }
 
-console.log(`Total synced: ${updated}/${htmlFiles.length}`)
+console.log(`Total synced: ${updated}/${htmlFiles.length} | Shared sections registered: ${Object.keys(canonicalSections).join(', ')}`)

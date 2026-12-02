@@ -4695,3 +4695,198 @@ body {
         transition: none;
     }
 }
+
+
+/* Footer Redesign (2-column asymmetric layout + VamosCriar wordmark) */
+.footer-redesign {
+    background-color: #050505;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    padding: clamp(48px, 6vw, 80px) 0 28px;
+}
+
+.footer-redesign__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 40px;
+}
+
+@media (min-width: 992px) {
+    .footer-redesign__grid {
+        grid-template-columns: 1fr 1.35fr;
+        gap: 0;
+    }
+
+    .footer-redesign__left {
+        padding-right: 48px;
+        border-right: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-redesign__right {
+        padding-left: 48px;
+    }
+}
+
+.footer-redesign__logo {
+    height: 40px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+.footer-redesign__headline {
+    font-size: clamp(24px, 2.6vw, 36px);
+    line-height: 1.2;
+    color: var(--primary);
+    margin: 0 0 24px;
+    max-width: 18ch;
+}
+
+.footer-redesign__headline .text-accent {
+    color: var(--accent-color);
+}
+
+.footer-redesign__direct {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-redesign__mail {
+    color: #d4d4d4;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.footer-redesign__mail:hover {
+    color: var(--accent-color);
+}
+
+.footer-redesign__cnpj {
+    color: #8c8c8c;
+    font-size: 12px;
+    margin: 0;
+}
+
+.footer-redesign__cols {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 24px;
+    margin-bottom: 36px;
+}
+
+@media (max-width: 575.98px) {
+    .footer-redesign__cols {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+.footer-redesign__heading {
+    color: var(--accent-color);
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0 0 14px;
+}
+
+.footer-redesign__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-redesign__list a {
+    color: #b8b8b8;
+    font-size: 14px;
+    text-decoration: none;
+    transition: color 180ms ease;
+}
+
+.footer-redesign__list a:hover {
+    color: var(--primary);
+}
+
+.footer-redesign__loc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.footer-redesign__loc-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(255, 255, 255, 0.02);
+}
+
+.footer-redesign__loc-card strong {
+    color: var(--primary);
+    font-size: 14px;
+}
+
+.footer-redesign__loc-card span {
+    color: #9e9e9e;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.footer-redesign__loc-card a {
+    color: var(--accent-color);
+    font-size: 13px;
+    text-decoration: none;
+    margin-top: 2px;
+}
+
+.footer-redesign__brand-wordmark {
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+    margin: 40px 0 24px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.footer-redesign__brand-wordmark .footer__highlight-text {
+    font-size: clamp(48px, 11vw, 150px);
+    line-height: 0.95;
+}
+
+.footer-redesign__bottom {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-redesign__socials {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.footer-redesign__socials a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    color: #d4d4d4;
+    text-decoration: none;
+    transition: border-color 180ms ease, color 180ms ease;
+}
+
+.footer-redesign__socials a:hover {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+}

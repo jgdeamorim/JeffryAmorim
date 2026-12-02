@@ -167,6 +167,8 @@
           const leadParagraphs = (post.content || []).slice(0, 2)
           const bodyParagraphs = (post.content || []).slice(2)
           const relatedPosts = posts.filter((p) => p.slug !== post.slug).slice(0, 3)
+          const allCategories = Array.from(new Set(posts.map((p) => p.category)))
+          const allTags = Array.from(new Set(posts.flatMap((p) => p.tags || [])))
           articleRoot.innerHTML = `
             <section class="section banner-inner-page">
               <div class="hero-container">
@@ -257,6 +259,27 @@
                               </div>
                             </div>
                           `).join('')}
+                        </div>
+                      </div>
+
+                      <div class="single-post__sidebar-block">
+                        <h4 class="single-post__sidebar-heading">Categorias</h4>
+                        <div class="divider"></div>
+                        <ul class="single-post__category-list">
+                          ${allCategories.map((cat) => `
+                            <li class="single-post__category-item">
+                              <i class="fa-solid fa-circle-chevron-right"></i>
+                              <a href="./artigos.html">${cat}</a>
+                            </li>
+                          `).join('')}
+                        </ul>
+                      </div>
+
+                      <div class="single-post__sidebar-block w-100">
+                        <h4 class="single-post__sidebar-heading">Tags</h4>
+                        <div class="divider"></div>
+                        <div class="single-post__tag-cloud">
+                          ${allTags.map((t) => `<span class="single-post__tag-item">${t}</span>`).join('')}
                         </div>
                       </div>
                     </aside>

@@ -11,6 +11,7 @@
     "ooda:score": "python3 tools/jeffrydev_ooda_score.py",
     "ingest": "python3 tools/jeffrydev_tree_ingest.py",
     "cache:stats": "python3 tools/jeffrydev_dev_cache.py stats",
+    "sync:layout": "node tools/sync-layout.mjs",
     "seal": "node tools/release-seal.mjs"
   },
   "dependencies": {

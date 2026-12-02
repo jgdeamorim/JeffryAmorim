@@ -32,35 +32,51 @@
     return all.filter((p) => p.status === 'published')
   }
 
+  function renderFeatured(post, container) {
+    if (!container) return
+    if (!post) {
+      container.innerHTML = ''
+      container.style.display = 'none'
+      return
+    }
+    container.style.display = ''
+    container.innerHTML = `
+      <a href="./artigo.html?slug=${encodeURIComponent(post.slug)}" class="blog-featured-card">
+        <div class="blog-featured-card__media">
+          <img src="${post.cover_image}" alt="${post.title}">
+        </div>
+        <div class="blog-featured-card__body">
+          <span class="blog-pill-badge">${post.category} · ${post.published_at}</span>
+          <h2 class="blog-featured-card__title">${post.title}</h2>
+          <p class="blog-featured-card__excerpt">${post.excerpt}</p>
+          <span class="blog-featured-card__cta">Ler Artigo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+        </div>
+      </a>
+    `
+  }
+
   function renderArchive(posts, container) {
     if (!posts.length) {
-      container.innerHTML = '<p style="color:#9e9e9e;">Nenhum artigo encontrado para essa busca.</p>'
+      container.innerHTML = '<p style="color:#9e9e9e; grid-column: 1 / -1;">Nenhum artigo encontrado para essa busca.</p>'
       return
     }
     container.innerHTML = posts
       .map(
         (p) => `
-      <div class="col">
-        <div class="card card-blog">
-          <div class="image-container blog-image">
-            <img src="${p.cover_image}" alt="${p.title}">
+      <a href="./artigo.html?slug=${encodeURIComponent(p.slug)}" class="artigo-ig-card">
+        <img src="${p.cover_image}" alt="${p.title}" class="artigo-ig-card__img" loading="lazy">
+        <div class="artigo-ig-card__overlay">
+          <div class="artigo-ig-card__top">
+            <span class="blog-pill-badge">${p.category}</span>
+            <span class="artigo-ig-card__date">${p.published_at}</span>
           </div>
-          <div class="blog-content">
-            <div class="blog-meta-content-container">
-              <div class="blog-meta-content">
-                <i class="fa-solid fa-user blog-meta-icon"></i>
-                <span class="blog-meta-title">Jeferson Amorim</span>
-              </div>
-              <div class="blog-meta-content">
-                <i class="fa-solid fa-folder blog-meta-icon"></i>
-                <span class="blog-meta-title">${p.category}</span>
-              </div>
-            </div>
-            <a href="./artigo.html?slug=${encodeURIComponent(p.slug)}" class="blog-link">${p.title}</a>
-            <p>${p.excerpt}</p>
+          <div class="artigo-ig-card__bottom">
+            <h3 class="artigo-ig-card__title">${p.title}</h3>
+            <p class="artigo-ig-card__excerpt">${p.excerpt}</p>
+            <span class="artigo-ig-card__more">Ler artigo <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
           </div>
         </div>
-      </div>`
+      </a>`
       )
       .join('')
   }
@@ -81,6 +97,8 @@
 
   document.addEventListener('DOMContentLoaded', async () => {
     const archiveGrid = document.getElementById('blog-archive-grid')
+    const featuredRoot = document.getElementById('blog-featured-post')
+    const pillsRoot = document.getElementById('blog-category-pills')
     const searchInput = document.getElementById('blog-search-input')
     const articleRoot = document.getElementById('article-dynamic-root')
 
@@ -90,18 +108,52 @@
       const posts = await loadPosts()
 
       if (archiveGrid) {
-        renderArchive(posts, archiveGrid)
-        if (searchInput) {
-          searchInput.addEventListener('input', () => {
-            const q = searchInput.value
-            const ranked = posts
-              .map((p) => ({ p, s: scorePost(p, q) }))
-              .filter((x) => x.s > 0)
-              .sort((a, b) => b.s - a.s)
-              .map((x) => x.p)
-            renderArchive(ranked, archiveGrid)
+        let activeCategory = 'Todos'
+        const categories = ['Todos', ...Array.from(new Set(posts.map((p) => p.category)))]
+
+        const updateView = () => {
+          const q = searchInput ? searchInput.value : ''
+          const filtered = posts
+            .filter((p) => activeCategory === 'Todos' || p.category === activeCategory)
+            .map((p) => ({ p, s: scorePost(p, q) }))
+            .filter((x) => x.s > 0)
+            .sort((a, b) => b.s - a.s)
+            .map((x) => x.p)
+
+          if (featuredRoot) {
+            if (!q.trim() && activeCategory === 'Todos' && filtered.length > 1) {
+              renderFeatured(filtered[0], featuredRoot)
+              renderArchive(filtered.slice(1), archiveGrid)
+            } else {
+              renderFeatured(null, featuredRoot)
+              renderArchive(filtered, archiveGrid)
+            }
+          } else {
+            renderArchive(filtered, archiveGrid)
+          }
+        }
+
+        if (pillsRoot) {
+          pillsRoot.innerHTML = categories
+            .map(
+              (cat) =>
+                `<button type="button" class="blog-filter-pill${cat === activeCategory ? ' is-active' : ''}" data-cat="${cat}">${cat}</button>`
+            )
+            .join('')
+          pillsRoot.addEventListener('click', (e) => {
+            const btn = e.target.closest('[data-cat]')
+            if (!btn) return
+            activeCategory = btn.getAttribute('data-cat')
+            pillsRoot.querySelectorAll('.blog-filter-pill').forEach((b) => b.classList.toggle('is-active', b === btn))
+            updateView()
           })
         }
+
+        if (searchInput) {
+          searchInput.addEventListener('input', updateView)
+        }
+
+        updateView()
       }
 
       if (articleRoot) {

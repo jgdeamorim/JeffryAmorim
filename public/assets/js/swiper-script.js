@@ -23,9 +23,10 @@ document.addEventListener("DOMContentLoaded", function() {
         loop: true,
         grabCursor: true,
         observer: true,
-        speed: 1000,
+        speed: 4500,
         observeParents: true,
         autoplay: {
+            delay: 0,
             delay: 2000,
             disableOnInteraction: false,
             pauseOnMouseEnter: true,

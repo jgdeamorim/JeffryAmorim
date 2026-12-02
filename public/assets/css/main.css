@@ -1668,8 +1668,18 @@ ul{
     border-radius: 20px;
 }
 
-.portfolio-detail__project-banner .spacer{
-    height: 500px;
+.portfolio-detail__showcase{
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background: #0b0d0c;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+}
+
+.portfolio-detail__showcase img{
+    width: 100%;
+    height: auto;
+    display: block;
 }
 
 /* =======================
@@ -2915,19 +2925,23 @@ ul{
 }
 
 .portfolio-content-image.corporate-bussiness::before{
-    background-image: url('../images/kyiv-ukraine-december-6-2019-selective-focus-of-af-QKB6RJ6.jpg');
+    background-image: url('../images/cases/case-corporate-adsentice.webp');
+    background-position: top center;
 }
 
 .portfolio-content-image.saas-product::before{
-    background-image: url('../images/S5SNM46.jpg');
+    background-image: url('../images/cases/case-dashboard-saas-adsentice.webp');
+    background-position: center center;
 }
 
 .portfolio-content-image.landing-page::before{
-    background-image: url('../images/african-american-casual-businessman-holding-laptop-4ZQLCVH.jpg');
+    background-image: url('../images/cases/case-bbqcarioca.webp');
+    background-position: top center;
 }
 
 .portfolio-content-image.ecommerce-platform::before{
-    background-image: url('../images/shopping-commercial-online-internet-concept-VJV4GW7.jpg');
+    background-image: url('../images/cases/case-ecommerce-hypershoes.webp');
+    background-position: top center;
 }
 
 .portfolio-content-image:hover::before{

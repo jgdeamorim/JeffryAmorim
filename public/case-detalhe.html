@@ -151,13 +151,15 @@
                             <i class="fa-solid fa-circle-dot sub-heading-icon"></i>
                             <span class="sub-heading">Estudo de Caso</span>
                         </div>
-                        <h1 class="animation-box anim-normal anim-delay-100" data-animation="fade-in">Visão Geral do Projeto</h1>
+                        <h1 id="case-hero-title" class="animation-box anim-normal anim-delay-100" data-animation="fade-in">Visão Geral do Projeto</h1>
                     </div>
                     <div class="banner-inner__page-breadcrumb animation-box anim-normal anim-delay-200" data-animation="fade-in">
                         <nav class="breadcrumb">
                             <a href="./index.html" class="home-link">Início</a>
                             <span class="separator">/</span>
-                            <a href="./case-detalhe.html">Detalhes do Projeto</a>
+                            <a href="./cases.html" class="home-link">Cases</a>
+                            <span class="separator">/</span>
+                            <span id="case-breadcrumb-current">Detalhes do Projeto</span>
                         </nav>
                     </div>
                 </div>
@@ -169,26 +171,22 @@
             <div class="hero-container">
                 <div class="portfolio-detail__page-layout">
 
-                    <div class="portfolio-detail__hero-banner">
-                        <div class="spacer"></div>
-                    </div>
-
                     <div class="portfolio-detail__meta">
                         <div class="portfolio-detail__meta-item">
                             <span class="portfolio-detail__meta-label">Cliente</span>
-                            <strong class="portfolio-detail__meta-value">Empresa Startup</strong>
+                            <strong id="case-meta-client" class="portfolio-detail__meta-value">BBQ do Carioca</strong>
                         </div>
                         <div class="portfolio-detail__meta-item">
                             <span class="portfolio-detail__meta-label">Solução</span>
-                            <strong class="portfolio-detail__meta-value">Desenvolvimento Web</strong>
+                            <strong id="case-meta-solution" class="portfolio-detail__meta-value">Landing Page, SEO/GEO &amp; Edge</strong>
                         </div>
                         <div class="portfolio-detail__meta-item">
                             <span class="portfolio-detail__meta-label">Prazo</span>
-                            <strong class="portfolio-detail__meta-value">3 Semanas</strong>
+                            <strong id="case-meta-timeline" class="portfolio-detail__meta-value">2 Semanas</strong>
                         </div>
                         <div class="portfolio-detail__meta-item">
                             <span class="portfolio-detail__meta-label">Segmento</span>
-                            <strong class="portfolio-detail__meta-value">Tecnologia</strong>
+                            <strong id="case-meta-segment" class="portfolio-detail__meta-value">Gastronomia &amp; Eventos</strong>
                         </div>
                     </div>
 
@@ -198,21 +196,21 @@
                         <div class="portfolio-detail__block-title">
                             <h2 class="heading-md">Visão Geral do Projeto</h2>
                         </div>
-                        <div class="portfolio-detail__block-content">
-                            <p>Este projeto teve como foco a criação de uma landing page moderna e otimizada para conversão de uma startup em fase de lançamento de um novo produto digital. O objetivo foi construir uma interface limpa e envolvente que comunicasse valor com clareza e estimulasse novos cadastros.</p>
-                            <p>A landing page foi projetada com foco em escalabilidade e performance, garantindo carregamento rápido, layout responsivo e uma experiência fluida em todos os dispositivos.</p>
+                        <div id="case-overview-content" class="portfolio-detail__block-content">
+                            <p>Landing page de alta conversão para o BBQ do Carioca (bbqcarioca.work) com Dashboard de Membros, dados estruturados JSON-LD e publicação na Cloudflare Edge.</p>
+                            <p>Construída com foco em velocidade extrema, estética forte da marca e conversão direta via WhatsApp.</p>
                         </div>
                     </div>
 
-                    <div class="portfolio-detail__project-banner">
-                        <div class="spacer"></div>
-                    </div>
+                    <figure class="portfolio-detail__showcase">
+                        <img id="case-showcase-img" src="./assets/images/cases/case-bbqcarioca.webp" alt="Print completo da página do case" loading="lazy">
+                    </figure>
 
                     <div class="portfolio-detail__block align-items-center text-center align-items-md-start text-md-start">
                         <div class="portfolio-detail__block-title">
                             <h3>O Desafio e a Solução</h3>
                         </div>
-                        <div class="portfolio-detail__block-content">
+                        <div id="case-challenge-content" class="portfolio-detail__block-content">
                             <p>O principal desafio foi apresentar recursos complexos do produto de forma simples e atraente, mantendo clareza e foco. A startup também precisava de um layout flexível que pudesse evoluir facilmente junto com o produto.</p>
                             <p>Foi criada uma estrutura modular de landing page com seções bem definidas, hierarquia visual clara e interações objetivas. A otimização de performance e o design responsivo foram priorizados para garantir uma experiência consistente em qualquer tela.</p>
 
@@ -476,5 +474,6 @@
     <script src="./assets/js/script.js"></script>
     <script src="./assets/js/form-script.js"></script>
     <script src="./assets/js/swiper-script.js"></script>
+    <script src="./assets/js/case-detail.js"></script>
 </body>
 </html>

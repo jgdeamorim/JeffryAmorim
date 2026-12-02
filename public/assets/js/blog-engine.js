@@ -166,6 +166,7 @@
           const readMins = Math.max(3, Math.ceil((post.content || []).join(' ').split(/\s+/).length / 180))
           const leadParagraphs = (post.content || []).slice(0, 2)
           const bodyParagraphs = (post.content || []).slice(2)
+          const relatedPosts = posts.filter((p) => p.slug !== post.slug).slice(0, 3)
           articleRoot.innerHTML = `
             <section class="section banner-inner-page">
               <div class="hero-container">
@@ -235,12 +236,30 @@
                         </div>
                       ` : ''}
 
-                      <div class="single-post__block" style="margin-top: 24px;">
-                        <div style="display:flex; flex-wrap:wrap; gap:10px;">
-                          ${(post.tags || []).map((t) => `<span class="blog-pill-badge">${t}</span>`).join('')}
-                        </div>
+                      <div class="single-post__tags">
+                        ${(post.tags || []).map((t) => `<div class="single-post__tag-item">${t}</div>`).join('')}
                       </div>
                     </div>
+
+                    <aside class="single-post__sidebar">
+                      <div class="single-post__sidebar-block">
+                        <h4 class="single-post__sidebar-heading">Artigos Relacionados</h4>
+                        <div class="divider"></div>
+                        <div class="single-post__other-list">
+                          ${relatedPosts.map((rp) => `
+                            <div class="other-post__layout">
+                              <div class="image-container other-post__image">
+                                <img src="${rp.cover_image}" alt="${rp.title}">
+                              </div>
+                              <div class="other-post__body">
+                                <span class="other-post__category">${rp.category}</span>
+                                <a href="./artigo.html?slug=${rp.slug}" class="other-post__title">${rp.title}</a>
+                              </div>
+                            </div>
+                          `).join('')}
+                        </div>
+                      </div>
+                    </aside>
                   </div>
                 </div>
               </div>

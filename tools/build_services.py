@@ -523,11 +523,13 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
         count=1,
     )
 
-    # Hero Banner Background + Remove redundant inline banner box
-    banner_url = svc["banner"]
+    # Hero Banner Background (1440x380 SVG) + Remove redundant inline banner box
+    base_name = svc["slug"].replace("servico-", "").replace(".html", "")
+    hero_bg_url = f"./assets/images/servicos/{base_name}-hero-bg.svg"
+    block_svg_url = f"./assets/images/servicos/{base_name}-block-animated.svg"
     html = html.replace(
         '<section class="section banner-inner-page">',
-        f'<section class="section banner-inner-page service-hero-banner" style="background-image: linear-gradient(180deg, rgba(12, 12, 12, 0.72) 0%, rgba(12, 12, 12, 0.90) 100%), url(\'{banner_url}\');">',
+        f'<section class="section banner-inner-page service-hero-banner" style="background-image: url(\'{hero_bg_url}\');">',
         1,
     )
     html = re.sub(
@@ -536,6 +538,31 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
         html,
         count=1,
     )
+
+    # Sidebar Consultoria Form (only Nome + WhatsApp com máscara e envio para Supabase + WhatsApp)
+    consult_form = f'''                                <form action="/api/leads" method="post" id="service-detail__form" class="form" data-service-slug="{svc["slug"]}" data-service-name="{svc["name"].replace("&", "&amp;")}">
+                                    <div class="form-group">
+                                        <label class="form-label" for="name">Nome Completo</label>
+                                        <input type="text" name="name" id="name" placeholder="Seu nome completo" required>
+                                    </div>
+                                    <div class="form-group">
+                                        <label class="form-label" for="whatsapp">WhatsApp</label>
+                                        <input type="tel" name="whatsapp" id="whatsapp" placeholder="(27) 99965-2302" inputmode="tel" maxlength="15" required>
+                                    </div>
+                                    <button type="submit" class="btn btn-accent-2 w-100">Solicitar Consultoria</button>
+                                </form>'''
+    html = re.sub(
+        r'                                <form action="\./assets/php/form-validation\.php" id="service-detail__form" class="form">[\s\S]*?                                </form>',
+        consult_form,
+        html,
+        count=1,
+    )
+    if "service-lead.js" not in html:
+        html = html.replace(
+            "</body>",
+            '    <script src="./assets/js/service-lead.js" defer></script>\n</body>',
+            1,
+        )
 
     # Sidebar Mais Serviços (all 12)
     sidebar_links = []
@@ -611,7 +638,7 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
                                     </ul>
                                 </div>
                                 <div class="service-detail__block-image image-container animation-box anim-normal anim-delay-300" data-animation="fade-in">
-                                    <img src="{svc["block_img"]}" alt="{svc["name"].replace("&", "&amp;")}">
+                                    <img src="{block_svg_url}" alt="{svc["name"].replace("&", "&amp;")}">
                                 </div>
                             </div>
 
@@ -625,11 +652,6 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
                             </div>
 
                             <div class="service-detail__how-it-works animation-box anim-normal anim-delay-200" data-animation="fade-in">
-
-                                <div class="service-detail__how-image image-container">
-                                    <img src="{svc["how_img"]}" alt="Como Funciona — {svc["name"].replace("&", "&amp;")}">
-                                </div>
-
                                 <div class="service-detail__how-steps">
                                     <h3 class="heading-sm">Como Funciona</h3>
 

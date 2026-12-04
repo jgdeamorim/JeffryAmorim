@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 380" width="1440" height="380" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+  <defs>
+    <linearGradient id="hbg-5" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0D11"/>
+      <stop offset="55%" stop-color="#0E141C"/>
+      <stop offset="100%" stop-color="#091E1B"/>
+    </linearGradient>
+    <radialGradient id="hrg-5" cx="82%" cy="48%" r="42%">
+      <stop offset="0%" stop-color="#00FFC2" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#00FFC2" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B0D11" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="hgrid-5" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="380" fill="url(#hbg-5)"/>
+  <rect width="1440" height="380" fill="url(#hgrid-5)"/>
+  <rect width="1440" height="380" fill="url(#hrg-5)"/>
+
+  <g opacity="0.55">
+    <circle cx="1132" cy="190" r="150" fill="none" stroke="#00FFC2" stroke-opacity="0.22" stroke-width="1.2"/>
+    <circle cx="1132" cy="190" r="102" fill="none" stroke="#00FFC2" stroke-opacity="0.35" stroke-dasharray="8 8" stroke-width="1.5"/>
+    <circle cx="1132" cy="190" r="54" fill="#00FFC2" fill-opacity="0.08" stroke="#00FFC2" stroke-opacity="0.55" stroke-width="1.5"/>
+    <path d="M 760 246 C 900 246, 960 190, 1132 190" fill="none" stroke="#00FFC2" stroke-opacity="0.32" stroke-width="1.6"/>
+    <path d="M 820 134 C 940 134, 980 190, 1132 190" fill="none" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.2"/>
+    <circle cx="1132" cy="190" r="6" fill="#00FFC2"/>
+    <circle cx="880" cy="222" r="4" fill="#00FFC2" fill-opacity="0.8"/>
+    <circle cx="960" cy="148" r="3.5" fill="#FFFFFF" fill-opacity="0.5"/>
+  </g>
+</svg>

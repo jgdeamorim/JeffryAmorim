@@ -150,7 +150,7 @@
     <!-- Main Section -->
     <main>
         <!-- Banner Inner Page Section -->
-        <section class="section banner-inner-page service-hero-banner" style="background-image: linear-gradient(180deg, rgba(12, 12, 12, 0.72) 0%, rgba(12, 12, 12, 0.90) 100%), url('./assets/images/servicos/ui-ux-design-systems-banner.webp');">
+        <section class="section banner-inner-page service-hero-banner" style="background-image: url('./assets/images/servicos/ui-ux-design-systems-hero-bg.svg');">
             <div class="hero-container">
                 <div class="banner-inner__page-layout">
                     <div class="banner-inner__page-title">
@@ -262,18 +262,14 @@
                                     <p>Ops! Não foi possível enviar. Tente novamente.</p>
                                 </div>
 
-                                <form action="./assets/php/form-validation.php" id="service-detail__form" class="form">
+                                <form action="/api/leads" method="post" id="service-detail__form" class="form" data-service-slug="servico-ui-ux-design-systems.html" data-service-name="UI/UX &amp; Design Systems">
                                     <div class="form-group">
-                                        <label class="form-label">Nome Completo</label>
-                                        <input type="text" name="name" id="name" placeholder="Seu nome completo">
+                                        <label class="form-label" for="name">Nome Completo</label>
+                                        <input type="text" name="name" id="name" placeholder="Seu nome completo" required>
                                     </div>
                                     <div class="form-group">
-                                        <label class="form-label">E-mail</label>
-                                        <input type="email" name="email" id="email" placeholder="seu@email.com">
-                                    </div>
-                                    <div class="form-group">
-                                        <label class="form-label">Mensagem</label>
-                                        <textarea name="message" id="message" rows="4" placeholder="Vamos iniciar o seu projeto com Jeferson Amorim"></textarea>
+                                        <label class="form-label" for="whatsapp">WhatsApp</label>
+                                        <input type="tel" name="whatsapp" id="whatsapp" placeholder="(27) 99965-2302" inputmode="tel" maxlength="15" required>
                                     </div>
                                     <button type="submit" class="btn btn-accent-2 w-100">Solicitar Consultoria</button>
                                 </form>
@@ -312,7 +308,7 @@
                                     </ul>
                                 </div>
                                 <div class="service-detail__block-image image-container animation-box anim-normal anim-delay-300" data-animation="fade-in">
-                                    <img src="./assets/images/happy-art-editor-looking-at-computer-monitor-near-SQ9T3TC-1024x683.jpg" alt="UI/UX &amp; Design Systems">
+                                    <img src="./assets/images/servicos/ui-ux-design-systems-block-animated.svg" alt="UI/UX &amp; Design Systems">
                                 </div>
                             </div>
 
@@ -367,11 +363,6 @@
                             </div>
 
                             <div class="service-detail__how-it-works animation-box anim-normal anim-delay-200" data-animation="fade-in">
-
-                                <div class="service-detail__how-image image-container">
-                                    <img src="./assets/images/multi-ethnic-team-collaborating-on-laptop-in-moder-RTPC8ZL-683x1024.jpg" alt="Como Funciona — UI/UX &amp; Design Systems">
-                                </div>
-
                                 <div class="service-detail__how-steps">
                                     <h3 class="heading-sm">Como Funciona</h3>
 
@@ -508,5 +499,6 @@
     <script src="./assets/js/form-script.js"></script>
     <script src="./assets/js/swiper-script.js"></script>
     <script src="./assets/js/agents-demo.js" defer></script>
+    <script src="./assets/js/service-lead.js" defer></script>
 </body>
 </html>

@@ -2809,18 +2809,32 @@ ul{
 }
 
 .service-detail__how-it-works{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 20px;
+    display: block;
 }
 
 .service-detail__how-steps{
-    width: 50%;
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    justify-content: center;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 28px;
+}
+
+.service-detail__how-steps h3{
+    grid-column: 1 / -1;
+}
+
+.service-detail__block-image img{
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+    display: block;
+}
+
+@media (max-width: 767.98px){
+    .service-detail__how-steps{
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
 }
 
 .service-detail__step{

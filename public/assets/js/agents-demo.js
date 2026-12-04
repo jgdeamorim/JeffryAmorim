@@ -4,6 +4,7 @@
 
   const state = {
     step: 'choose',
+    sourcePage: 'testar-agentes',
     lead: { name: '', whatsapp: '' },
     sessions: {
       chatbot: { turn: 0, history: [], done: false, requireLead: false },
@@ -12,6 +13,7 @@
   };
 
   let modalEl = null;
+  let dockEl = null;
 
   function createEl(tag, className, text) {
     const el = document.createElement(tag);
@@ -339,6 +341,7 @@
           mode,
           message: text,
           turn: sess.turn,
+          sourcePage: state.sourcePage,
           lead: state.lead,
           history: sess.history,
         }),
@@ -395,24 +398,51 @@
     }
   }
 
-  function openModal() {
+  function openModal(triggerEl) {
+    const pagePath = window.location.pathname || '/';
+    const ctaTag = triggerEl?.getAttribute('data-cta-tag') || 'testar_agentes';
+    state.sourcePage = `${pagePath}#${ctaTag}`;
     const modal = buildModal();
     modal.classList.add('is-open');
+    if (dockEl) dockEl.classList.add('is-hidden');
     document.body.style.overflow = 'hidden';
   }
 
   function closeModal() {
     if (!modalEl) return;
     modalEl.classList.remove('is-open');
+    if (dockEl) dockEl.classList.remove('is-hidden');
     document.body.style.overflow = '';
   }
 
+  function mountDock() {
+    if (dockEl) return;
+    const dock = createEl('div', 'agents-dock');
+    dock.innerHTML = `
+      <button type="button" class="agents-dock__pill" aria-haspopup="dialog" data-cta-tag="dock_falar_com_agente" aria-label="Falar com Agente — Site ou WhatsApp">
+        <span class="agents-dock__marks" aria-hidden="true">
+          <span class="agents-dock__mark agents-dock__mark--site"><i class="fa-solid fa-window-maximize"></i></span>
+          <span class="agents-dock__mark agents-dock__mark--wa"><i class="fa-brands fa-whatsapp"></i></span>
+        </span>
+        <span class="agents-dock__copy">
+          <strong>Falar com Agente</strong>
+          <small>Site ou WhatsApp</small>
+        </span>
+        <span class="agents-dock__go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+      </button>
+    `;
+    document.body.appendChild(dock);
+    dockEl = dock;
+    dock.querySelector('.agents-dock__pill').addEventListener('click', (ev) => openModal(ev.currentTarget));
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    mountDock();
     document.querySelectorAll('.agents-test-link').forEach((btn) => {
       btn.removeAttribute('disabled');
       btn.setAttribute('aria-label', 'Testar Agentes — Chatbot e Agente de IA ao vivo');
       btn.setAttribute('title', 'Testar Agentes de IA ao vivo');
-      btn.addEventListener('click', openModal);
+      btn.addEventListener('click', (ev) => openModal(ev.currentTarget));
     });
   });
 })();

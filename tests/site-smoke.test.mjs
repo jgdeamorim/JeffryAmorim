@@ -205,4 +205,13 @@ test('Testar Agentes split-to-rail modal, RAG ontology, and Workers AI endpoint 
   assert.match(workerTs, /MAX_TURNS\s*=\s*6/);
   assert.match(workerTs, /JAILBREAK_PATTERNS/);
   assert.match(workerTs, /@cf\/meta\/llama-3\.3-70b-instruct-fp8-fast/);
+  assert.match(workerTs, /sanitizeSourcePage/);
+
+  const headersFile = await readFile(path.join(root, 'public/_headers'), 'utf8');
+  assert.match(headersFile, /max-age=0,\s*must-revalidate/);
+  assert.match(headersFile, /max-age=31536000,\s*immutable/);
+
+  const demoJs = await readFile(path.join(root, 'public/assets/js/agents-demo.js'), 'utf8');
+  assert.match(demoJs, /dock_falar_com_agente/);
+  assert.match(html, /data-cta-tag="header_testar_agentes"/);
 });

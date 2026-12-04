@@ -1,0 +1,13 @@
+{
+  "routes": [
+    {
+      "routePath": "/api/agents/chat",
+      "mountPath": "/api/agents",
+      "method": "POST",
+      "module": [
+        "api/agents/chat.ts:onRequestPost"
+      ]
+    }
+  ],
+  "baseURL": "/"
+}

@@ -387,7 +387,142 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .agent-widget, .agent-toast, .agent-typing b { animation: none; }
+  .agent-widget, .agent-toast, .agent-typing b, .agents-dock__pill { animation: none; transition: none; }
+}
+
+/* ============================================================
+   Floating Widget Dock ("Falar com Agente · Site ou WhatsApp")
+   ============================================================ */
+.agents-dock {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 9990;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.agents-dock.is-hidden {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+}
+
+.agents-dock__pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 9px 10px 9px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(0, 255, 194, 0.38);
+  background: rgba(12, 12, 12, 0.92);
+  backdrop-filter: blur(14px);
+  color: #ffffff;
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.48), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  cursor: pointer;
+  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.agents-dock__pill:hover {
+  transform: translateY(-2px);
+  border-color: #00ffc2;
+  box-shadow: 0 18px 42px rgba(0, 255, 194, 0.16);
+}
+
+.agents-dock__marks {
+  display: inline-flex;
+  align-items: center;
+}
+
+.agents-dock__mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #0c0c0c;
+  font-size: 0.95rem;
+}
+
+.agents-dock__mark--site {
+  background: linear-gradient(135deg, #2563eb, #0ea5e9);
+  color: #ffffff;
+  z-index: 1;
+}
+
+.agents-dock__mark--wa {
+  background: linear-gradient(135deg, #10b981, #00ffc2);
+  color: #0c0c0c;
+  margin-left: -10px;
+  z-index: 2;
+}
+
+.agents-dock__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.2;
+}
+
+.agents-dock__copy strong {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.agents-dock__copy small {
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #00ffc2;
+}
+
+.agents-dock__go {
+  width: 34px;
+  height: 34px;
+  border-radius: 999px;
+  background: #ffffff;
+  color: #0c0c0c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.22s ease, background 0.22s ease;
+}
+
+.agents-dock__pill:hover .agents-dock__go {
+  transform: translateX(2px);
+  background: #00ffc2;
+}
+
+@media (max-width: 640px) {
+  .agents-dock {
+    right: 14px;
+    bottom: 14px;
+  }
+
+  .agents-dock__pill {
+    gap: 9px;
+    padding: 7px 8px 7px 10px;
+  }
+
+  .agents-dock__mark {
+    width: 30px;
+    height: 30px;
+    font-size: 0.85rem;
+  }
+
+  .agents-dock__copy strong {
+    font-size: 0.82rem;
+  }
+
+  .agents-dock__copy small {
+    font-size: 0.7rem;
+  }
+
+  .agents-dock__go {
+    width: 30px;
+    height: 30px;
+  }
 }
 
 .agent-pane.is-active {

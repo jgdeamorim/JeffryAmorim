@@ -26,6 +26,7 @@ interface ChatRequest {
   message?: string;
   turn?: number;
   selectedService?: string;
+  sourcePage?: string;
   lead?: LeadInfo;
   history?: Array<{ role: 'user' | 'assistant'; content: string }>;
 }
@@ -116,17 +117,25 @@ function retrieveServices(query: string, selectedService?: string): ServiceNode[
   return services.slice(0, 2);
 }
 
+function sanitizeSourcePage(raw: unknown): string {
+  if (typeof raw !== 'string') return 'testar-agentes';
+  const cleaned = raw.replace(/[^a-zA-Z0-9/_#.-]/g, '').slice(0, 120);
+  return cleaned || 'testar-agentes';
+}
+
 function buildBriefingText(params: {
   name: string;
   whatsapp: string;
   mode: string;
   intent: string;
+  sourcePage: string;
   services: ServiceNode[];
   lastMessage: string;
 }): string {
   const svcNames = params.services.map((s) => s.name).join(' + ');
   return [
     `Olá Jeferson! Vim pelo Testar Agentes (${params.mode === 'chatbot' ? 'Chatbot Estruturado' : 'Agente Generativo'}).`,
+    `Origem: ${params.sourcePage}`,
     `Nome: ${params.name}`,
     `WhatsApp: ${params.whatsapp}`,
     `Foco (${params.intent}): ${svcNames}`,
@@ -179,6 +188,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   const mode = body.mode === 'chatbot' ? 'chatbot' : 'generative';
   const message = sanitizeMessage(body.message);
   const turn = Math.min(Math.max(Number(body.turn) || 1, 1), MAX_TURNS);
+  const sourcePage = sanitizeSourcePage(body.sourcePage);
   const lead = isValidLead(body.lead);
 
   if (!message) {
@@ -230,6 +240,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       whatsapp: lead.whatsapp,
       mode,
       intent,
+      sourcePage,
       services: matchedServices,
       lastMessage: message,
     });
@@ -241,7 +252,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       service_slugs: matchedServices.map((s) => s.slug),
       briefing: briefingText,
       turns_count: turn,
-      source_page: 'testar-agentes',
+      source_page: sourcePage,
     });
     const whatsappUrl = `https://wa.me/${ragData.brand.whatsapp}?text=${encodeURIComponent(briefingText)}`;
     return jsonResponse({

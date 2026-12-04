@@ -2837,6 +2837,29 @@ ul{
     }
 }
 
+/* ============================================================
+   Mobile-First App-Like Ergonomics (ADR-0018)
+   ============================================================ */
+.mobile-menu-layer .sidebar{
+    overscroll-behavior: contain;
+    padding-bottom: calc(24px + env(safe-area-inset-bottom, 0px));
+}
+
+.btn,
+.nav-link,
+.sidebar-link,
+.agents-test-link,
+.hero-action{
+    touch-action: manipulation;
+    -webkit-tap-highlight-color: transparent;
+}
+
+.btn:active,
+.agents-test-link:active,
+.hero-action:active{
+    transform: scale(0.97);
+}
+
 @media (max-width: 767.98px){
     .service-detail__how-steps{
         grid-template-columns: 1fr;

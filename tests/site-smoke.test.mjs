@@ -133,10 +133,12 @@ test('all 12 service detail pages exist, have Service JSON-LD, and are linked in
     'servico-conteudo-redes-sociais.html',
     'servico-trafego-pago-ads-marketplaces.html',
   ];
+  const servicosHtml = await readFile(path.join(site, 'servicos.html'), 'utf8');
   for (const slug of serviceSlugs) {
     const content = await readFile(path.join(site, slug), 'utf8');
     assert.match(content, /"@type":\s*"Service"/, `missing Service JSON-LD in ${slug}`);
     assert.match(html, new RegExp(slug.replace('.', '\\.')), `missing mega-menu link to ${slug} in index.html`);
+    assert.match(servicosHtml, new RegExp(slug.replace('.', '\\.')), `missing service card ${slug} in servicos.html`);
   }
 });
 

@@ -695,19 +695,45 @@ def main() -> None:
                 updated_pages += 1
     print(f"Updated mega-menu in {updated_pages} HTML pages")
 
-    # 3. Update servicos.html "Ver Serviço" buttons to dedicated pages
+    # 3. Render all 12 services in servicos.html preserving mobile anchor IDs
+    anchor_map = {
+        "servico-sites-landing-pages.html": "desenvolvimento-web",
+        "servico-lojas-virtuais.html": "lojas-virtuais",
+        "servico-automacao-erp-crm-nfe.html": "automacao-erp",
+        "servico-agentes-ia.html": "agentes-ia",
+        "servico-hiper-automacao.html": "hiper-automacao",
+    }
+    icons = ["./assets/images/Icon-2.png", "./assets/images/Icon-4.png", "./assets/images/Icon-3.png"]
+    cards_html = []
+    for idx, svc in enumerate(SERVICES):
+        anchor_id = anchor_map.get(svc["slug"], svc["slug"].replace("servico-", "").replace(".html", ""))
+        icon_src = icons[idx % len(icons)]
+        name_html = svc["name"].replace("&", "&amp;")
+        desc_html = svc["short_desc"].replace("&", "&amp;")
+        cards_html.append(
+            f'''                        <div class="service__item">
+                            <div class="service__item-icon">
+                                <img src="{icon_src}" alt="Ícone de {name_html}">
+                            </div>
+                            <div class="service__item-body">
+                                <h3 id="{anchor_id}" class="heading-sm">{name_html}</h3>
+                                <p>{desc_html}</p>
+                            </div>
+                            <div class="service__item-cta">
+                                <a href="./{svc["slug"]}" class="btn btn-accent-2">Ver Serviço</a>
+                            </div>
+                        </div>'''
+        )
     servicos_file = PUBLIC / "servicos.html"
     servicos_src = servicos_file.read_text(encoding="utf-8")
-    replacements = [
-        "./servico-sites-landing-pages.html",
-        "./servico-lojas-virtuais.html",
-        "./servico-automacao-erp-crm-nfe.html",
-        "./servico-agentes-ia.html",
-        "./servico-hiper-automacao.html",
-    ]
-    for target in replacements:
-        servicos_src = servicos_src.replace('href="./servico-detalhe.html"', f'href="{target}"', 1)
+    servicos_src = re.sub(
+        r'                    <div class="service__list-container">[\s\S]*?                    </div>\n\n                    <div class="service__heading-container">',
+        '                    <div class="service__list-container">\n\n' + "\n\n".join(cards_html) + '\n\n                    </div>\n\n                    <div class="service__heading-container">',
+        servicos_src,
+        count=1,
+    )
     servicos_file.write_text(servicos_src, encoding="utf-8")
+    print(f"Updated servicos.html with all {len(SERVICES)} service cards")
     print("Updated servicos.html Ver Serviço links")
 
 

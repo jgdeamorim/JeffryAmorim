@@ -150,9 +150,9 @@
         width: 79%;
     }
     .coming-soon__social-icon{
-        width: 35px;
-        height: 35px;
-        font-size: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
     }
     .breadcrumb a,
     .breadcrumb .separator{
@@ -223,9 +223,9 @@
         height: 258px;
     }
     .technical-expertise__skill-list .skill-item__icon{
-        width: 35px;
-        height: 35px;
-        font-size: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
     }
     .offered-expertise-content{
         width: 100%;

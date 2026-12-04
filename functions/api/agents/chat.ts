@@ -140,7 +140,7 @@ async function persistLeadToSupabase(
 ): Promise<boolean> {
   if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return false;
   try {
-    const res = await fetch(`${env.SUPABASE_URL.replace(/\/$/, '')}/rest/v1/leads`, {
+    const res = await fetch(`${env.SUPABASE_URL.replace(/\/$/, '')}/rest/v1/jeffrydev_leads`, {
       method: 'POST',
       headers: {
         'Content-Type': 'application/json',

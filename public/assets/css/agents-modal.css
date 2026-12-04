@@ -501,10 +501,22 @@
   background: #00ffc2;
 }
 
+@media (max-width: 991.98px) {
+  .agents-dock {
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    transform: none;
+  }
+
+  .agents-dock.is-hidden {
+    transform: translateY(12px);
+  }
+}
+
 @media (max-width: 640px) {
   .agents-dock {
-    right: 14px;
-    bottom: 14px;
+    right: 12px;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
   }
 
   .agents-dock__pill {

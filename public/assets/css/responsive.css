@@ -1982,17 +1982,18 @@
 
     .home-cta-social-container {
         width: 100%;
-        flex-direction: row;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 8px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
     }
 
     .home-cta-social-item {
         min-height: 44px;
-        gap: 6px;
-        padding-inline: 11px;
-        font-size: 12px;
+        justify-content: center;
+        gap: 5px;
+        padding-inline: 6px;
+        font-size: 11.5px;
+        white-space: nowrap;
     }
 }
 
@@ -2010,9 +2011,9 @@
 
     .home-cta-social-item {
         min-height: 44px;
-        gap: 6px;
-        padding-inline: 10px;
-        font-size: 12px;
+        gap: 4px;
+        padding-inline: 4px;
+        font-size: 11px;
     }
 }
 
@@ -2023,7 +2024,22 @@
 @media screen and (max-width: 991.98px) {
     html {
         scroll-padding-top: 84px;
-        scroll-padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px));
+        scroll-padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .section.pt-0 {
+        padding-top: 0;
+        padding-bottom: 72px;
+    }
+
+    .contact-cta-banner {
+        padding-top: 84px;
+        padding-bottom: 84px;
     }
 
     /* Prevent inner-page long words (e.g. carreira.html H1) from triggering mobile zoom-out */
@@ -2062,12 +2078,13 @@
         max-width: 100%;
     }
 
-    /* WCAG 2.5.5: Minimum 44x44px touch targets for interactive controls */
+    /* WCAG 2.5.5: Minimum 44x44px touch targets for primary interactive controls */
     .btn,
     .btn-accent,
     .btn-accent-2,
     .btn-accent-outline,
-    .btn-sm {
+    .btn-sm,
+    .footer-redesign__socials a {
         min-height: 44px;
         min-width: 44px;
         touch-action: manipulation;
@@ -2100,25 +2117,57 @@
         touch-action: manipulation;
     }
 
-    .footer-redesign a:not(.btn) {
-        min-height: 44px;
-        min-width: 44px;
-        display: inline-flex;
-        align-items: center;
-        touch-action: manipulation;
-    }
-
-    /* Ensure footer scrolls completely clear above floating .agents-dock */
+    /* Ensure footer scrolls cleanly above bottom-anchored .agents-dock */
     .footer-redesign {
-        padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px)) !important;
+        padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
     }
 }
 
 @media screen and (max-width: 767.98px) {
-    /* Mobile 4-col safe horizontal padding */
+    /* Mobile 4-col safe horizontal padding & compact vertical rhythm */
     .hero-container {
         padding-left: max(16px, env(safe-area-inset-left, 0px));
         padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+
+    .banner-home__page-layout {
+        padding-bottom: 72px;
+    }
+
+    .section {
+        padding-top: 52px;
+        padding-bottom: 52px;
+    }
+
+    .section.pt-0 {
+        padding-top: 0;
+        padding-bottom: 52px;
+    }
+
+    .banner-inner-page {
+        padding-top: 96px;
+        padding-bottom: 28px;
+    }
+
+    .contact-cta-banner,
+    .testimonial-banner {
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+
+    .footer-redesign {
+        padding-top: 36px;
+    }
+
+    .footer-redesign__cols {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 16px;
+    }
+
+    .footer-redesign__list a {
+        padding-block: 5px;
+        display: inline-block;
+        line-height: 1.4;
     }
 
     /* Prevent iOS Safari auto-zoom on all mobile form fields */

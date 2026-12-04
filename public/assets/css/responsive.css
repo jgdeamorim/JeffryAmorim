@@ -2123,40 +2123,62 @@
     }
 }
 
+@media screen and (max-width: 480px) {
+    /* Clean 64px mobile app bar (Logo + Hamburger, matching Profitize; CTA lives in drawer & Hero) */
+    .site-header .project-launch-link {
+        display: none;
+    }
+}
+
 @media screen and (max-width: 767.98px) {
-    /* Mobile 4-col safe horizontal padding & compact vertical rhythm */
+    /* Mobile 4-col safe horizontal padding (20px Profitize gutter) & unilateral vertical rhythm */
     .hero-container {
-        padding-left: max(16px, env(safe-area-inset-left, 0px));
-        padding-right: max(16px, env(safe-area-inset-right, 0px));
+        padding-left: max(20px, env(safe-area-inset-left, 0px));
+        padding-right: max(20px, env(safe-area-inset-right, 0px));
+    }
+
+    .site-header .navbar-container {
+        padding: 10px 20px;
+        min-height: 64px;
+    }
+
+    .banner-home {
+        min-height: var(--vvh, 100dvh);
     }
 
     .banner-home__page-layout {
-        padding-bottom: 72px;
+        min-height: var(--vvh, 100dvh);
+        padding: 72px 0 74px;
     }
 
     .section {
-        padding-top: 52px;
-        padding-bottom: 52px;
+        padding-top: 56px;
+        padding-bottom: 0;
     }
 
     .section.pt-0 {
-        padding-top: 0;
-        padding-bottom: 52px;
+        padding-top: 40px;
+        padding-bottom: 0;
     }
 
     .banner-inner-page {
-        padding-top: 96px;
-        padding-bottom: 28px;
+        padding-top: 92px;
+        padding-bottom: 24px;
     }
 
-    .contact-cta-banner,
-    .testimonial-banner {
+    .contact-cta-banner {
+        margin-top: 56px;
         padding-top: 56px;
         padding-bottom: 56px;
     }
 
+    .testimonial-banner {
+        padding-top: 56px;
+        padding-bottom: 48px;
+    }
+
     .footer-redesign {
-        padding-top: 36px;
+        padding-top: 40px;
     }
 
     .footer-redesign__cols {

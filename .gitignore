@@ -7,3 +7,5 @@ apps/web/dist/
 releases/
 .secret/
 self/
+.wrangler/
+tools/__pycache__/

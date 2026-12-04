@@ -2148,7 +2148,15 @@
 
     .banner-home__page-layout {
         min-height: var(--vvh, 100dvh);
-        padding: 72px 0 74px;
+        justify-content: flex-start;
+        gap: 24px;
+        padding: 84px 0 88px;
+    }
+
+    .banner-home__hero-heading-container {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 12px;
+        margin: 0;
     }
 
     .section {

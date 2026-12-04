@@ -79,6 +79,13 @@ for (const file of htmlFiles) {
     .replace(/<aside class="mobile-menu-layer">[\s\S]*?<\/aside>/, canonicalMobileMenu)
     .replace(/<footer[\s\S]*?<\/footer>/, canonicalFooter)
 
+  if (!next.includes('agents-modal.css')) {
+    next = next.replace('</head>', '    <link rel="stylesheet" href="./assets/css/agents-modal.css">\n</head>')
+  }
+  if (!next.includes('agents-demo.js')) {
+    next = next.replace('</body>', '    <script src="./assets/js/agents-demo.js" defer></script>\n</body>')
+  }
+
   for (const { name, targetMatchers } of sharedSections) {
     const block = canonicalSections[name]
     if (!block) continue

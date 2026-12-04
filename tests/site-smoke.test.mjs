@@ -191,3 +191,18 @@ test('shared sections across public pages stay manifested from index.html withou
     }
   }
 });
+
+test('Testar Agentes split-to-rail modal, RAG ontology, and Workers AI endpoint are wired', async () => {
+  assert.doesNotMatch(html, /class="agents-test-link"[^>]*\bdisabled\b/);
+  assert.match(html, /agents-modal\.css/);
+  assert.match(html, /agents-demo\.js/);
+
+  const ragRaw = await readFile(path.join(root, 'functions/data/services-rag.json'), 'utf8');
+  const rag = JSON.parse(ragRaw);
+  assert.equal(rag.services.length, 12);
+
+  const workerTs = await readFile(path.join(root, 'functions/api/agents/chat.ts'), 'utf8');
+  assert.match(workerTs, /MAX_TURNS\s*=\s*6/);
+  assert.match(workerTs, /JAILBREAK_PATTERNS/);
+  assert.match(workerTs, /@cf\/meta\/llama-3\.3-70b-instruct-fp8-fast/);
+});

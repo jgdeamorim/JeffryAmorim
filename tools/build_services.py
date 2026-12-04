@@ -523,12 +523,16 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
         count=1,
     )
 
-    # Service banner image
+    # Hero Banner Background + Remove redundant inline banner box
+    banner_url = svc["banner"]
+    html = html.replace(
+        '<section class="section banner-inner-page">',
+        f'<section class="section banner-inner-page service-hero-banner" style="background-image: linear-gradient(180deg, rgba(12, 12, 12, 0.72) 0%, rgba(12, 12, 12, 0.90) 100%), url(\'{banner_url}\');">',
+        1,
+    )
     html = re.sub(
-        r'<div class="service-detail__banner">\s*<div class="spacer"></div>\s*</div>',
-        f'''<div class="service-detail__banner" style="background-image:none; overflow:hidden;">
-                        <img src="{svc["banner"]}" alt="{svc["name"].replace("&", "&amp;")}" style="width:100%; height:500px; object-fit:cover; display:block; border-radius:20px;">
-                    </div>''',
+        r'\s*<div class="service-detail__banner">\s*<div class="spacer"></div>\s*</div>',
+        "",
         html,
         count=1,
     )

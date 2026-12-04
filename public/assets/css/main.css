@@ -1842,6 +1842,27 @@ ul{
     justify-content: flex-end;
 }
 
+.banner-inner-page.service-hero-banner{
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    padding: 170px 20px 80px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+@media (max-width: 991.98px){
+    .banner-inner-page.service-hero-banner{
+        padding: 130px 16px 56px;
+    }
+    .banner-inner-page.service-hero-banner .banner-inner__page-layout{
+        flex-direction: column;
+        gap: 20px;
+    }
+    .banner-inner-page.service-hero-banner .banner-inner__page-title{
+        width: 100%;
+    }
+}
+
 /* =======================
     16.3 Banner Notfound Style
 ======================= */

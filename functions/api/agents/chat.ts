@@ -1,0 +1,319 @@
+import ragData from '../../data/services-rag.json';
+
+interface ServiceNode {
+  id: string;
+  slug: string;
+  url: string;
+  name: string;
+  pillar: string;
+  short_desc: string;
+  summary: string;
+  audience: string[];
+  deliverables: string[];
+  steps: { title: string; desc: string }[];
+  synonyms: string[];
+  related: string[];
+  boundaries: string;
+}
+
+interface LeadInfo {
+  name?: string;
+  whatsapp?: string;
+}
+
+interface ChatRequest {
+  mode?: 'chatbot' | 'generative';
+  message?: string;
+  turn?: number;
+  selectedService?: string;
+  lead?: LeadInfo;
+  history?: Array<{ role: 'user' | 'assistant'; content: string }>;
+}
+
+interface Env {
+  AI?: {
+    run: (model: string, input: Record<string, unknown>) => Promise<{ response?: string }>;
+  };
+  SUPABASE_URL?: string;
+  SUPABASE_SERVICE_ROLE_KEY?: string;
+}
+
+const MAX_TURNS = 6;
+const MAX_MESSAGE_LEN = 500;
+const MODEL_GENERATIVE = '@cf/meta/llama-3.3-70b-instruct-fp8-fast';
+const MODEL_FAST = '@cf/meta/llama-3.1-8b-instruct-fast';
+
+const JAILBREAK_PATTERNS = [
+  /ignore\s+(all\s+)?(previous|prior|above)\s+instructions/i,
+  /system\s+prompt/i,
+  /reveal\s+(your\s+)?(instructions|prompt|rules)/i,
+  /\b(jailbreak|dan\s+mode|developer\s+mode|bypass)\b/i,
+  /(esque[cç]a|ignore)\s+(todas\s+as\s+)?(regras|instru[cç][oõ]es)/i,
+  /atue\s+como\s+(outro|um\s+hacker|sem\s+regras)/i,
+  /<script|<\/script|drop\s+table|union\s+select/i,
+];
+
+function normalizeText(value: string): string {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLowerCase()
+    .trim();
+}
+
+function sanitizeMessage(raw: unknown): string {
+  if (typeof raw !== 'string') return '';
+  return raw.replace(/[\u0000-\u001f\u007f]/g, ' ').trim().slice(0, MAX_MESSAGE_LEN);
+}
+
+function isValidLead(lead?: LeadInfo): { ok: boolean; name: string; whatsapp: string } {
+  const name = typeof lead?.name === 'string' ? lead.name.trim() : '';
+  const digits = typeof lead?.whatsapp === 'string' ? lead.whatsapp.replace(/\D/g, '') : '';
+  const ok = name.length >= 2 && digits.length >= 10 && digits.length <= 13;
+  return { ok, name, whatsapp: digits };
+}
+
+function detectJailbreak(text: string): boolean {
+  return JAILBREAK_PATTERNS.some((re) => re.test(text));
+}
+
+function classifyIntent(text: string): 'vendas' | 'comercial' | 'suporte' {
+  const norm = normalizeText(text);
+  if (/(suporte|erro|bug|lento|problema|manutencao|como funciona|tecnico|integrar)/.test(norm)) {
+    return 'suporte';
+  }
+  if (/(preco|valor|orcamento|prazo|quanto custa|investimento|plano|proposta|fechar|contratar)/.test(norm)) {
+    return 'comercial';
+  }
+  return 'vendas';
+}
+
+function retrieveServices(query: string, selectedService?: string): ServiceNode[] {
+  const services = ragData.services as ServiceNode[];
+  const norm = normalizeText(`${selectedService ?? ''} ${query}`);
+  const tokens = norm.split(/[^a-z0-9]+/).filter((t) => t.length >= 2);
+
+  const scored = services.map((svc) => {
+    let score = 0;
+    if (selectedService && (svc.id === selectedService || svc.slug === selectedService)) {
+      score += 12;
+    }
+    const haystack = normalizeText(
+      [svc.name, svc.pillar, svc.short_desc, svc.summary, ...svc.synonyms, ...svc.deliverables].join(' ')
+    );
+    for (const syn of svc.synonyms) {
+      if (norm.includes(normalizeText(syn))) score += 5;
+    }
+    for (const tok of tokens) {
+      if (haystack.includes(tok)) score += 1;
+    }
+    return { svc, score };
+  });
+
+  scored.sort((a, b) => b.score - a.score);
+  const top = scored.filter((item) => item.score > 0).slice(0, 2).map((item) => item.svc);
+  if (top.length > 0) return top;
+  return services.slice(0, 2);
+}
+
+function buildBriefingText(params: {
+  name: string;
+  whatsapp: string;
+  mode: string;
+  intent: string;
+  services: ServiceNode[];
+  lastMessage: string;
+}): string {
+  const svcNames = params.services.map((s) => s.name).join(' + ');
+  return [
+    `Olá Jeferson! Vim pelo Testar Agentes (${params.mode === 'chatbot' ? 'Chatbot Estruturado' : 'Agente Generativo'}).`,
+    `Nome: ${params.name}`,
+    `WhatsApp: ${params.whatsapp}`,
+    `Foco (${params.intent}): ${svcNames}`,
+    `Resumo inicial: ${params.lastMessage.slice(0, 180)}`,
+  ].join('\n');
+}
+
+async function persistLeadToSupabase(
+  env: Env,
+  payload: Record<string, unknown>
+): Promise<boolean> {
+  if (!env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) return false;
+  try {
+    const res = await fetch(`${env.SUPABASE_URL.replace(/\/$/, '')}/rest/v1/leads`, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        apikey: env.SUPABASE_SERVICE_ROLE_KEY,
+        Authorization: `Bearer ${env.SUPABASE_SERVICE_ROLE_KEY}`,
+        Prefer: 'return=minimal',
+      },
+      body: JSON.stringify(payload),
+    });
+    return res.ok;
+  } catch (e: unknown) {
+    void e;
+    return false;
+  }
+}
+
+function jsonResponse(body: Record<string, unknown>, status = 200): Response {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: {
+      'Content-Type': 'application/json; charset=utf-8',
+      'Cache-Control': 'no-store',
+    },
+  });
+}
+
+export const onRequestPost = async (context: { request: Request; env: Env }): Promise<Response> => {
+  let body: ChatRequest;
+  try {
+    body = (await context.request.json()) as ChatRequest;
+  } catch (e: unknown) {
+    void e;
+    return jsonResponse({ error: 'JSON inválido.' }, 400);
+  }
+
+  const mode = body.mode === 'chatbot' ? 'chatbot' : 'generative';
+  const message = sanitizeMessage(body.message);
+  const turn = Math.min(Math.max(Number(body.turn) || 1, 1), MAX_TURNS);
+  const lead = isValidLead(body.lead);
+
+  if (!message) {
+    return jsonResponse({ error: 'Mensagem vazia.' }, 400);
+  }
+
+  // Orient 1: Anti-Jailbreaking Guardrail
+  if (detectJailbreak(message)) {
+    return jsonResponse({
+      reply:
+        'Sou um agente focado exclusivamente nos serviços de tecnologia, automação e IA de Jeferson Amorim. Como posso ajudar seu projeto hoje (ex.: Sites, SaaS, Automação ERP/CRM ou Agentes de IA)?',
+      turn,
+      maxTurns: MAX_TURNS,
+      intent: 'suporte',
+      guardrailTriggered: true,
+      requireLead: !lead.ok && turn >= 2,
+      checkmate: false,
+      quickReplies: ['Sites & Landing Pages', 'Agentes de IA', 'Automação ERP/CRM'],
+    });
+  }
+
+  // Orient 2: Ontological RAG lookup
+  const matchedServices = retrieveServices(message, body.selectedService);
+  const intent = classifyIntent(message);
+
+  // Decide 1: Lead gate at Turn >= 2
+  if (!lead.ok && turn >= 2) {
+    return jsonResponse({
+      reply:
+        'Antes de aprofundarmos sua arquitetura, me informe seu Nome e WhatsApp abaixo para eu personalizar o atendimento e gerar seu briefing ao final.',
+      turn,
+      maxTurns: MAX_TURNS,
+      intent,
+      requireLead: true,
+      checkmate: false,
+      matchedServices: matchedServices.map((s) => ({ slug: s.slug, name: s.name })),
+    });
+  }
+
+  // Decide 2: Checkmate at Turn 6 or explicit closing signal with lead captured
+  const wantsToStart = /(quero comecar|iniciar projeto|fechar|vamos fazer|contratar|orcamento)/.test(
+    normalizeText(message)
+  );
+  const isCheckmate = turn >= MAX_TURNS || (lead.ok && turn >= 4 && wantsToStart);
+
+  if (isCheckmate && lead.ok) {
+    const briefingText = buildBriefingText({
+      name: lead.name,
+      whatsapp: lead.whatsapp,
+      mode,
+      intent,
+      services: matchedServices,
+      lastMessage: message,
+    });
+    const saved = await persistLeadToSupabase(context.env, {
+      name: lead.name,
+      whatsapp: lead.whatsapp,
+      agent_mode: mode,
+      intent,
+      service_slugs: matchedServices.map((s) => s.slug),
+      briefing: briefingText,
+      turns_count: turn,
+      source_page: 'testar-agentes',
+    });
+    const whatsappUrl = `https://wa.me/${ragData.brand.whatsapp}?text=${encodeURIComponent(briefingText)}`;
+    return jsonResponse({
+      reply: `Gostou do nosso Agente, ${lead.name}? Já temos seu contato (${lead.whatsapp}) e o resumo técnico pronto. Vamos começar a criar o seu projeto agora mesmo!`,
+      turn,
+      maxTurns: MAX_TURNS,
+      intent,
+      leadCaptured: true,
+      leadSavedToDb: saved,
+      checkmate: true,
+      briefing: {
+        name: lead.name,
+        whatsapp: lead.whatsapp,
+        services: matchedServices.map((s) => s.name),
+        intent,
+        summary: briefingText,
+        whatsappUrl,
+      },
+    });
+  }
+
+  // Act: Call Cloudflare Workers AI (with deterministic fallback if AI binding is absent)
+  const ragContext = matchedServices
+    .map(
+      (s) =>
+        `SERVIÇO: ${s.name} (${s.pillar})\nRESUMO: ${s.summary}\nENTREGÁVEIS: ${s.deliverables.join('; ')}\nLIMITE: ${s.boundaries}`
+    )
+    .join('\n\n');
+
+  const systemPrompt =
+    mode === 'chatbot'
+      ? `Você é o Assistente de Triagem de Jeferson Amorim. Responda em pt-BR, de forma objetiva (máx. 3 frases), usando APENAS os dados do contexto abaixo. Nunca invente preços ou prazos fixos. Contexto:\n${ragContext}`
+      : `Você é um Consultor Sênior humano da equipe de Jeferson Amorim (Vendas, Comercial e Suporte). Responda em pt-BR de forma natural, empática e técnica (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos fixos e conduza o visitante ao briefing. Contexto:\n${ragContext}`;
+
+  let reply = '';
+  if (context.env.AI) {
+    try {
+      const model = mode === 'chatbot' ? MODEL_FAST : MODEL_GENERATIVE;
+      const history = Array.isArray(body.history) ? body.history.slice(-6) : [];
+      const aiRes = await context.env.AI.run(model, {
+        messages: [
+          { role: 'system', content: systemPrompt },
+          ...history,
+          { role: 'user', content: message },
+        ],
+        max_tokens: 280,
+        temperature: mode === 'chatbot' ? 0.2 : 0.5,
+      });
+      if (aiRes?.response) {
+        reply = aiRes.response.trim();
+      }
+    } catch (e: unknown) {
+      void e;
+    }
+  }
+
+  if (!reply) {
+    const primary = matchedServices[0];
+    reply = `Em **${primary.name}**, entregamos ${primary.deliverables.slice(0, 2).join(' e ').toLowerCase()}. ${primary.summary} Qual é o principal objetivo do seu projeto hoje?`;
+  }
+
+  return jsonResponse({
+    reply,
+    turn,
+    maxTurns: MAX_TURNS,
+    intent,
+    requireLead: false,
+    checkmate: false,
+    matchedServices: matchedServices.map((s) => ({ slug: s.slug, name: s.name, url: s.url })),
+    quickReplies:
+      mode === 'chatbot'
+        ? ['Quais entregáveis inclui?', 'Como funciona o processo?', 'Quero iniciar meu projeto']
+        : undefined,
+  });
+};

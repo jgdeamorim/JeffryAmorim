@@ -58,12 +58,27 @@ test('desktop and mobile navigation use the requested Portuguese labels and dest
   const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'em-breve.html', 'bio.html'].includes(name));
   const servicePage = await readFile(path.join(site, 'servicos.html'), 'utf8');
   const serviceIds = new Set([...servicePage.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
-  const requiredServices = ['desenvolvimento-web', 'lojas-virtuais', 'automacao-erp', 'agentes-ia', 'hiper-automacao'];
+  const requiredServicePages = [
+    'servico-sites-landing-pages.html',
+    'servico-lojas-virtuais.html',
+    'servico-ui-ux-design-systems.html',
+    'servico-seo-aeo-geo-gmb.html',
+    'servico-sistemas-full-stack-saas.html',
+    'servico-automacao-erp-crm-nfe.html',
+    'servico-apis-cloud-edge.html',
+    'servico-busca-dados-inteligentes.html',
+    'servico-agentes-ia.html',
+    'servico-hiper-automacao.html',
+    'servico-conteudo-redes-sociais.html',
+    'servico-trafego-pago-ads-marketplaces.html',
+  ];
 
   for (const name of pages) {
     const source = await readFile(path.join(site, name), 'utf8');
     const header = source.match(/<header[\s\S]*?<\/header>/)?.[0] ?? '';
+    const mobileMenu = source.match(/id="mobile-services-menu"[\s\S]*?<\/ul>/)?.[0] ?? '';
     assert.ok(header, `missing header in ${name}`);
+    assert.ok(mobileMenu, `missing mobile-services-menu in ${name}`);
     assert.match(header, /aria-label="Navegação principal"/);
     assert.match(header, />Sobre mim<\/a>/);
     assert.match(header, />Cases<\/a>/);
@@ -75,11 +90,14 @@ test('desktop and mobile navigation use the requested Portuguese labels and dest
     assert.doesNotMatch(header, />Home<\/a>/);
     assert.doesNotMatch(header, />\s*Pages\s*</);
     assert.doesNotMatch(header, />Start a Project/);
-    for (const id of requiredServices) {
-      assert.match(source, new RegExp(`servicos\\.html#${id}`), `missing service destination #${id} in ${name}`);
+    for (const slug of requiredServicePages) {
+      assert.match(header, new RegExp(slug), `missing desktop service ${slug} in ${name}`);
+      assert.match(mobileMenu, new RegExp(slug), `missing mobile service ${slug} in ${name}`);
     }
   }
-  for (const id of requiredServices) assert.ok(serviceIds.has(id), `missing target #${id} in service.html`);
+  for (const id of ['desenvolvimento-web', 'lojas-virtuais', 'automacao-erp', 'agentes-ia', 'hiper-automacao']) {
+    assert.ok(serviceIds.has(id), `missing target #${id} in service.html`);
+  }
   assert.match(mainCss, /\.agents-sparkles/);
   assert.match(mainCss, /\.site-header \.navbar-nav \.nav-link[\s\S]*?min-height:\s*48px/);
   assert.match(responsiveCss, /max-width:\s*991\.98px[\s\S]*?\.mobile-menu-layer \.sidebar/);

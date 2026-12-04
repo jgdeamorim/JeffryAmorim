@@ -2192,6 +2192,16 @@
         line-height: 1.4;
     }
 
+    .sidebar-dropdown-menu .sidebar-dropdown-group {
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--accent-color);
+        padding: 10px 0 4px;
+        pointer-events: none;
+    }
+
     /* Prevent iOS Safari auto-zoom on all mobile form fields */
     input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
     textarea,

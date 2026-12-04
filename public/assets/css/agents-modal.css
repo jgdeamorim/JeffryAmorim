@@ -961,8 +961,13 @@
 }
 
 @media (max-width: 900px) {
+  .agents-modal {
+    height: var(--vvh, 100dvh);
+    max-height: var(--vvh, 100dvh);
+  }
+
   .agents-modal__topbar {
-    padding: 10px 14px;
+    padding: max(10px, env(safe-area-inset-top, 0px)) 14px 10px;
   }
 
   .agents-modal__prompt {

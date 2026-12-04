@@ -1983,15 +1983,16 @@
     .home-cta-social-container {
         width: 100%;
         flex-direction: row;
+        flex-wrap: wrap;
         justify-content: center;
-        gap: 7px;
+        gap: 8px;
     }
 
     .home-cta-social-item {
-        min-height: 40px;
+        min-height: 44px;
         gap: 6px;
-        padding-inline: 9px;
-        font-size: 11px;
+        padding-inline: 11px;
+        font-size: 12px;
     }
 }
 
@@ -2008,8 +2009,122 @@
     }
 
     .home-cta-social-item {
-        gap: 5px;
-        padding-inline: 7px;
-        font-size: 10px;
+        min-height: 44px;
+        gap: 6px;
+        padding-inline: 10px;
+        font-size: 12px;
+    }
+}
+
+/* ==========================================================================
+   MOBILE & TABLET APP-LIKE SYSTEM (STRICTLY <= 991.98px · DESKTOP LOCKED)
+   Standards: MDN + Ionic + Modern Web Guidance (WCAG 1.4.10 / 2.4.11 / 2.5.5)
+   ========================================================================== */
+@media screen and (max-width: 991.98px) {
+    html {
+        scroll-padding-top: 84px;
+        scroll-padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px));
+    }
+
+    /* Prevent inner-page long words (e.g. carreira.html H1) from triggering mobile zoom-out */
+    .banner-inner__page-layout,
+    .banner-inner__page-title {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .banner-inner__page-title h1 {
+        font-size: clamp(1.95rem, 8.2vw, 2.85rem);
+        line-height: 1.12;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        hyphens: auto;
+        text-wrap: balance;
+    }
+
+    h1, h2, h3 {
+        text-wrap: balance;
+    }
+
+    p, li {
+        text-wrap: pretty;
+    }
+
+    /* Grid safety: prevent flex/grid children from overflowing mobile tracks */
+    .service-card,
+    .portfolio-card,
+    .pricing-card,
+    .testimonial-card,
+    .stats-card,
+    .about-card,
+    .faq-item {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    /* WCAG 2.5.5: Minimum 44x44px touch targets for interactive controls */
+    .btn,
+    .btn-accent,
+    .btn-accent-2,
+    .btn-accent-outline,
+    .btn-sm {
+        min-height: 44px;
+        min-width: 44px;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active,
+    .agents-dock__pill:active,
+    .home-cta-social-item:active {
+        transform: scale(0.97);
+    }
+
+    .breadcrumb-nav a,
+    .breadcrumb a,
+    .banner-inner__page-breadcrumb a,
+    a.home-link,
+    .footer__logo {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        touch-action: manipulation;
+    }
+
+    .portfolio-title {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        padding-block: 6px;
+        touch-action: manipulation;
+    }
+
+    .footer-redesign a:not(.btn) {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        touch-action: manipulation;
+    }
+
+    /* Ensure footer scrolls completely clear above floating .agents-dock */
+    .footer-redesign {
+        padding-bottom: calc(136px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    /* Mobile 4-col safe horizontal padding */
+    .hero-container {
+        padding-left: max(16px, env(safe-area-inset-left, 0px));
+        padding-right: max(16px, env(safe-area-inset-right, 0px));
+    }
+
+    /* Prevent iOS Safari auto-zoom on all mobile form fields */
+    input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+    textarea,
+    select {
+        font-size: 16px;
     }
 }

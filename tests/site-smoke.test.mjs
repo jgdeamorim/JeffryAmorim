@@ -55,7 +55,7 @@ test('local resources used by the copied HTML pages resolve from the Pages outpu
 });
 
 test('desktop and mobile navigation use the requested Portuguese labels and destinations', async () => {
-  const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'em-breve.html'].includes(name));
+  const pages = (await readdir(site)).filter((name) => name.endsWith('.html') && !['404.html', 'em-breve.html', 'bio.html'].includes(name));
   const servicePage = await readFile(path.join(site, 'servicos.html'), 'utf8');
   const serviceIds = new Set([...servicePage.matchAll(/\bid="([^"]+)"/g)].map((match) => match[1]));
   const requiredServices = ['desenvolvimento-web', 'lojas-virtuais', 'automacao-erp', 'agentes-ia', 'hiper-automacao'];
@@ -144,4 +144,50 @@ test('the imported template remains marked as a local draft pending review', asy
   const readme = await readFile(path.join(root, 'README.md'), 'utf8');
   assert.match(readme, /não uma versão pronta para publicação/i);
   assert.match(readme, /licença.*não foi confirmada/i);
+});
+
+test('shared sections across public pages stay manifested from index.html without drift', async () => {
+  const pages = (await readdir(site)).filter(
+    (name) => name.endsWith('.html') && !['index.html', '404.html', 'em-breve.html', 'bio.html'].includes(name)
+  );
+  const canonicalHeader = html.match(/<header class="site-header">[\s\S]*?<\/header>/)?.[0];
+  const canonicalMobileMenu = html.match(/<aside class="mobile-menu-layer">[\s\S]*?<\/aside>/)?.[0];
+  const canonicalFooter = html.match(/<footer class="footer-redesign">[\s\S]*?<\/footer>/)?.[0];
+  assert.ok(canonicalHeader && canonicalMobileMenu && canonicalFooter, 'missing canonical shell in index.html');
+
+  const sharedNames = ['expertise', 'stats', 'portfolio', 'about', 'contact-cta', 'testimonials'];
+  const canonicalSections = new Map();
+  for (const name of sharedNames) {
+    const match = html.match(new RegExp(`<section[^>]*data-section="${name}"[^>]*>[\\s\\S]*?<\\/section>`));
+    if (match) canonicalSections.set(name, match[0]);
+  }
+
+  for (const page of pages) {
+    const content = await readFile(path.join(site, page), 'utf8');
+    assert.equal(content.match(/<header class="site-header">[\s\S]*?<\/header>/)?.[0], canonicalHeader, `header drift in ${page}`);
+    assert.equal(content.match(/<aside class="mobile-menu-layer">[\s\S]*?<\/aside>/)?.[0], canonicalMobileMenu, `mobile-menu drift in ${page}`);
+    assert.equal(content.match(/<footer[\s\S]*?<\/footer>/)?.[0], canonicalFooter, `footer drift in ${page}`);
+
+    if (content.includes('testimonial-banner')) {
+      assert.equal(
+        content.match(/<section[^>]*class="[^"]*\btestimonial-banner\b[^"]*"[^>]*>[\s\S]*?<\/section>/)?.[0],
+        canonicalSections.get('testimonials'),
+        `testimonial-banner drift in ${page}`
+      );
+    }
+    if (content.includes('contact-cta-banner')) {
+      assert.equal(
+        content.match(/<section[^>]*class="[^"]*\bcontact-cta-banner\b[^"]*"[^>]*>[\s\S]*?<\/section>/)?.[0],
+        canonicalSections.get('contact-cta'),
+        `contact-cta-banner drift in ${page}`
+      );
+    }
+    if (page === 'cases.html') {
+      assert.equal(
+        content.match(/<section[^>]*data-section="portfolio"[^>]*>[\s\S]*?<\/section>/)?.[0],
+        canonicalSections.get('portfolio'),
+        `portfolio drift in ${page}`
+      );
+    }
+  }
 });

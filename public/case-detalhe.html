@@ -134,7 +134,7 @@
                     </ul>
                 </li>
                 <li class="sidebar-item"><a href="./cases.html" class="sidebar-link">Cases</a></li>
-                <li class="sidebar-item"><a href="./contato.html" class="sidebar-link">Contato</a></li>
+                <li class="sidebar-item"><a href="./artigos.html" class="sidebar-link">Artigos</a></li>
             </ul>
             <a href="./contato.html" class="btn btn-accent-outline mobile-project-cta">Lançar Projeto <i class="fa-solid fa-circle-chevron-right" aria-hidden="true"></i></a>
         </nav>
@@ -248,7 +248,7 @@
         </section>
 
         <!-- Testimonial Section -->
-        <section class="section testimonial-banner">
+        <section class="section testimonial-banner" id="depoimentos" data-section="testimonials">
             <div class="hero-container">
                 <div class="d-flex flex-column flex-gap-3">
                     <div class="row row-cols-lg-2 row-cols-1 grid-gap-3">
@@ -263,9 +263,9 @@
                                 </div>
                                 <div class="testimonial__trust-badge animation-box anim-normal anim-delay-200" data-animation="fade-in">
                                     <div class="testimonial__trust-avatars">
-                                        <img src="./assets/images/composite-collage-of-people-expressing-positive-em-JJYFLK3.jpg" alt="Avatar de cliente" class="testimonial-image-avatar">
-                                        <img src="./assets/images/Photo-13.jpg" alt="Avatar de cliente" class="testimonial-image-avatar">
-                                        <img src="./assets/images/Photo-12.jpg" alt="Avatar de cliente" class="testimonial-image-avatar">
+                                        <img src="./assets/images/bruno-amin-avatar.webp" alt="Bruno Amin — BBQ do Carioca" class="testimonial-image-avatar">
+                                        <img src="./assets/images/jowrodd-avatar.webp" alt="Parceiro @jowrodd" class="testimonial-image-avatar">
+                                        <img src="./assets/images/vitor-dzfc-avatar.webp" alt="Parceiro @vitor_dzfc" class="testimonial-image-avatar">
                                         <div class="testimonial-image-avatar-plus-icon">
                                             <i class="fa-solid fa-plus"></i>
                                         </div>
@@ -281,19 +281,19 @@
                                         <div class="swiper-slide">
                                             <div class="card card-testimonial">
                                                 <p class="testimonial-quote">
-                                                    "Trabalhar com Jeferson Amorim foi uma excelente experiência do início ao fim.
-                                                    A entrega aconteceu no prazo com atenção aos detalhes.
-                                                    Comunicação clara, profissional e muito ágil."
+                                                    "O Jeferson entregou a landing page do BBQ do Carioca com Dashboard de Membros,
+                                                    SEO/GEO e dados estruturados JSON-LD na Cloudflare Edge.
+                                                    Projeto rápido, bem estruturado e com comunicação direta do início ao fim."
                                                 </p>
                                                 <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
                                                     <div class="d-flex flex-row align-items-center flex-gap-2">
                                                         <div class="image-container testimonial-image">
-                                                            <img src="./assets/images/composite-collage-of-people-expressing-positive-em-JJYFLK3.jpg" alt="Depoimento">
+                                                            <img src="./assets/images/bruno-amin-avatar.webp" alt="Bruno Amin — BBQ do Carioca">
                                                         </div>
     
                                                         <div class="d-flex flex-column flex-gap-1">
-                                                            <span class="testimonial-name">Depoimento Exemplo 1</span>
-                                                            <span class="testimonial-designation">Fundador de Startup</span>
+                                                            <span class="testimonial-name">Bruno Amin</span>
+                                                            <span class="testimonial-designation">Fundador — BBQ do Carioca (bbqcarioca.work)</span>
                                                         </div>
                                                     </div>
     
@@ -304,9 +304,9 @@
                                         <div class="swiper-slide">
                                             <div class="card card-testimonial">
                                                 <p class="testimonial-quote">
-                                                    “Jeferson Amorim compreendeu nossos requisitos rapidamente e os traduziu em uma solução limpa.
+                                                    "Os requisitos foram compreendidos rapidamente e traduzidos em uma solução limpa.
                                                     A performance e a estrutura do site superaram nossas expectativas.
-                                                    Muito confiável e fácil de colaborar.”
+                                                    Muito confiável e fácil de colaborar."
                                                 </p>
                                                 <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
                                                     <div class="d-flex flex-row align-items-center flex-gap-2">
@@ -327,9 +327,9 @@
                                         <div class="swiper-slide">
                                             <div class="card card-testimonial">
                                                 <p class="testimonial-quote">
-                                                    “O processo de desenvolvimento foi fluido e bem organizado durante todo o projeto.
-                                                    Jeferson Amorim entregou um site moderno e escalável alinhado às necessidades do nosso negócio.
-                                                    Recomendo seus serviços com confiança.”
+                                                    "O processo de desenvolvimento foi fluido e bem organizado do começo ao fim.
+                                                    Recebemos um site moderno e escalável alinhado às necessidades do nosso negócio.
+                                                    Recomendo com confiança."
                                                 </p>
                                                 <div class="d-flex flex-row justify-content-center justify-content-md-between align-items-center">
                                                     <div class="d-flex flex-row align-items-center flex-gap-2">
@@ -359,28 +359,37 @@
                         <div class="swiper swiper-partner">
                             <div class="swiper-wrapper">
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-1.png" alt="Parceiro 1" class="partner-img">
+                                    <img src="./assets/images/partners/nvidia.svg" alt="NVIDIA" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-2.png" alt="Parceiro 2" class="partner-img">
+                                    <img src="./assets/images/partners/claude.svg" alt="Claude" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-3.png" alt="Parceiro 3" class="partner-img">
+                                    <img src="./assets/images/partners/gemini.svg" alt="Gemini" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-4.png" alt="Parceiro 4" class="partner-img">
+                                    <img src="./assets/images/partners/cloudflare.svg" alt="Cloudflare" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-5.png" alt="Parceiro 5" class="partner-img">
+                                    <img src="./assets/images/partners/ovhcloud.svg" alt="OVHcloud" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-6.png" alt="Parceiro 6" class="partner-img">
+                                    <img src="./assets/images/partners/oracle.svg" alt="Oracle" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-7.png" alt="Parceiro 7" class="partner-img">
+                                    <img src="./assets/images/partners/aws.svg" alt="AWS" class="partner-img">
                                 </div>
                                 <div class="swiper-slide">
-                                    <img src="./assets/images/Client-8.png" alt="Parceiro 8" class="partner-img">
+                                    <img src="./assets/images/partners/backstage.svg" alt="Backstage" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/partners/opensearch.svg" alt="OpenSearch" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/partners/cloudforet.svg" alt="Cloudforet" class="partner-img">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="./assets/images/partners/scalar.svg" alt="Scalar" class="partner-img">
                                 </div>
                             </div>
                         </div>

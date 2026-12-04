@@ -2176,4 +2176,227 @@
     select {
         font-size: 16px;
     }
+
+    /* ======================================================================
+       PAGE 1: HOME (index.html) — SENIOR COMPACT 2-COL MOBILE SYSTEM
+       ====================================================================== */
+    h2, .heading-lg {
+        font-size: clamp(1.38rem, 5.6vw, 1.8rem);
+        line-height: 1.18;
+    }
+
+    h3, .heading-md {
+        font-size: clamp(1.12rem, 4.4vw, 1.38rem);
+        line-height: 1.28;
+    }
+
+    h4, .heading-sm {
+        font-size: clamp(0.98rem, 3.8vw, 1.15rem);
+        line-height: 1.3;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.52;
+    }
+
+    /* 1.1 Especialidades: 2-col grid + ocultar 2a imagem decorativa de desktop */
+    .expertise-card-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card-expertise {
+        padding: 14px 12px;
+        gap: 8px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .expertise-card-container .card-expertise:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .expertise-card-icon {
+        width: 36px;
+        min-height: 36px;
+        flex-shrink: 0;
+    }
+
+    .card-expertise h4,
+    .card-expertise .heading-xs {
+        font-size: 14px;
+        line-height: 1.25;
+    }
+
+    .card-expertise p {
+        font-size: 12.5px;
+        line-height: 1.42;
+    }
+
+    .offered-expertise__image-content {
+        display: none;
+    }
+
+    .offered-expertise__image-title {
+        aspect-ratio: 16 / 9;
+        max-height: 200px;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    /* 1.2 Métricas: Grid 2x2 compacto estilo app dashboard */
+    .dashboard__page-layout {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .dashboard-stat-content {
+        padding: 14px 12px;
+        gap: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.02);
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .dashboard-stat {
+        font-size: clamp(1.9rem, 9vw, 2.5rem);
+        line-height: 1;
+    }
+
+    .dashboard-stat-suffix {
+        font-size: 1.25rem;
+    }
+
+    .dashboard-stat-content .heading-xs,
+    .dashboard-stat-content h4 {
+        font-size: 12.5px;
+        line-height: 1.3;
+    }
+
+    /* 1.3 Projetos Selecionados: Grid 2x2 compacto com altura uniforme */
+    .portfolio-content-list-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 10px;
+    }
+
+    .portfolio-content {
+        min-width: 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .portfolio-content-image {
+        width: 100%;
+        height: 122px;
+        min-height: 122px;
+        border-radius: 12px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .portfolio-content-image .portfolio-cta-container {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .portfolio-content-image .portfolio-cta-container .heading-xxs {
+        font-size: 11px;
+        line-height: 1.2;
+    }
+
+    .portfolio-content-image .portfolio-cta-icon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        min-height: 32px;
+        font-size: 12px;
+    }
+
+    .portfolio-content-detail {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 0;
+    }
+
+    .portfolio-content-detail .portfolio-title {
+        font-size: 13px;
+        line-height: 1.28;
+        min-height: auto;
+        padding-block: 2px;
+        text-align: left;
+    }
+
+    .portfolio-content-detail .d-flex {
+        flex-wrap: wrap;
+        justify-content: flex-start !important;
+        gap: 4px !important;
+    }
+
+    .portfolio-tag-title {
+        font-size: 10px;
+        padding: 2px 7px;
+    }
+
+    /* 1.4 Sobre o Fundador: ocultar 2a foto de preenchimento desktop */
+    .about-media__image-secondary-container {
+        display: none;
+    }
+
+    .about-media__image-primary-container {
+        width: 100%;
+    }
+
+    .about-image-primary {
+        aspect-ratio: 16 / 10;
+        max-height: 220px;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .about-image-primary img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+    }
+
+    .about-content__checklist-container {
+        gap: 8px;
+        font-size: 13.5px;
+    }
+
+    /* 1.5 Contato CTA: rating compacto em linha */
+    .card-cta-rating {
+        padding: 14px 16px;
+        gap: 8px;
+    }
+
+    .cta-rating-text {
+        font-size: 2.2rem;
+        line-height: 1;
+    }
+
+    /* 1.6 Depoimentos: leitura limpa e compacta */
+    .testimonial-quote {
+        font-size: 15.5px;
+        line-height: 1.55;
+    }
+
+    .testimonial-image {
+        width: 48px;
+        min-height: 48px;
+    }
 }

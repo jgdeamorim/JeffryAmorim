@@ -523,10 +523,11 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
         count=1,
     )
 
-    # Hero Banner Background (1440x380 SVG) + Remove redundant inline banner box
+    # Hero Banner Background (1440x380 SVG) + Inline animated block SVG
     base_name = svc["slug"].replace("servico-", "").replace(".html", "")
     hero_bg_url = f"./assets/images/servicos/{base_name}-hero-bg.svg"
-    block_svg_url = f"./assets/images/servicos/{base_name}-block-animated.svg"
+    block_svg_path = PUBLIC / "assets" / "images" / "servicos" / f"{base_name}-block-animated.svg"
+    block_svg_inline = block_svg_path.read_text(encoding="utf-8").strip() if block_svg_path.exists() else f'<img src="./assets/images/servicos/{base_name}-block-animated.svg" alt="{svc["name"].replace("&", "&amp;")}">'
     html = html.replace(
         '<section class="section banner-inner-page">',
         f'<section class="section banner-inner-page service-hero-banner" style="background-image: url(\'{hero_bg_url}\');">',
@@ -637,8 +638,8 @@ def render_service_page(svc: dict, mega_menu_html: str) -> str:
 {checklist}
                                     </ul>
                                 </div>
-                                <div class="service-detail__block-image image-container animation-box anim-normal anim-delay-300" data-animation="fade-in">
-                                    <img src="{block_svg_url}" alt="{svc["name"].replace("&", "&amp;")}">
+                                <div class="service-detail__block-image">
+                                    {block_svg_inline}
                                 </div>
                             </div>
 

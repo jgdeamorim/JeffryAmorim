@@ -2823,11 +2823,18 @@ ul{
     grid-column: 1 / -1;
 }
 
-.service-detail__block-image img{
+.service-detail__block-image img,
+.service-detail__block-image svg{
     width: 100%;
     height: auto;
     border-radius: 16px;
     display: block;
+}
+
+@media (max-width: 991.98px){
+    .service-detail__block-image{
+        width: 100%;
+    }
 }
 
 @media (max-width: 767.98px){

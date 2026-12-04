@@ -307,8 +307,107 @@
                                         </li>
                                     </ul>
                                 </div>
-                                <div class="service-detail__block-image image-container animation-box anim-normal anim-delay-300" data-animation="fade-in">
-                                    <img src="./assets/images/servicos/busca-dados-inteligentes-block-animated.svg" alt="Busca &amp; Dados Inteligentes">
+                                <div class="service-detail__block-image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533" role="img" aria-labelledby="t-7 d-7">
+  <title id="t-7">Busca &amp; Dados Inteligentes — Arquitetura e Fluxo</title>
+  <desc id="d-7">Diagrama animado dos entregáveis e etapas de Busca &amp; Dados Inteligentes (Sistemas &amp; Operação).</desc>
+  <defs>
+    <radialGradient id="glow-7" cx="55%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#00FFC2" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#00FFC2" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#0C0C0C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="beam-7" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00FFC2" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#00FFC2" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#7BFFDF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid-7" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="soft-7" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .track { fill: none; stroke: #252B33; stroke-width: 1.8; }
+    .beam { fill: none; stroke: url(#beam-7); stroke-width: 2.5; stroke-linecap: round; stroke-dasharray: 52 240; animation: flow-7 3s linear infinite; filter: url(#soft-7); }
+    .b2 { animation-delay: -1s; }
+    .b3 { animation-delay: -2s; }
+    .pulse { transform-origin: 420px 258px; animation: pulse-7 3.2s ease-in-out infinite; }
+    .dot { animation: blink-7 1.8s ease-in-out infinite; }
+    .card { fill: #14171D; stroke: #2B323C; stroke-width: 1.5; }
+    .lbl { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #F3F4F6; }
+    .sub { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 11px; fill: #9CA3AF; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #9CA3AF; }
+    @keyframes flow-7 { from { stroke-dashoffset: 292; } to { stroke-dashoffset: 0; } }
+    @keyframes pulse-7 { 0%, 100% { transform: scale(1); opacity: 0.45; } 50% { transform: scale(1.12); opacity: 0.85; } }
+    @keyframes blink-7 { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+    @media (prefers-reduced-motion: reduce) { .beam, .pulse, .dot { animation: none; } }
+  </style>
+  <rect width="800" height="533" rx="20" fill="#0C0C0C"/>
+  <rect width="800" height="533" rx="20" fill="url(#grid-7)"/>
+  <rect width="800" height="533" rx="20" fill="url(#glow-7)"/>
+  <rect x="1" y="1" width="798" height="531" rx="19" fill="none" stroke="#1F242A" stroke-width="1.5"/>
+
+  <text x="44" y="54" class="mono" style="fill:#00FFC2;">SISTEMAS &AMP; OPERAÇÃO</text>
+  <text x="44" y="80" class="lbl" style="font-size:18px;">Busca &amp; Dados Inteligentes</text>
+
+  <path class="track" d="M 272 156 C 330 156, 336 248, 376 254"/>
+  <path class="track" d="M 272 258 L 374 258"/>
+  <path class="track" d="M 272 360 C 330 360, 336 268, 376 262"/>
+  <path class="track" d="M 466 258 L 548 258"/>
+
+  <path class="beam" d="M 272 156 C 330 156, 336 248, 376 254"/>
+  <path class="beam b2" d="M 272 258 L 374 258"/>
+  <path class="beam b3" d="M 272 360 C 330 360, 336 268, 376 262"/>
+  <path class="beam b2" d="M 466 258 L 548 258"/>
+
+  <g transform="translate(44, 124)">
+    <rect class="card" width="228" height="64" rx="12"/>
+    <circle cx="24" cy="32" r="9" fill="#00FFC2" fill-opacity="0.14" stroke="#00FFC2"/>
+    <path d="M20 32l3 3 5-6" fill="none" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="29" class="lbl" style="font-size:12px;">Inventário de Fontes</text>
+    <text x="42" y="46" class="sub">Ingestão e chunking inteligen…</text>
+  </g>
+
+  <g transform="translate(44, 226)">
+    <rect class="card" width="228" height="64" rx="12"/>
+    <circle cx="24" cy="32" r="9" fill="#00FFC2" fill-opacity="0.14" stroke="#00FFC2"/>
+    <path d="M20 32l3 3 5-6" fill="none" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="29" class="lbl" style="font-size:12px;">Pipeline de Ingestão</text>
+    <text x="42" y="46" class="sub">Motor híbrido combinando FTS5…</text>
+  </g>
+
+  <g transform="translate(44, 328)">
+    <rect class="card" width="228" height="64" rx="12"/>
+    <circle cx="24" cy="32" r="9" fill="#00FFC2" fill-opacity="0.14" stroke="#00FFC2"/>
+    <path d="M20 32l3 3 5-6" fill="none" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="42" y="29" class="lbl" style="font-size:12px;">Motor e Interface de…</text>
+    <text x="42" y="46" class="sub">Resultados e respostas com ci…</text>
+  </g>
+
+  <circle class="pulse" cx="420" cy="258" r="52" fill="none" stroke="#00FFC2" stroke-width="1.5"/>
+  <circle cx="420" cy="258" r="44" fill="#12141A" stroke="#00FFC2" stroke-width="2" filter="url(#soft-7)"/>
+  <text x="420" y="254" text-anchor="middle" class="lbl" style="fill:#00FFC2;font-size:13px;">EDGE</text>
+  <text x="420" y="271" text-anchor="middle" class="mono" style="font-size:10px;fill:#E5E7EB;">ENGINE</text>
+
+  <g transform="translate(548, 186)">
+    <rect width="208" height="144" rx="14" fill="#14171D" stroke="#00FFC2" stroke-opacity="0.65" stroke-width="1.75"/>
+    <rect x="16" y="16" width="84" height="22" rx="11" fill="#00FFC2" fill-opacity="0.14"/>
+    <circle class="dot" cx="28" cy="27" r="3.5" fill="#00FFC2"/>
+    <text x="38" y="31" class="mono" style="fill:#00FFC2;font-size:10px;font-weight:700;">ATIVO</text>
+    <text x="16" y="62" class="lbl" style="font-size:14px;">Entrega Contínua</text>
+    <text x="16" y="82" class="sub">Performance, escala e</text>
+    <text x="16" y="98" class="sub">conversão mensurável</text>
+    <line x1="16" y1="118" x2="192" y2="118" stroke="#252B33" stroke-width="4" stroke-linecap="round"/>
+    <line x1="16" y1="118" x2="162" y2="118" stroke="#00FFC2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <text x="44" y="492" class="mono">JEFERSON AMORIM · ENGENHARIA DIGITAL</text>
+  <text x="756" y="492" text-anchor="end" class="mono" style="fill:#00FFC2;">READY TO SCALE</text>
+</svg>
                                 </div>
                             </div>
 

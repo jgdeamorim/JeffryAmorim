@@ -10,6 +10,20 @@
   }
 
   document.addEventListener('DOMContentLoaded', () => {
+    // Web Animations API boost for inline service block SVGs
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.querySelectorAll('.service-detail__block-image svg .beam').forEach((el, idx) => {
+        if (typeof el.animate === 'function') {
+          el.animate([{ strokeDashoffset: 292 }, { strokeDashoffset: 0 }], {
+            duration: 2800,
+            delay: idx * 350,
+            iterations: Infinity,
+            easing: 'linear',
+          });
+        }
+      });
+    }
+
     const form = document.getElementById('service-detail__form');
     if (!form) return;
 

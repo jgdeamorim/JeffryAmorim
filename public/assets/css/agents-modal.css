@@ -501,22 +501,10 @@
   background: #00ffc2;
 }
 
-@media (max-width: 991.98px) {
-  .agents-dock {
-    right: 12px;
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-    transform: none;
-  }
-
-  .agents-dock.is-hidden {
-    transform: translateY(12px);
-  }
-}
-
 @media (max-width: 640px) {
   .agents-dock {
-    right: 12px;
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    right: 14px;
+    bottom: 14px;
   }
 
   .agents-dock__pill {
@@ -973,13 +961,8 @@
 }
 
 @media (max-width: 900px) {
-  .agents-modal {
-    height: var(--vvh, 100dvh);
-    max-height: var(--vvh, 100dvh);
-  }
-
   .agents-modal__topbar {
-    padding: max(10px, env(safe-area-inset-top, 0px)) 14px 10px;
+    padding: 10px 14px;
   }
 
   .agents-modal__prompt {

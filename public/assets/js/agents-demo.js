@@ -440,44 +440,7 @@
     dock.querySelector('.agents-dock__pill').addEventListener('click', (ev) => openModal(ev.currentTarget));
   }
 
-  function initMobileDeviceContext() {
-    const root = document.documentElement;
-    const ua = navigator.userAgent || '';
-    const uad = navigator.userAgentData;
-    const coarse = window.matchMedia ? window.matchMedia('(pointer: coarse)').matches : false;
-    const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-    const isAndroid = /Android/i.test(ua);
-    const os = isIOS ? 'ios' : (isAndroid ? 'android' : 'other');
-
-    const updateDeviceClass = () => {
-      const w = window.innerWidth;
-      const isMobileHint = uad && typeof uad.mobile === 'boolean' ? uad.mobile : false;
-      const device = (w <= 767 || isMobileHint) ? 'mobile' : (w <= 991 ? 'tablet' : 'desktop');
-      root.dataset.device = device;
-      root.dataset.os = os;
-      root.dataset.touch = String(Boolean(coarse || navigator.maxTouchPoints > 0));
-      if (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) {
-        root.dataset.standalone = 'true';
-      }
-    };
-
-    const syncVisualViewport = () => {
-      const vv = window.visualViewport;
-      if (!vv) return;
-      root.style.setProperty('--vvh', `${Math.round(vv.height)}px`);
-    };
-
-    updateDeviceClass();
-    syncVisualViewport();
-    window.addEventListener('resize', updateDeviceClass, { passive: true });
-    if (window.visualViewport) {
-      window.visualViewport.addEventListener('resize', syncVisualViewport, { passive: true });
-      window.visualViewport.addEventListener('scroll', syncVisualViewport, { passive: true });
-    }
-  }
-
   document.addEventListener('DOMContentLoaded', () => {
-    initMobileDeviceContext();
     mountDock();
     document.querySelectorAll('.agents-test-link, .agents-open-trigger').forEach((btn) => {
       btn.removeAttribute('disabled');

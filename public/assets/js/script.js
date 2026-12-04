@@ -196,14 +196,6 @@ function initSidebarDropdown() {
 function initAnimationScroll() {
     const elements = document.querySelectorAll('[data-animation]');
 
-    if (window.matchMedia && window.matchMedia('(max-width: 991.98px)').matches) {
-        elements.forEach(el => {
-            el.style.opacity = '1';
-            el.classList.add('animated');
-        });
-        return;
-    }
-
     const observer = new IntersectionObserver((entries, observer) => {
         entries.forEach(entry => {
             if (!entry.isIntersecting) return;
@@ -230,8 +222,7 @@ function initAnimationScroll() {
             observer.unobserve(el);
         });
     }, {
-        threshold: 0.01,
-        rootMargin: '140px 0px'
+        threshold: 0.1
     });
 
     elements.forEach(el => {
@@ -281,8 +272,7 @@ function initCounter() {
             }
         });
     }, {
-        threshold: 0.01,
-        rootMargin: '140px 0px'
+        threshold: 0.1
     });
     
     $counters.each(function () {

@@ -35,7 +35,6 @@ function initHeroWordSlider() {
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
     const sequence = [
-        { word: "Intelligence", finale: "Futures", hold: 2000 },
         { word: "Adaptive", finale: "Futures", hold: 2000 },
         { word: "Evolution", finale: "Futures", hold: 2000 },
         { word: "Digital", finale: "Futures", hold: 2000 },

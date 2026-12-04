@@ -107,7 +107,7 @@ test('desktop and mobile navigation use the requested Portuguese labels and dest
 });
 
 test('home hero uses the approved rotating headline, copy, and social row', () => {
-  assert.match(html, /aria-label="Build Digital Futures — inteligência, adaptação, evolução e agora\."/);
+  assert.match(html, /aria-label="Build Digital Futures — adaptação, evolução e agora\."/);
   assert.match(html, /data-hero-word aria-hidden="true">Digital</);
   assert.match(html, /data-hero-finale aria-hidden="true">Futures</);
   assert.match(html, /Inove\. Desenvolva\. Tenha sucesso\. Rapidamente\./);
@@ -116,7 +116,7 @@ test('home hero uses the approved rotating headline, copy, and social row', () =
   for (const profile of ['Instagram', 'LinkedIn', 'Behance']) {
     assert.match(html, new RegExp(`home-cta-social-item[\\s\\S]*?${profile}`));
   }
-  assert.match(navScript, /word: "Intelligence", finale: "Futures", hold: 2000[\s\S]*?word: "Adaptive", finale: "Futures", hold: 2000[\s\S]*?word: "Evolution", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Now\.", hold: 5000/);
+  assert.match(navScript, /word: "Adaptive", finale: "Futures", hold: 2000[\s\S]*?word: "Evolution", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Now\.", hold: 5000/);
   assert.match(navScript, /window\.setTimeout\(advance, sequence\[index\]\.hold\)/);
   assert.match(navScript, /prefers-reduced-motion: reduce/);
   assert.match(responsiveCss, /max-width: 767\.98px[\s\S]*?\.home-cta-social-container[\s\S]*?(?:flex-direction: row|grid-template-columns: repeat\(3)/);

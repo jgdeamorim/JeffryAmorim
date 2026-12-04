@@ -214,4 +214,5 @@ test('Testar Agentes split-to-rail modal, RAG ontology, and Workers AI endpoint 
   const demoJs = await readFile(path.join(root, 'public/assets/js/agents-demo.js'), 'utf8');
   assert.match(demoJs, /dock_falar_com_agente/);
   assert.match(html, /data-cta-tag="header_testar_agentes"/);
+  assert.doesNotMatch(html, /href="\.\/contato\.html"/);
 });

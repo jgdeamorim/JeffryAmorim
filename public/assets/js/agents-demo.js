@@ -401,11 +401,15 @@
   function openModal(triggerEl) {
     const pagePath = window.location.pathname || '/';
     const ctaTag = triggerEl?.getAttribute('data-cta-tag') || 'testar_agentes';
+    const initialMode = triggerEl?.getAttribute('data-open-agents');
     state.sourcePage = `${pagePath}#${ctaTag}`;
     const modal = buildModal();
     modal.classList.add('is-open');
     if (dockEl) dockEl.classList.add('is-hidden');
     document.body.style.overflow = 'hidden';
+    if (initialMode === 'chatbot' || initialMode === 'generative') {
+      selectMode(initialMode);
+    }
   }
 
   function closeModal() {
@@ -438,11 +442,16 @@
 
   document.addEventListener('DOMContentLoaded', () => {
     mountDock();
-    document.querySelectorAll('.agents-test-link').forEach((btn) => {
+    document.querySelectorAll('.agents-test-link, .agents-open-trigger').forEach((btn) => {
       btn.removeAttribute('disabled');
-      btn.setAttribute('aria-label', 'Testar Agentes — Chatbot e Agente de IA ao vivo');
-      btn.setAttribute('title', 'Testar Agentes de IA ao vivo');
-      btn.addEventListener('click', (ev) => openModal(ev.currentTarget));
+      if (btn.classList.contains('agents-test-link')) {
+        btn.setAttribute('aria-label', 'Testar Agentes — Chatbot e Agente de IA ao vivo');
+        btn.setAttribute('title', 'Testar Agentes de IA ao vivo');
+      }
+      btn.addEventListener('click', (ev) => {
+        ev.preventDefault();
+        openModal(ev.currentTarget);
+      });
     });
   });
 })();

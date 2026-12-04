@@ -1,186 +1,157 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 533" width="800" height="533" role="img" aria-labelledby="exp-title exp-desc">
-  <title id="exp-title">Arquitetura Full-Stack, UI/UX, Edge e Agentes de IA</title>
-  <desc id="exp-desc">Diagrama animado mostrando Web e UI/UX, APIs e SaaS, SEO/GEO e Edge, e Agentes de IA convergindo para o núcleo de engenharia e entregando um produto digital escalável.</desc>
+  <title id="exp-title">Estratégia, Arquitetura e Fluxo de Entrega</title>
+  <desc id="exp-desc">Ilustração SVG animada no estilo editorial técnico mostrando perfil de especialista conectado por setas e pontos de sinal a uma engrenagem de engenharia e checklist de entrega contínua.</desc>
   <defs>
-    <radialGradient id="bg-glow" cx="50%" cy="50%" r="55%">
+    <radialGradient id="jasper-glow" cx="52%" cy="46%" r="54%">
       <stop offset="0%" stop-color="#00FFC2" stop-opacity="0.14"/>
-      <stop offset="55%" stop-color="#00FFC2" stop-opacity="0.03"/>
+      <stop offset="60%" stop-color="#00FFC2" stop-opacity="0.03"/>
       <stop offset="100%" stop-color="#0C0C0C" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="beam-grad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00FFC2" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#00FFC2" stop-opacity="1"/>
-      <stop offset="100%" stop-color="#7BFFDF" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="hub-ring" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00FFC2"/>
-      <stop offset="100%" stop-color="#00A882"/>
-    </linearGradient>
-    <filter id="glow-soft" x="-30%" y="-30%" width="160%" height="160%">
-      <feGaussianBlur stdDeviation="4" result="blur"/>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
+    </pattern>
+    <filter id="mint-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="3.5" result="blur"/>
       <feMerge>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
     </filter>
-    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="1" cy="1" r="1" fill="#FFFFFF" fill-opacity="0.07"/>
-    </pattern>
   </defs>
 
   <style>
-    .track {
-      fill: none;
-      stroke: #242424;
-      stroke-width: 2;
+    .frame { fill: #141414; stroke: #2D333B; stroke-width: 1.75; }
+    .stroke-main { fill: none; stroke: #E5E7EB; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .stroke-mint { fill: none; stroke: #00FFC2; stroke-width: 1.75; stroke-linecap: round; stroke-linejoin: round; }
+    .arrow-line { fill: none; stroke: #4B5563; stroke-width: 1.75; }
+    .arrow-head { fill: #9CA3AF; }
+    .gear-spin {
+      transform-origin: 492px 138px;
+      animation: spin 16s linear infinite;
     }
-    .beam {
-      fill: none;
-      stroke: url(#beam-grad);
-      stroke-width: 2.5;
-      stroke-linecap: round;
-      stroke-dasharray: 56 260;
-      animation: flow 3.2s linear infinite;
-      filter: url(#glow-soft);
+    .gear-ring {
+      transform-origin: 492px 138px;
+      animation: ring-pulse 3.2s ease-in-out infinite;
     }
-    .beam-2 { animation-delay: -0.8s; }
-    .beam-3 { animation-delay: -1.6s; }
-    .beam-4 { animation-delay: -2.4s; }
-    .beam-out {
-      fill: none;
-      stroke: #00FFC2;
-      stroke-width: 2.8;
-      stroke-linecap: round;
-      stroke-dasharray: 48 200;
-      animation: flow-out 2.4s linear infinite;
-      filter: url(#glow-soft);
+    .signal-dot-1 {
+      offset-path: path('M 272 138 L 414 138');
+      animation: travel 2.6s ease-in-out infinite;
     }
-    .hub-pulse {
-      transform-origin: 430px 266px;
-      animation: pulse 3s ease-in-out infinite;
+    .signal-dot-2 {
+      offset-path: path('M 548 138 L 622 138 L 622 260');
+      animation: travel 2.8s ease-in-out infinite 0.7s;
     }
-    .status-dot {
-      animation: blink 1.8s ease-in-out infinite;
+    .signal-dot-3 {
+      offset-path: path('M 526 368 L 412 368');
+      animation: travel 2.4s ease-in-out infinite 1.2s;
     }
-    .node-box {
-      fill: #141414;
-      stroke: #2A2A2A;
-      stroke-width: 1.5;
+    .check-1 { stroke-dasharray: 20; animation: check-draw 4.2s ease-in-out infinite; }
+    .check-2 { stroke-dasharray: 20; animation: check-draw 4.2s ease-in-out infinite 0.5s; }
+    .check-3 { stroke-dasharray: 20; animation: check-draw 4.2s ease-in-out infinite 1s; }
+    .label { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; font-size: 13px; font-weight: 600; fill: #F3F4F6; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: #9CA3AF; }
+
+    @keyframes spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
     }
-    .node-label {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      font-size: 13px;
-      font-weight: 600;
-      fill: #F3F4F6;
+    @keyframes ring-pulse {
+      0%, 100% { transform: scale(1); opacity: 0.25; }
+      50% { transform: scale(1.22); opacity: 0.7; }
     }
-    .node-sub {
-      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
-      font-size: 11px;
-      fill: #9CA3AF;
+    @keyframes travel {
+      0% { offset-distance: 0%; opacity: 0; }
+      15% { opacity: 1; }
+      85% { opacity: 1; }
+      100% { offset-distance: 100%; opacity: 0; }
     }
-    .mono {
-      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-      font-size: 11px;
-      fill: #9CA3AF;
-    }
-    @keyframes flow {
-      from { stroke-dashoffset: 316; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes flow-out {
-      from { stroke-dashoffset: 248; }
-      to { stroke-dashoffset: 0; }
-    }
-    @keyframes pulse {
-      0%, 100% { transform: scale(1); opacity: 0.45; }
-      50% { transform: scale(1.12); opacity: 0.85; }
-    }
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.35; }
+    @keyframes check-draw {
+      0%, 15% { stroke-dashoffset: 20; opacity: 0.3; }
+      35%, 85% { stroke-dashoffset: 0; opacity: 1; }
+      100% { stroke-dashoffset: 20; opacity: 0.3; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .beam, .beam-out, .hub-pulse, .status-dot {
+      .gear-spin, .gear-ring, .signal-dot-1, .signal-dot-2, .signal-dot-3, .check-1, .check-2, .check-3 {
         animation: none;
       }
+      .check-1, .check-2, .check-3 { stroke-dashoffset: 0; opacity: 1; }
     }
   </style>
 
-  <!-- Canvas -->
+  <!-- Background -->
   <rect width="800" height="533" rx="20" fill="#0C0C0C"/>
   <rect width="800" height="533" rx="20" fill="url(#dot-grid)"/>
-  <rect width="800" height="533" rx="20" fill="url(#bg-glow)"/>
-  <rect x="1" y="1" width="798" height="531" rx="19" fill="none" stroke="#1F1F1F" stroke-width="1.5"/>
+  <rect width="800" height="533" rx="20" fill="url(#jasper-glow)"/>
+  <rect x="1" y="1" width="798" height="531" rx="19" fill="none" stroke="#1F242A" stroke-width="1.5"/>
 
-  <!-- Curved Tracks (Left -> Hub) -->
-  <path class="track" d="M 218 96 C 310 96, 320 242, 384 258"/>
-  <path class="track" d="M 218 209 C 300 209, 320 254, 384 263"/>
-  <path class="track" d="M 218 323 C 300 323, 320 278, 384 269"/>
-  <path class="track" d="M 218 436 C 310 436, 320 290, 384 274"/>
-
-  <!-- Curved Track (Hub -> Output) -->
-  <path class="track" d="M 476 266 L 584 266"/>
-
-  <!-- Animated Beams -->
-  <path class="beam beam-1" d="M 218 96 C 310 96, 320 242, 384 258"/>
-  <path class="beam beam-2" d="M 218 209 C 300 209, 320 254, 384 263"/>
-  <path class="beam beam-3" d="M 218 323 C 300 323, 320 278, 384 269"/>
-  <path class="beam beam-4" d="M 218 436 C 310 436, 320 290, 384 274"/>
-  <path class="beam-out" d="M 476 266 L 584 266"/>
-
-  <!-- Left Nodes -->
-  <g transform="translate(46, 66)">
-    <rect class="node-box" width="172" height="60" rx="12"/>
-    <circle cx="24" cy="30" r="10" fill="#00FFC2" fill-opacity="0.12" stroke="#00FFC2" stroke-opacity="0.45"/>
-    <path d="M19 30h10M24 25v10" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round"/>
-    <text x="44" y="27" class="node-label">Web &amp; UI/UX</text>
-    <text x="44" y="44" class="node-sub">Interfaces &amp; Conversão</text>
+  <!-- 1. Expert Profile Card (Top-Left) -->
+  <g transform="translate(106, 56)">
+    <rect width="164" height="164" rx="16" fill="#00FFC2" fill-opacity="0.12" stroke="#00FFC2" stroke-width="1.75"/>
+    <!-- Head -->
+    <circle cx="82" cy="58" r="24" fill="#141414" stroke="#E5E7EB" stroke-width="1.75"/>
+    <!-- Shoulders / Bust -->
+    <path d="M 38 138 C 38 108, 56 92, 82 92 C 108 92, 126 108, 126 138 Z" fill="#141414" stroke="#E5E7EB" stroke-width="1.75" stroke-linejoin="round"/>
+    <text x="82" y="155" text-anchor="middle" class="mono" style="fill:#00FFC2;font-size:10px;">ARQUITETO · FULL-STACK</text>
   </g>
 
-  <g transform="translate(46, 179)">
-    <rect class="node-box" width="172" height="60" rx="12"/>
-    <circle cx="24" cy="30" r="10" fill="#00FFC2" fill-opacity="0.12" stroke="#00FFC2" stroke-opacity="0.45"/>
-    <rect x="19" y="25" width="10" height="10" rx="2" fill="none" stroke="#00FFC2" stroke-width="1.5"/>
-    <text x="44" y="27" class="node-label">Full-Stack &amp; SaaS</text>
-    <text x="44" y="44" class="node-sub">APIs &amp; Arquitetura</text>
+  <!-- Arrow 1: Expert -> Gear -->
+  <path class="arrow-line" d="M 272 138 L 414 138"/>
+  <polygon class="arrow-head" points="410,132 422,138 410,144"/>
+  <circle class="signal-dot-1" r="5" fill="#00FFC2" filter="url(#mint-glow)"/>
+
+  <!-- 2. Core Gear Engine (Top-Center) -->
+  <circle class="gear-ring" cx="492" cy="138" r="56" fill="none" stroke="#00FFC2" stroke-width="1.5"/>
+  <g class="gear-spin">
+    <path d="M492 92 l6 12 13-3 1 13 13 3 -4 13 11 8 -9 10 6 12 -12 5 0 13 -13 -1 -6 12 -11 -7 -11 7 -6 -12 -13 1 0 -13 -12 -5 6 -12 -9 -10 11 -8 -4 -13 13 -3 1 -13 13 3 z" fill="#141414" stroke="#00FFC2" stroke-width="1.75" stroke-linejoin="round"/>
+    <circle cx="492" cy="138" r="18" fill="#0C0C0C" stroke="#E5E7EB" stroke-width="1.75"/>
+  </g>
+  <circle cx="492" cy="138" r="5" fill="#00FFC2"/>
+
+  <!-- Arrow 2: Gear -> Checklist -->
+  <path class="arrow-line" d="M 548 138 L 622 138 L 622 260"/>
+  <polygon class="arrow-head" points="616,256 622,268 628,256"/>
+  <circle class="signal-dot-2" r="5" fill="#00FFC2" filter="url(#mint-glow)"/>
+
+  <!-- Decorative Signal Dots (Top-Right & Bottom-Left) -->
+  <circle cx="668" cy="102" r="7" fill="#E5E7EB"/>
+  <circle cx="708" cy="138" r="14" fill="#00FFC2" filter="url(#mint-glow)"/>
+  <circle cx="148" cy="378" r="14" fill="#00FFC2" filter="url(#mint-glow)"/>
+  <circle cx="212" cy="316" r="7" fill="#E5E7EB"/>
+
+  <!-- 3. Triangle / Deploy Node (Bottom-Center) -->
+  <g transform="translate(274, 294)">
+    <polygon points="62,8 118,108 6,108" fill="#141414" stroke="#E5E7EB" stroke-width="1.75" stroke-linejoin="round"/>
+    <polygon points="62,34 94,92 30,92" fill="none" stroke="#00FFC2" stroke-width="1.5" stroke-opacity="0.7" stroke-linejoin="round"/>
+    <text x="62" y="130" text-anchor="middle" class="mono" style="fill:#9CA3AF;font-size:10px;">EDGE · DEPLOY</text>
   </g>
 
-  <g transform="translate(46, 293)">
-    <rect class="node-box" width="172" height="60" rx="12"/>
-    <circle cx="24" cy="30" r="10" fill="#00FFC2" fill-opacity="0.12" stroke="#00FFC2" stroke-opacity="0.45"/>
-    <path d="M18 33l4-4 3 3 5-6" fill="none" stroke="#00FFC2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-    <text x="44" y="27" class="node-label">SEO/GEO &amp; Edge</text>
-    <text x="44" y="44" class="node-sub">Core Web Vitals</text>
+  <!-- Arrow 3: Checklist -> Triangle -->
+  <path class="arrow-line" d="M 526 368 L 412 368"/>
+  <polygon class="arrow-head" points="416,362 404,368 416,374"/>
+  <circle class="signal-dot-3" r="5" fill="#00FFC2" filter="url(#mint-glow)"/>
+
+  <!-- 4. Workflow Checklist Card (Bottom-Right) -->
+  <g transform="translate(526, 274)">
+    <rect width="194" height="148" rx="14" fill="#141414" stroke="#00FFC2" stroke-opacity="0.65" stroke-width="1.75"/>
+    <text x="18" y="28" class="label" style="font-size:12px;fill:#00FFC2;">WORKFLOW · ENTREGA</text>
+
+    <!-- Row 1 -->
+    <rect x="18" y="44" width="22" height="22" rx="5" fill="#0C0C0C" stroke="#2D333B" stroke-width="1.5"/>
+    <path class="stroke-mint check-1" d="M 23 55 L 28 60 L 36 50"/>
+    <line x1="52" y1="55" x2="172" y2="55" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Row 2 -->
+    <rect x="18" y="78" width="22" height="22" rx="5" fill="#0C0C0C" stroke="#2D333B" stroke-width="1.5"/>
+    <path class="stroke-mint check-2" d="M 23 89 L 28 94 L 36 84"/>
+    <line x1="52" y1="89" x2="158" y2="89" stroke="#9CA3AF" stroke-width="2" stroke-linecap="round"/>
+
+    <!-- Row 3 -->
+    <rect x="18" y="112" width="22" height="22" rx="5" fill="#0C0C0C" stroke="#2D333B" stroke-width="1.5"/>
+    <path class="stroke-mint check-3" d="M 23 123 L 28 128 L 36 118"/>
+    <line x1="52" y1="123" x2="172" y2="123" stroke="#E5E7EB" stroke-width="2" stroke-linecap="round"/>
   </g>
 
-  <g transform="translate(46, 406)">
-    <rect class="node-box" width="172" height="60" rx="12"/>
-    <circle cx="24" cy="30" r="10" fill="#00FFC2" fill-opacity="0.12" stroke="#00FFC2" stroke-opacity="0.45"/>
-    <circle cx="24" cy="30" r="3.5" fill="#00FFC2"/>
-    <text x="44" y="27" class="node-label">Agentes de IA</text>
-    <text x="44" y="44" class="node-sub">Automação &amp; ERP/CRM</text>
-  </g>
-
-  <!-- Central Hub -->
-  <circle class="hub-pulse" cx="430" cy="266" r="52" fill="none" stroke="#00FFC2" stroke-width="1.5" stroke-opacity="0.5"/>
-  <circle cx="430" cy="266" r="46" fill="#121212" stroke="url(#hub-ring)" stroke-width="2" filter="url(#glow-soft)"/>
-  <text x="430" y="261" text-anchor="middle" class="node-label" fill="#00FFC2" style="fill:#00FFC2;font-size:14px;">CORE</text>
-  <text x="430" y="279" text-anchor="middle" class="mono" style="font-size:10px;fill:#D1D5DB;">ENGINE</text>
-
-  <!-- Output Node -->
-  <g transform="translate(584, 212)">
-    <rect width="170" height="108" rx="14" fill="#141414" stroke="#00FFC2" stroke-opacity="0.55" stroke-width="1.6"/>
-    <rect x="14" y="14" width="70" height="20" rx="10" fill="#00FFC2" fill-opacity="0.14"/>
-    <circle class="status-dot" cx="25" cy="24" r="3.5" fill="#00FFC2"/>
-    <text x="34" y="28" class="mono" style="fill:#00FFC2;font-size:10px;font-weight:700;">ONLINE</text>
-    <text x="14" y="57" class="node-label" style="font-size:14px;">Produto Digital</text>
-    <text x="14" y="75" class="node-sub">Rápido, escalável e</text>
-    <text x="14" y="90" class="node-sub">focado em conversão</text>
-  </g>
-
-  <!-- Bottom Telemetry Bar -->
-  <g transform="translate(46, 488)">
-    <text x="0" y="14" class="mono">STACK: TYPESCRIPT · REACT · CLOUDFLARE EDGE · IA</text>
-    <text x="708" y="14" text-anchor="end" class="mono" style="fill:#00FFC2;">99.9% UPTIME</text>
-  </g>
+  <!-- Footer Telemetry -->
+  <text x="48" y="498" class="mono">ESTRATÉGIA · ENGENHARIA · AGENTES DE IA · PERFORMANCE</text>
+  <text x="752" y="498" text-anchor="end" class="mono" style="fill:#00FFC2;">PRODUCTION READY</text>
 </svg>

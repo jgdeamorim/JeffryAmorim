@@ -404,14 +404,14 @@
   right: 22px;
   bottom: calc(22px + env(safe-area-inset-bottom, 0px));
   z-index: 9990;
-  transform: translateY(-110%);
+  transform: translateY(-13%);
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
 
 .agents-dock.is-hidden {
   opacity: 0;
   pointer-events: none;
-  transform: translateY(calc(-110% + 12px));
+  transform: translateY(calc(-13% + 12px));
 }
 
 .agents-dock__pill {

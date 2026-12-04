@@ -150,9 +150,9 @@
         width: 79%;
     }
     .coming-soon__social-icon{
-        width: 35px;
-        height: 35px;
-        font-size: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
     }
     .breadcrumb a,
     .breadcrumb .separator{
@@ -223,9 +223,9 @@
         height: 258px;
     }
     .technical-expertise__skill-list .skill-item__icon{
-        width: 35px;
-        height: 35px;
-        font-size: 15px;
+        width: 44px;
+        height: 44px;
+        font-size: 16px;
     }
     .offered-expertise-content{
         width: 100%;
@@ -1921,7 +1921,6 @@
     .banner-home__hero-heading-container {
         grid-template-columns: minmax(0, 1fr);
         gap: 12px;
-        margin-top: -50px;
     }
 
     .banner-home__hero-title {
@@ -1983,16 +1982,18 @@
 
     .home-cta-social-container {
         width: 100%;
-        flex-direction: row;
-        justify-content: center;
-        gap: 7px;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 6px;
     }
 
     .home-cta-social-item {
-        min-height: 40px;
-        gap: 6px;
-        padding-inline: 9px;
-        font-size: 11px;
+        min-height: 44px;
+        justify-content: center;
+        gap: 5px;
+        padding-inline: 6px;
+        font-size: 11.5px;
+        white-space: nowrap;
     }
 }
 
@@ -2009,8 +2010,503 @@
     }
 
     .home-cta-social-item {
-        gap: 5px;
-        padding-inline: 7px;
+        min-height: 44px;
+        gap: 4px;
+        padding-inline: 4px;
+        font-size: 11px;
+    }
+}
+
+/* ==========================================================================
+   MOBILE & TABLET APP-LIKE SYSTEM (STRICTLY <= 991.98px · DESKTOP LOCKED)
+   Standards: MDN + Ionic + Modern Web Guidance (WCAG 1.4.10 / 2.4.11 / 2.5.5)
+   ========================================================================== */
+@media screen and (max-width: 991.98px) {
+    html {
+        scroll-padding-top: 84px;
+        scroll-padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px));
+    }
+
+    .section {
+        padding-top: 72px;
+        padding-bottom: 72px;
+    }
+
+    .section.pt-0 {
+        padding-top: 0;
+        padding-bottom: 72px;
+    }
+
+    .contact-cta-banner {
+        padding-top: 84px;
+        padding-bottom: 84px;
+    }
+
+    /* Prevent inner-page long words (e.g. carreira.html H1) from triggering mobile zoom-out */
+    .banner-inner__page-layout,
+    .banner-inner__page-title {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    .banner-inner__page-title h1 {
+        font-size: clamp(1.95rem, 8.2vw, 2.85rem);
+        line-height: 1.12;
+        overflow-wrap: break-word;
+        word-break: break-word;
+        hyphens: auto;
+        text-wrap: balance;
+    }
+
+    h1, h2, h3 {
+        text-wrap: balance;
+    }
+
+    p, li {
+        text-wrap: pretty;
+    }
+
+    /* Grid safety: prevent flex/grid children from overflowing mobile tracks */
+    .service-card,
+    .portfolio-card,
+    .pricing-card,
+    .testimonial-card,
+    .stats-card,
+    .about-card,
+    .faq-item {
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    /* WCAG 2.5.5: Minimum 44x44px touch targets for primary interactive controls */
+    .btn,
+    .btn-accent,
+    .btn-accent-2,
+    .btn-accent-outline,
+    .btn-sm,
+    .footer-redesign__socials a {
+        min-height: 44px;
+        min-width: 44px;
+        touch-action: manipulation;
+        -webkit-tap-highlight-color: transparent;
+    }
+
+    .btn:active,
+    .agents-dock__pill:active,
+    .home-cta-social-item:active {
+        transform: scale(0.97);
+    }
+
+    .breadcrumb-nav a,
+    .breadcrumb a,
+    .banner-inner__page-breadcrumb a,
+    a.home-link,
+    .footer__logo {
+        min-height: 44px;
+        min-width: 44px;
+        display: inline-flex;
+        align-items: center;
+        touch-action: manipulation;
+    }
+
+    .portfolio-title {
+        min-height: 44px;
+        display: inline-flex;
+        align-items: center;
+        padding-block: 6px;
+        touch-action: manipulation;
+    }
+
+    /* Ensure footer scrolls cleanly above bottom-anchored .agents-dock */
+    .footer-redesign {
+        padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px)) !important;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    /* Clean 64px mobile app bar (Logo + Hamburger, matching Profitize; CTA lives in drawer & Hero) */
+    .site-header .project-launch-link {
+        display: none;
+    }
+}
+
+@media screen and (max-width: 767.98px) {
+    /* Mobile 4-col safe horizontal padding (20px Profitize gutter) & unilateral vertical rhythm */
+    .hero-container {
+        padding-left: max(20px, env(safe-area-inset-left, 0px));
+        padding-right: max(20px, env(safe-area-inset-right, 0px));
+    }
+
+    .site-header .navbar-container {
+        padding: 10px 20px;
+        min-height: 64px;
+    }
+
+    .banner-home {
+        min-height: var(--vvh, 100dvh);
+    }
+
+    .banner-home__page-layout {
+        min-height: var(--vvh, 100dvh);
+        padding: 72px 0 74px;
+    }
+
+    .section {
+        padding-top: 56px;
+        padding-bottom: 0;
+    }
+
+    .section.pt-0 {
+        padding-top: 40px;
+        padding-bottom: 0;
+    }
+
+    .banner-inner-page {
+        padding-top: 92px;
+        padding-bottom: 24px;
+    }
+
+    .contact-cta-banner {
+        margin-top: 56px;
+        padding-top: 56px;
+        padding-bottom: 56px;
+    }
+
+    .testimonial-banner {
+        padding-top: 56px;
+        padding-bottom: 48px;
+    }
+
+    .footer-redesign {
+        padding-top: 40px;
+    }
+
+    .footer-redesign__cols {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 24px 16px;
+    }
+
+    .footer-redesign__list a {
+        padding-block: 5px;
+        display: inline-block;
+        line-height: 1.4;
+    }
+
+    /* Prevent iOS Safari auto-zoom on all mobile form fields */
+    input:not([type="checkbox"]):not([type="radio"]):not([type="hidden"]),
+    textarea,
+    select {
+        font-size: 16px;
+    }
+
+    /* ======================================================================
+       PAGE 1: HOME (index.html) — SENIOR COMPACT 2-COL MOBILE SYSTEM
+       ====================================================================== */
+    h2, .heading-lg {
+        font-size: clamp(1.38rem, 5.6vw, 1.8rem);
+        line-height: 1.18;
+    }
+
+    h3, .heading-md {
+        font-size: clamp(1.12rem, 4.4vw, 1.38rem);
+        line-height: 1.28;
+    }
+
+    h4, .heading-sm {
+        font-size: clamp(0.98rem, 3.8vw, 1.15rem);
+        line-height: 1.3;
+    }
+
+    p {
+        font-size: 14px;
+        line-height: 1.52;
+    }
+
+    /* 1.1 Especialidades: 2-col grid + ocultar 2a imagem decorativa de desktop */
+    .expertise-card-container {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .card-expertise {
+        padding: 14px 12px;
+        gap: 8px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .expertise-card-container .card-expertise:last-child:nth-child(odd) {
+        grid-column: 1 / -1;
+        flex-direction: row;
+        align-items: center;
+        gap: 12px;
+    }
+
+    .expertise-card-icon {
+        width: 36px;
+        min-height: 36px;
+        flex-shrink: 0;
+    }
+
+    .card-expertise h4,
+    .card-expertise .heading-xs {
+        font-size: 14px;
+        line-height: 1.25;
+    }
+
+    .card-expertise p {
+        font-size: 12.5px;
+        line-height: 1.42;
+    }
+
+    .offered-expertise__image-content {
+        display: none;
+    }
+
+    .offered-expertise__image-title {
+        aspect-ratio: 16 / 9;
+        max-height: 200px;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    /* 1.2 Métricas: Grid 2x2 compacto estilo app dashboard */
+    .dashboard__page-layout {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .dashboard-stat-content {
+        padding: 14px 12px;
+        gap: 6px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.02);
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .dashboard-stat {
+        font-size: clamp(1.9rem, 9vw, 2.5rem);
+        line-height: 1;
+    }
+
+    .dashboard-stat-suffix {
+        font-size: 1.25rem;
+    }
+
+    .dashboard-stat-content .heading-xs,
+    .dashboard-stat-content h4 {
+        font-size: 12.5px;
+        line-height: 1.3;
+    }
+
+    /* 1.3 Projetos Selecionados: Grid 2x2 compacto com altura uniforme */
+    .portfolio-content-list-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px 10px;
+    }
+
+    .portfolio-content {
+        min-width: 0;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .portfolio-content-image {
+        width: 100%;
+        height: 122px;
+        min-height: 122px;
+        border-radius: 12px;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .portfolio-content-image .portfolio-cta-container {
+        padding: 8px;
+        gap: 6px;
+    }
+
+    .portfolio-content-image .portfolio-cta-container .heading-xxs {
+        font-size: 11px;
+        line-height: 1.2;
+    }
+
+    .portfolio-content-image .portfolio-cta-icon {
+        width: 32px;
+        height: 32px;
+        min-width: 32px;
+        min-height: 32px;
+        font-size: 12px;
+    }
+
+    .portfolio-content-detail {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        padding: 0;
+    }
+
+    .portfolio-content-detail .portfolio-title {
+        font-size: 13px;
+        line-height: 1.28;
+        min-height: auto;
+        padding-block: 2px;
+        text-align: left;
+    }
+
+    .portfolio-content-detail .d-flex {
+        flex-wrap: wrap;
+        justify-content: flex-start !important;
+        gap: 4px !important;
+    }
+
+    .portfolio-tag-title {
         font-size: 10px;
+        padding: 2px 7px;
+    }
+
+    /* 1.4 Sobre o Fundador: ocultar 2a foto de preenchimento desktop */
+    .about-media__image-secondary-container {
+        display: none;
+    }
+
+    .about-media__image-primary-container {
+        width: 100%;
+    }
+
+    .about-image-primary {
+        aspect-ratio: 16 / 10;
+        max-height: 220px;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .about-image-primary img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center 20%;
+    }
+
+    .about-content__checklist-container {
+        gap: 8px;
+        font-size: 13.5px;
+    }
+
+    /* 1.5 Contato CTA: rating compacto em linha */
+    .card-cta-rating {
+        padding: 14px 16px;
+        gap: 8px;
+    }
+
+    .cta-rating-text {
+        font-size: 2.2rem;
+        line-height: 1;
+    }
+
+    /* 1.6 Depoimentos: leitura limpa e compacta */
+    .testimonial-quote {
+        font-size: 15.5px;
+        line-height: 1.55;
+    }
+
+    .testimonial-image {
+        width: 48px;
+        min-height: 48px;
+    }
+
+    /* ======================================================================
+       PAGE 2: SOBRE (sobre.html) — 2-COL SKILLS & WORK PROCESS + COMPACT SVG
+       ====================================================================== */
+    .technical-expertise__rating-card {
+        padding: 16px 14px;
+        gap: 6px;
+    }
+
+    .technical-expertise__rating-card .rating-number {
+        font-size: clamp(2rem, 9vw, 2.5rem);
+        line-height: 1;
+    }
+
+    .technical-expertise__skill-list {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .technical-expertise__skill-list .skill-item {
+        padding: 12px 10px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 12px;
+        background: rgba(255, 255, 255, 0.02);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        min-width: 0;
+    }
+
+    .technical-expertise__skill-list .skill-item__icon {
+        width: 36px;
+        min-height: 36px;
+        height: 36px;
+    }
+
+    .technical-expertise__skill-list .skill-item__name {
+        font-size: 13px;
+        line-height: 1.3;
+    }
+
+    .technical-expertise-image {
+        max-height: 220px;
+        border-radius: 16px;
+        overflow: hidden;
+    }
+
+    .work-process__content {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    .work-process__steps-col {
+        display: contents;
+    }
+
+    .work-process__steps-col--item {
+        padding: 14px 12px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        background: rgba(255, 255, 255, 0.02);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        min-width: 0;
+    }
+
+    .work-process__steps-col.steps-col--left .work-process__steps-col--item:last-child {
+        grid-column: 1 / -1;
+    }
+
+    .work-process__steps-col--number {
+        font-size: 1.35rem;
+        line-height: 1;
+    }
+
+    .work-process__steps-col--descripion .heading-sm {
+        font-size: 14px;
+        line-height: 1.25;
+        margin-bottom: 4px;
+    }
+
+    .work-process__steps-col--descripion p {
+        font-size: 12.5px;
+        line-height: 1.42;
     }
 }

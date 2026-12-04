@@ -101,7 +101,7 @@ test('home hero uses the approved rotating headline, copy, and social row', () =
   assert.match(navScript, /word: "Intelligence", finale: "Futures", hold: 2000[\s\S]*?word: "Adaptive", finale: "Futures", hold: 2000[\s\S]*?word: "Evolution", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Futures", hold: 2000[\s\S]*?word: "Digital", finale: "Now\.", hold: 5000/);
   assert.match(navScript, /window\.setTimeout\(advance, sequence\[index\]\.hold\)/);
   assert.match(navScript, /prefers-reduced-motion: reduce/);
-  assert.match(responsiveCss, /max-width: 767\.98px[\s\S]*?\.home-cta-social-container[\s\S]*?flex-direction: row/);
+  assert.match(responsiveCss, /max-width: 767\.98px[\s\S]*?\.home-cta-social-container[\s\S]*?(?:flex-direction: row|grid-template-columns: repeat\(3)/);
   assert.match(mainCss, /background-size: 80\.3% auto/);
   assert.match(mainCss, /background-position: center 0px/);
   assert.match(mainCss, /background-attachment: fixed/);
@@ -219,6 +219,7 @@ test('Testar Agentes split-to-rail modal, RAG ontology, and Workers AI endpoint 
   assert.doesNotMatch(html, /href="\.\/contato\.html"/);
 
   assert.match(html, /viewport-fit=cover/);
+  assert.doesNotMatch(mainCss, /100vh\b/);
   const modalCss = await readFile(path.join(root, 'public/assets/css/agents-modal.css'), 'utf8');
   assert.match(modalCss, /grid-template-rows:\s*1fr 1fr/);
   assert.match(modalCss, /font-size:\s*16px/);

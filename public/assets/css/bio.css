@@ -111,8 +111,8 @@ html, body {
 }
 
 .bio-icon-btn {
-  width: 40px;
-  height: 40px;
+  width: 44px;
+  height: 44px;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.14);
   background: rgba(0, 0, 0, 0.58);
@@ -123,13 +123,21 @@ html, body {
   justify-content: center;
   cursor: pointer;
   text-decoration: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
 }
 
-.bio-icon-btn:hover {
-  border-color: var(--bio-accent);
-  color: var(--bio-accent);
-  transform: translateY(-1px);
+@media (hover: hover) {
+  .bio-icon-btn:hover {
+    border-color: var(--bio-accent);
+    color: var(--bio-accent);
+    transform: translateY(-1px);
+  }
+}
+
+.bio-icon-btn:active {
+  transform: scale(0.96);
 }
 
 /* Full-Bleed Hero */
@@ -191,8 +199,8 @@ html, body {
 .bio-social-link {
   position: relative;
   z-index: 1;
-  width: 42px;
-  height: 42px;
+  width: 44px;
+  height: 44px;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: var(--bio-surface);
@@ -202,14 +210,22 @@ html, body {
   justify-content: center;
   text-decoration: none;
   font-size: 1.05rem;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease, background-color 0.2s ease;
 }
 
-.bio-social-link:hover {
-  border-color: var(--bio-accent);
-  color: var(--bio-accent);
-  background: var(--bio-surface-hover);
-  transform: translateY(-2px);
+@media (hover: hover) {
+  .bio-social-link:hover {
+    border-color: var(--bio-accent);
+    color: var(--bio-accent);
+    background: var(--bio-surface-hover);
+    transform: translateY(-2px);
+  }
+}
+
+.bio-social-link:active {
+  transform: scale(0.96);
 }
 
 /* Segmented Tabs */
@@ -229,13 +245,19 @@ html, body {
 .bio-tab {
   border: 0;
   border-radius: 9999px;
+  min-height: 44px;
   padding: 10px 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: inherit;
   font-size: 0.84rem;
   font-weight: 600;
   background: transparent;
   color: var(--bio-muted);
   cursor: pointer;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
@@ -340,8 +362,8 @@ html, body {
 }
 
 .bio-pill__share {
-  width: 36px;
-  height: 36px;
+  width: 44px;
+  height: 44px;
   border-radius: 9999px;
   border: 0;
   background: transparent;
@@ -351,6 +373,8 @@ html, body {
   justify-content: center;
   cursor: pointer;
   flex-shrink: 0;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
 }
 
 .bio-pill__share:hover {
@@ -499,6 +523,13 @@ html, body {
 .bio-footer a {
   color: var(--bio-muted);
   text-decoration: none;
+  min-height: 44px;
+  min-width: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 6px;
+  touch-action: manipulation;
 }
 
 .bio-footer a:hover {

@@ -47,10 +47,33 @@
             <span class="agent-pane__rail-label">Prefere o Chatbot?</span>
           </button>
           <div class="agent-pane__chooser">
-            <div>
+            <div class="agent-visual" aria-hidden="true">
+              <div class="agent-browser">
+                <div class="agent-browser__bar">
+                  <b></b><b></b><b></b><span>seusite.com.br</span>
+                </div>
+                <div class="agent-browser__page">
+                  <i class="h"></i><i class="h2"></i>
+                  <i style="width:72%"></i><i style="width:60%"></i><i style="width:42%"></i>
+                  <i class="btn"></i>
+                </div>
+                <div class="agent-widget">
+                  <header>
+                    <i><i class="fa-solid fa-comments"></i></i>
+                    <div>Assistente do site<small>Online agora</small></div>
+                  </header>
+                  <div class="agent-widget__msgs">
+                    <p class="agent-bubble agent-bubble--in">Oi! Quer ver a solução ideal para seu projeto?</p>
+                    <p class="agent-bubble agent-bubble--out">Quero, preciso de um site rápido</p>
+                    <p class="agent-typing"><b></b><b></b><b></b></p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="agent-pane__copy">
               <span class="agent-pane__badge"><i class="fa-solid fa-sitemap"></i> Aba 1 · Chatbot Estruturado</span>
-              <h2 class="agent-pane__title" style="margin-top:14px;">Chatbot de qualificação no site.</h2>
-              <p class="agent-pane__desc" style="margin-top:10px;">Fluxo rápido e previsível com botões de resposta, consulta aos 12 serviços e entrega do briefing pronto.</p>
+              <h2 class="agent-pane__title">Chatbot de qualificação no site.</h2>
+              <p class="agent-pane__desc">Fluxo rápido e previsível com botões de resposta, consulta aos 12 serviços e entrega do briefing pronto.</p>
             </div>
             <ul class="agent-pane__checks">
               <li><i class="fa-solid fa-check"></i> Triagem em até 6 passos</li>
@@ -72,10 +95,30 @@
             <span class="agent-pane__rail-label">Prefere o Agente Generativo?</span>
           </button>
           <div class="agent-pane__chooser">
-            <div>
+            <div class="agent-visual" aria-hidden="true">
+              <div class="agent-phone">
+                <div class="agent-phone__screen">
+                  <header>
+                    <i><i class="fa-solid fa-robot"></i></i>
+                    <div>Agente IA · Jeferson<small>online</small></div>
+                  </header>
+                  <div class="agent-phone__msgs">
+                    <p class="agent-bubble agent-bubble--in">Oi! Vi seus serviços. Como funciona?</p>
+                    <p class="agent-bubble agent-bubble--out">Oi! Já te explico a arquitetura ideal. Qual seu foco?</p>
+                    <p class="agent-bubble agent-bubble--in">Vendas e automação com IA</p>
+                    <p class="agent-typing"><b></b><b></b><b></b></p>
+                  </div>
+                </div>
+                <div class="agent-toast">
+                  <i><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5l10 -10"/></svg></i>
+                  <div>Lead qualificado<small>Briefing enviado</small></div>
+                </div>
+              </div>
+            </div>
+            <div class="agent-pane__copy">
               <span class="agent-pane__badge"><i class="fa-solid fa-sparkles"></i> Aba 2 · Agente Generativo Humanizado</span>
-              <h2 class="agent-pane__title" style="margin-top:14px;">Agente de IA para Vendas, Comercial &amp; Suporte.</h2>
-              <p class="agent-pane__desc" style="margin-top:10px;">Conversa natural como um consultor humano usando Cloudflare Workers AI, ontologia dos serviços e proteção contra alucinação.</p>
+              <h2 class="agent-pane__title">Agente de IA para Vendas, Comercial &amp; Suporte.</h2>
+              <p class="agent-pane__desc">Conversa natural como um consultor humano usando Cloudflare Workers AI, ontologia dos serviços e proteção contra alucinação.</p>
             </div>
             <ul class="agent-pane__checks">
               <li><i class="fa-solid fa-check"></i> Workers AI na Edge</li>

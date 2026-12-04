@@ -140,8 +140,254 @@
   background: linear-gradient(155deg, rgba(8, 44, 38, 0.92), rgba(9, 18, 22, 0.96));
 }
 
+.agents-modal[data-step="choose"] .agents-modal__stage:hover .agent-pane:not(:hover) {
+  opacity: 0.68;
+}
+
 .agents-modal[data-step="choose"] .agent-pane:hover {
-  border-color: rgba(0, 255, 194, 0.55);
+  border-color: rgba(0, 255, 194, 0.6);
+  transform: translateY(-3px);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+}
+
+/* Leadster-inspired animated visual mockups (Browser + Widget & Phone + Toast) */
+.agent-visual {
+  position: relative;
+  height: 185px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.agent-browser {
+  position: relative;
+  width: 100%;
+  max-width: 340px;
+  height: 158px;
+  border-radius: 12px;
+  background: #f8fafc;
+  color: #0f172a;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.4);
+  overflow: visible;
+}
+
+.agent-browser__bar {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 7px 10px;
+  background: #e2e8f0;
+  border-radius: 12px 12px 0 0;
+}
+
+.agent-browser__bar b {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background: #94a3b8;
+}
+
+.agent-browser__bar span {
+  margin-left: 6px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: #475569;
+}
+
+.agent-browser__page {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.agent-browser__page i {
+  display: block;
+  height: 6px;
+  border-radius: 4px;
+  background: #cbd5e1;
+}
+
+.agent-browser__page i.h { width: 52%; height: 10px; background: #0f172a; }
+.agent-browser__page i.h2 { width: 38%; height: 7px; background: #64748b; margin-bottom: 4px; }
+.agent-browser__page i.btn { width: 76px; height: 18px; border-radius: 999px; background: #0f172a; margin-top: 4px; }
+
+.agent-widget {
+  position: absolute;
+  right: -8px;
+  bottom: -14px;
+  width: 205px;
+  border-radius: 12px;
+  background: #0f172a;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+  box-shadow: 0 14px 32px rgba(0, 0, 0, 0.5);
+  overflow: hidden;
+  animation: widgetFloat 4s ease-in-out infinite;
+}
+
+.agent-widget header,
+.agent-phone__screen header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  background: rgba(255, 255, 255, 0.06);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: #f8fafc;
+}
+
+.agent-widget header small,
+.agent-phone__screen header small {
+  display: block;
+  font-size: 0.6rem;
+  font-weight: 500;
+  color: #00ffc2;
+}
+
+.agent-widget header > i,
+.agent-phone__screen header > i {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: rgba(0, 255, 194, 0.16);
+  color: #00ffc2;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.68rem;
+}
+
+.agent-widget__msgs,
+.agent-phone__msgs {
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.agent-bubble {
+  margin: 0;
+  padding: 5px 8px;
+  border-radius: 8px;
+  font-size: 0.66rem;
+  line-height: 1.3;
+  max-width: 88%;
+}
+
+.agent-bubble--in {
+  align-self: flex-start;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+.agent-bubble--out {
+  align-self: flex-end;
+  background: #00ffc2;
+  color: #0c0c0c;
+  font-weight: 600;
+}
+
+.agent-typing {
+  margin: 0;
+  align-self: flex-start;
+  display: inline-flex;
+  gap: 4px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: #1e293b;
+}
+
+.agent-typing b {
+  width: 5px;
+  height: 5px;
+  border-radius: 999px;
+  background: #00ffc2;
+  animation: typingBounce 1.2s infinite ease-in-out;
+}
+
+.agent-typing b:nth-child(2) { animation-delay: 0.18s; }
+.agent-typing b:nth-child(3) { animation-delay: 0.36s; }
+
+.agent-phone {
+  position: relative;
+  width: 250px;
+  height: 174px;
+  border-radius: 16px;
+  background: #0b141a;
+  border: 2px solid rgba(0, 255, 194, 0.38);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.45);
+  overflow: visible;
+}
+
+.agent-phone__screen {
+  height: 100%;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.agent-toast {
+  position: absolute;
+  right: -18px;
+  bottom: -10px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 12px;
+  border-radius: 12px;
+  background: #0f172a;
+  border: 1px solid #00ffc2;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.5);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: #ffffff;
+  animation: toastFloat 3.6s ease-in-out infinite;
+}
+
+.agent-toast i {
+  width: 22px;
+  height: 22px;
+  border-radius: 999px;
+  background: #00ffc2;
+  color: #0c0c0c;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.agent-toast small {
+  display: block;
+  font-size: 0.62rem;
+  font-weight: 500;
+  color: #00ffc2;
+}
+
+.agent-pane__copy {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+@keyframes widgetFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes toastFloat {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-4px) scale(1.02); }
+}
+
+@keyframes typingBounce {
+  0%, 80%, 100% { transform: translateY(0); opacity: 0.45; }
+  40% { transform: translateY(-3px); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .agent-widget, .agent-toast, .agent-typing b { animation: none; }
 }
 
 .agent-pane.is-active {
@@ -568,18 +814,54 @@
 }
 
 @media (max-width: 900px) {
+  .agents-modal__topbar {
+    padding: 12px 14px;
+  }
+
+  .agents-modal__prompt {
+    display: none;
+  }
+
   .agents-modal__stage {
     flex-direction: column;
-    padding: 14px;
+    padding: 12px;
+    gap: 12px;
     overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
   }
 
   .agents-modal__or {
     display: none;
   }
 
+  .agent-pane {
+    flex: 0 0 auto;
+  }
+
+  .agent-pane__chooser {
+    padding: 18px;
+    gap: 14px;
+  }
+
+  .agent-visual {
+    height: 165px;
+    transform: scale(0.92);
+    transform-origin: center;
+  }
+
+  .agent-pane__checks {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .agent-pane.is-active {
+    flex: 1 1 auto;
+    min-height: calc(100svh - 140px);
+  }
+
   .agent-pane.is-rail {
-    flex: 0 0 48px;
+    flex: 0 0 46px;
+    order: -1;
   }
 
   .agent-pane__rail-label {
@@ -589,11 +871,16 @@
 
   .agent-pane.is-active .agent-pane__workspace {
     grid-template-columns: 1fr;
-    padding: 14px;
+    padding: 10px;
+    height: 100%;
   }
 
   .agent-sidebar-info {
     display: none;
+  }
+
+  .agent-chat-box {
+    min-height: 68svh;
   }
 
   .agent-lead-gate__row {

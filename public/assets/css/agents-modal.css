@@ -5,6 +5,7 @@
 .agents-modal {
   position: fixed;
   inset: 0;
+  height: 100dvh;
   z-index: 9999;
   display: none;
   flex-direction: column;
@@ -15,6 +16,10 @@
   color: #f3f4f6;
   font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
   overflow: hidden;
+  overscroll-behavior: contain;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+  -webkit-tap-highlight-color: transparent;
 }
 
 .agents-modal.is-open {
@@ -64,15 +69,16 @@
 }
 
 .agents-modal__close {
-  width: 38px;
-  height: 38px;
+  width: 44px;
+  height: 44px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: rgba(255, 255, 255, 0.06);
   color: #f9fafb;
-  font-size: 1.25rem;
+  font-size: 1.35rem;
   line-height: 1;
   cursor: pointer;
+  touch-action: manipulation;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -396,7 +402,7 @@
 .agents-dock {
   position: fixed;
   right: 22px;
-  bottom: 22px;
+  bottom: calc(22px + env(safe-area-inset-bottom, 0px));
   z-index: 9990;
   transition: opacity 0.25s ease, transform 0.25s ease;
 }
@@ -837,23 +843,25 @@
 }
 
 .agent-lead-gate input {
-  padding: 9px 12px;
+  padding: 10px 12px;
   border-radius: 8px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: #090d16;
   color: #ffffff;
-  font-size: 0.86rem;
+  font-size: 16px;
 }
 
 .agent-lead-gate button {
-  padding: 9px 14px;
+  min-height: 44px;
+  padding: 10px 14px;
   border-radius: 8px;
   border: 0;
   background: #00ffc2;
   color: #0c0c0c;
   font-weight: 700;
-  font-size: 0.84rem;
+  font-size: 0.88rem;
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 .agent-checkmate {
@@ -923,23 +931,26 @@
 
 .agent-chat-inputbar input {
   flex: 1;
+  min-height: 44px;
   padding: 10px 14px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, 0.16);
   background: #090d16;
   color: #ffffff;
-  font-size: 0.9rem;
+  font-size: 16px;
 }
 
 .agent-chat-inputbar button {
+  min-height: 44px;
   padding: 10px 18px;
   border-radius: 999px;
   border: 0;
   background: #00ffc2;
   color: #0c0c0c;
   font-weight: 700;
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   cursor: pointer;
+  touch-action: manipulation;
 }
 
 .agent-chat-inputbar button:disabled,
@@ -950,7 +961,7 @@
 
 @media (max-width: 900px) {
   .agents-modal__topbar {
-    padding: 12px 14px;
+    padding: 10px 14px;
   }
 
   .agents-modal__prompt {
@@ -959,43 +970,65 @@
 
   .agents-modal__stage {
     flex-direction: column;
-    padding: 12px;
-    gap: 12px;
-    overflow-y: auto;
-    -webkit-overflow-scrolling: touch;
+    padding: 10px 12px 12px;
+    gap: 10px;
+    overflow: hidden;
   }
 
-  .agents-modal__or {
+  /* Ambos os cards aparecem juntos na mesma tela no mobile */
+  .agents-modal[data-step="choose"] .agents-modal__stage {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 10px;
+    overflow: hidden;
+  }
+
+  .agents-modal[data-step="choose"] .agents-modal__or {
+    display: flex;
+    width: 38px;
+    height: 38px;
+    font-size: 0.78rem;
+  }
+
+  .agents-modal[data-step="choose"] .agent-visual,
+  .agents-modal[data-step="choose"] .agent-pane__desc {
     display: none;
   }
 
-  .agent-pane {
-    flex: 0 0 auto;
+  .agents-modal[data-step="choose"] .agent-pane__chooser {
+    padding: 16px;
+    gap: 10px;
+    justify-content: center;
+    overflow: hidden;
   }
 
-  .agent-pane__chooser {
-    padding: 18px;
-    gap: 14px;
+  .agents-modal[data-step="choose"] .agent-pane__title {
+    font-size: 1.25rem;
   }
 
-  .agent-visual {
-    height: 165px;
-    transform: scale(0.92);
-    transform-origin: center;
-  }
-
-  .agent-pane__checks {
+  .agents-modal[data-step="choose"] .agent-pane__checks {
     grid-template-columns: 1fr;
-    gap: 8px;
+    gap: 5px;
+  }
+
+  .agents-modal[data-step="choose"] .agent-pane__checks li:nth-child(n+3) {
+    display: none;
+  }
+
+  .agent-pane__start-btn {
+    min-height: 44px;
+    touch-action: manipulation;
   }
 
   .agent-pane.is-active {
     flex: 1 1 auto;
-    min-height: calc(100svh - 140px);
+    min-height: 0;
+    height: 100%;
   }
 
   .agent-pane.is-rail {
     flex: 0 0 46px;
+    min-height: 46px;
     order: -1;
   }
 
@@ -1006,7 +1039,7 @@
 
   .agent-pane.is-active .agent-pane__workspace {
     grid-template-columns: 1fr;
-    padding: 10px;
+    padding: 8px;
     height: 100%;
   }
 
@@ -1015,7 +1048,12 @@
   }
 
   .agent-chat-box {
-    min-height: 68svh;
+    height: 100%;
+    min-height: 0;
+  }
+
+  .agent-chat-box__messages {
+    overscroll-behavior: contain;
   }
 
   .agent-lead-gate__row {

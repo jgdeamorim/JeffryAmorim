@@ -75,6 +75,10 @@ for (const file of htmlFiles) {
   const fullPath = path.join(PUBLIC_DIR, file)
   const content = readFileSync(fullPath, 'utf8')
   let next = content
+    .replace(
+      /<meta name="viewport" content="width=device-width,\s*initial-scale=1\.0">/i,
+      '<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">'
+    )
     .replace(/<header class="site-header">[\s\S]*?<\/header>/, canonicalHeader)
     .replace(/<aside class="mobile-menu-layer">[\s\S]*?<\/aside>/, canonicalMobileMenu)
     .replace(/<footer[\s\S]*?<\/footer>/, canonicalFooter)

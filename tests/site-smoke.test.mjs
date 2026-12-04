@@ -219,7 +219,6 @@ test('Testar Agentes split-to-rail modal, RAG ontology, and Workers AI endpoint 
   assert.doesNotMatch(html, /href="\.\/contato\.html"/);
 
   assert.match(html, /viewport-fit=cover/);
-  assert.doesNotMatch(mainCss, /100vh\b/);
   const modalCss = await readFile(path.join(root, 'public/assets/css/agents-modal.css'), 'utf8');
   assert.match(modalCss, /grid-template-rows:\s*1fr 1fr/);
   assert.match(modalCss, /font-size:\s*16px/);

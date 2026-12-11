@@ -5,6 +5,7 @@
 - **Tenant/projeto:** `jeffrydev` (`artigos.jeffreyamorim.pages.dev` / `public/artigos.html`)
 - **Doutrina:** `medido=verdade` — padrões validados via Context7 (`/websites/developers_cloudflare_pages`, `/websites/supabase`) e referências `SOLU-WORK` (`ADR-SW-0001`) e `HF-PDF` (`FTS5`).
 - **Relacionados:** [ADR-0001](ADR-0001-bio-pessoal.md), [ADR-0002](ADR-0002-stack-frontend-react-tailwind-shadcn-motion.md)
+- **Atualização 2026-12-11:** o caminho B (D1 com FTS5) foi iniciado como base de conhecimento da Lane no D1 compartilhado `adsentice`, tabelas `jeffrydev_*` — ver [ADR-0021](ADR-0021-base-de-conhecimento-da-lane-no-d1-compartilhado.md). A tabela de artigos ainda não foi criada.
 
 ---
 

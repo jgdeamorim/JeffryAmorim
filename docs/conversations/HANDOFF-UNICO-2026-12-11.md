@@ -38,6 +38,13 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 - Não conhece bio, cases, planos, FAQ nem processo. **Sem telemetria**: nenhuma conversa nem evento é registrado; só o lead (se o Supabase estiver certo).
 - **Colisão de nome:** nos transcripts do adsentice, "Lane" é a IA do cockpit (inbox/omnichannel, avatar "Lane 2D"). A Lane do site herdou o nome sem decisão registrada. Confirmar se é intencional.
 
+## 4b. D1 compartilhado e FTS5 (adicionado depois)
+
+- D1 `adsentice` (ID 71972dee…) está na conta `cafb…` (a do Pages e do login do Wrangler). Tabelas `jeffrydev_kb` e `jeffrydev_kb_fts` (FTS5) criadas e com os 12 serviços; esquema em `db/jeffrydev_d1.sql`. Decisão em [ADR-0021](../adr/ADR-0021-base-de-conhecimento-da-lane-no-d1-compartilhado.md).
+- **A Lane ainda não consulta o D1.** Próximo passo: binding em `wrangler.toml` + consulta FTS5 em `chat.ts` + preview.
+- Prefixo `jeffrydev_` obrigatório: o banco é compartilhado.
+- **Segredos:** `.secret/.env.CLOUDFLARE-D1.txt` (conta `c57e…`, outra conta) tem token e chaves em texto simples; não é usado. Revogar/rotacionar.
+
 ## 5. Corpus e memória (local)
 
 Regra (ADR-0020): só o corpus público (`services-rag.json`) pode alimentar a Lane.

@@ -153,21 +153,40 @@
   }
 
   /* brief-ready → handoff: nada é enviado ao WhatsApp sem o clique do visitante. */
-  function showBrief(name, whatsapp) {
+  async function loadSlots() {
+    try {
+      const res = await fetch('/api/agents/chat', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ channel: 'support', action: 'brief', history: history.slice(-12) }),
+      });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.json();
+    } catch (error) {
+      void error;
+      return null;
+    }
+  }
+
+  async function showBrief(name, whatsapp) {
+    const wait = el('p', 'sw-note', 'Organizando seu briefing…');
+    reveal(wait);
+    const data = await loadSlots();
+    wait.remove();
     const said = history.filter((m) => m.role === 'user').map((m) => `- ${m.content.slice(0, 180)}`);
+    const lines = [`Nome: ${name}`, `WhatsApp: ${whatsapp}`, `Origem: ${sourcePage()}`];
+    const filled = data?.labels?.filter((l) => data.slots?.[l.id]) || [];
+    if (filled.length) {
+      filled.forEach((l) => lines.push(`${l.label}: ${data.slots[l.id]}`));
+    } else {
+      lines.push(`Serviço provável: ${service?.name || 'a definir'}`, 'O que preciso:', ...said);
+    }
     const card = el('div', 'sw-card');
     card.dataset.brief = '';
     const label = el('label', '', 'Revise e edite o seu briefing');
     const text = el('textarea');
     text.rows = 8;
-    text.value = [
-      `Nome: ${name}`,
-      `WhatsApp: ${whatsapp}`,
-      `Serviço provável: ${service?.name || 'a definir'}`,
-      `Origem: ${sourcePage()}`,
-      'O que preciso:',
-      ...said,
-    ].join('\n');
+    text.value = lines.join('\n');
     label.appendChild(text);
     const open = (intro) => window.open(
       `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(`${intro}\n\n${text.value}`)}`,
@@ -180,16 +199,16 @@
       button('sw-chip', 'Continuar no WhatsApp', () => open('Olá Jeferson! Vim pelo site.')),
     );
     reveal(card);
-    saveLead(name, whatsapp, card);
+    saveLead(name, whatsapp, card, text.value);
   }
 
-  async function saveLead(name, whatsapp, card) {
+  async function saveLead(name, whatsapp, card, briefing) {
     let saved = false;
     try {
       const res = await fetch('/api/leads', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ name, whatsapp, serviceSlug: service?.slug, serviceName: service?.name, sourcePage: sourcePage() }),
+        body: JSON.stringify({ name, whatsapp, serviceSlug: service?.slug, serviceName: service?.name, sourcePage: sourcePage(), briefing }),
       });
       saved = res.ok && (await res.json()).saved === true;
     } catch (error) {

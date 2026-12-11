@@ -1,4 +1,5 @@
 import ragData from '../../data/services-rag.json';
+import playbook from '../../data/lane-playbook.json';
 
 interface ServiceNode {
   id: string;
@@ -23,6 +24,7 @@ interface LeadInfo {
 
 interface ChatRequest {
   channel?: 'support';
+  action?: 'brief';
   mode?: 'chatbot' | 'generative';
   message?: string;
   turn?: number;
@@ -35,6 +37,11 @@ interface ChatRequest {
 interface Env {
   AI?: {
     run: (model: string, input: Record<string, unknown>) => Promise<{ response?: string }>;
+  };
+  DB?: {
+    prepare: (sql: string) => {
+      bind: (...v: unknown[]) => { all: () => Promise<{ results?: Array<Record<string, unknown>> }> };
+    };
   };
   SUPABASE_URL?: string;
   SUPABASE_SERVICE_ROLE_KEY?: string;
@@ -118,6 +125,71 @@ function retrieveServices(query: string, selectedService?: string): ServiceNode[
   return services.slice(0, 2);
 }
 
+async function retrieveFromD1(env: Env, query: string): Promise<ServiceNode[] | null> {
+  if (!env.DB) return null;
+  const tokens = Array.from(new Set(normalizeText(query).split(/[^a-z0-9]+/).filter((t) => t.length >= 3))).slice(0, 8);
+  if (tokens.length === 0) return null;
+  try {
+    const match = tokens.map((t) => `"${t}"`).join(' OR ');
+    const res = await env.DB.prepare(
+      "SELECT id FROM jeffrydev_kb_fts WHERE jeffrydev_kb_fts MATCH ? AND kind = 'servico' ORDER BY bm25(jeffrydev_kb_fts, 4.0, 1.0, 3.0) LIMIT 2"
+    ).bind(match).all();
+    const ids = (res.results ?? []).map((r) => String(r.id));
+    const services = (ragData.services as ServiceNode[]);
+    const found = ids.map((id) => services.find((s) => s.id === id)).filter((s): s is ServiceNode => Boolean(s));
+    return found;
+  } catch (e: unknown) {
+    void e;
+    return null;
+  }
+}
+
+function pickSkills(message: string, turn: number): { stage: string; skills: string[] } {
+  const norm = normalizeText(message);
+  const stage = playbook.stages.find((st) => turn >= st.turns[0] && turn <= st.turns[1]) ?? playbook.stages[playbook.stages.length - 1];
+  const skills = [(playbook.skills as Record<string, string>)[stage.skill]];
+  for (const [name, pattern] of Object.entries(playbook.objection_patterns as Record<string, string>)) {
+    if (new RegExp(pattern).test(norm)) {
+      skills.push((playbook.skills as Record<string, string>)[name]);
+      break;
+    }
+  }
+  return { stage: stage.id, skills };
+}
+
+async function buildSlots(env: Env, history: Array<{ role: string; content: string }>): Promise<Record<string, string>> {
+  const slots: Record<string, string> = {};
+  const ids = playbook.briefing_slots.map((x) => x.id);
+  const visitor = history.filter((m) => m.role === 'user').map((m) => m.content).join(' | ').slice(0, 1200);
+  if (env.AI && visitor) {
+    try {
+      const out = await env.AI.run(MODEL_GENERATIVE, {
+        messages: [
+          {
+            role: 'system',
+            content: `Extraia da conversa um briefing em JSON com as chaves: ${ids.join(', ')}. Use somente o que o visitante disse; se não disse, use "". Responda apenas o JSON.`,
+          },
+          { role: 'user', content: history.slice(-12).map((m) => `${m.role}: ${m.content}`).join('\n').slice(0, 3000) },
+        ],
+        max_tokens: 500,
+        temperature: 0,
+      });
+      const raw = out?.response ?? '';
+      const parsed = JSON.parse(raw.slice(raw.indexOf('{'), raw.lastIndexOf('}') + 1)) as Record<string, unknown>;
+      for (const id of ids) if (typeof parsed[id] === 'string') slots[id] = (parsed[id] as string).slice(0, 240);
+    } catch (e: unknown) {
+      void e;
+    }
+  }
+  if (!slots.objetivo) slots.objetivo = visitor.slice(0, 240);
+  return slots;
+}
+
+function retrieveHasMatch(query: string): boolean {
+  const norm = normalizeText(query);
+  return (ragData.services as ServiceNode[]).some((svc) => svc.synonyms.some((syn) => norm.includes(normalizeText(syn))));
+}
+
 function sanitizeSourcePage(raw: unknown): string {
   if (typeof raw !== 'string') return 'testar-agentes';
   const cleaned = raw.replace(/[^a-zA-Z0-9/_#.-]/g, '').slice(0, 120);
@@ -194,6 +266,14 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   // Widget "Falar com Agente": o lead é pedido pela interface, sem bloquear a conversa.
   const isSupport = body.channel === 'support';
 
+  if (body.action === 'brief') {
+    const hist = (Array.isArray(body.history) ? body.history : []).slice(-12).map((m) => ({
+      role: m?.role === 'assistant' ? 'assistant' : 'user',
+      content: sanitizeMessage(m?.content),
+    }));
+    return jsonResponse({ slots: await buildSlots(context.env, hist), labels: playbook.briefing_slots });
+  }
+
   if (!message) {
     return jsonResponse({ error: 'Mensagem vazia.' }, 400);
   }
@@ -214,7 +294,12 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   }
 
   // Orient 2: Ontological RAG lookup
-  const matchedServices = retrieveServices(message, body.selectedService);
+  const d1Match = isSupport ? await retrieveFromD1(context.env, message) : null;
+  const lexical = retrieveServices(message, body.selectedService);
+  // Lane: sem correspondência, não assume serviço; pergunta o objetivo.
+  const matchedServices = isSupport
+    ? (d1Match && d1Match.length > 0 ? d1Match : (retrieveHasMatch(message) ? lexical : []))
+    : lexical;
   const intent = classifyIntent(message);
 
   // Decide 1: Lead gate at Turn >= 2
@@ -278,16 +363,18 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   }
 
   // Act: Call Cloudflare Workers AI (with deterministic fallback if AI binding is absent)
-  const ragContext = matchedServices
-    .map(
+  const ragContext = (matchedServices.length === 0
+    ? ['Nenhum serviço específico identificado ainda: pergunte o objetivo da pessoa antes de oferecer algo.']
+    : matchedServices.map(
       (s) =>
         `SERVIÇO: ${s.name} (${s.pillar})\nRESUMO: ${s.summary}\nENTREGÁVEIS: ${s.deliverables.join('; ')}\nLIMITE: ${s.boundaries}`
-    )
+    ))
     .join('\n\n');
+  const picked = pickSkills(message, turn);
 
   const systemPrompt =
     isSupport
-      ? `Você é a Lane, agente de IA de atendimento e vendas de Jeferson Amorim. Nunca se apresente como humana. Responda em pt-BR de forma natural e objetiva (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos. Faça uma pergunta por vez para entender a necessidade, sem pedir dados de contato. Contexto:\n${ragContext}`
+      ? `${playbook.identity}\nEstágio da conversa: ${picked.stage}.\nComo agir agora: ${picked.skills.join(' ')}\nContexto:\n${ragContext}`
       : mode === 'chatbot'
       ? `Você é o Assistente de Triagem de Jeferson Amorim. Responda em pt-BR, de forma objetiva (máx. 3 frases), usando APENAS os dados do contexto abaixo. Nunca invente preços ou prazos fixos. Contexto:\n${ragContext}`
       : `Você é o agente de IA consultivo de Jeferson Amorim (Vendas, Comercial e Suporte). Nunca se apresente como humano. Responda em pt-BR de forma natural, empática e técnica (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos fixos e conduza o visitante ao briefing. Contexto:\n${ragContext}`;
@@ -316,7 +403,9 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
 
   if (!reply) {
     const primary = matchedServices[0];
-    reply = `Em **${primary.name}**, entregamos ${primary.deliverables.slice(0, 2).join(' e ').toLowerCase()}. ${primary.summary} Qual é o principal objetivo do seu projeto hoje?`;
+    reply = !primary
+      ? 'Oi! Sou a Lane, agente de IA do Jeferson. Me conta: qual é o objetivo do seu projeto ou o problema que você quer resolver?'
+      : `Em **${primary.name}**, entregamos ${primary.deliverables.slice(0, 2).join(' e ').toLowerCase()}. ${primary.summary} Qual é o principal objetivo do seu projeto hoje?`;
   }
 
   return jsonResponse({

@@ -13,6 +13,18 @@ CREATE VIRTUAL TABLE IF NOT EXISTS jeffrydev_kb_fts USING fts5(
   title, body, synonyms, id UNINDEXED, kind UNINDEXED,
   tokenize = 'unicode61 remove_diacritics 2'
 );
+CREATE TABLE IF NOT EXISTS jeffrydev_leads (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  name TEXT NOT NULL,
+  whatsapp TEXT NOT NULL,
+  service_slug TEXT,
+  source_page TEXT,
+  briefing TEXT,
+  status TEXT NOT NULL DEFAULT 'novo',   -- novo | contatado | agendado | fechado | perdido
+  consent INTEGER NOT NULL DEFAULT 1,
+  created_at TEXT NOT NULL DEFAULT (datetime('now'))
+);
+CREATE INDEX IF NOT EXISTS jeffrydev_leads_status ON jeffrydev_leads(status, created_at);
 DELETE FROM jeffrydev_kb WHERE kind='servico';
 DELETE FROM jeffrydev_kb_fts WHERE kind='servico';
 

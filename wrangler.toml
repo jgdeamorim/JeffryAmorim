@@ -4,3 +4,9 @@ pages_build_output_dir = "public"
 
 [ai]
 binding = "AI"
+
+# D1 compartilhado com outro projeto: usar SOMENTE tabelas com prefixo jeffrydev_ (ADR-0021)
+[[d1_databases]]
+binding = "DB"
+database_name = "adsentice"
+database_id = "71972dee-ced2-4880-836a-e34919a309d3"

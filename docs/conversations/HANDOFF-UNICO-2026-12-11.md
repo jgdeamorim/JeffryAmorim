@@ -45,6 +45,13 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 - Prefixo `jeffrydev_` obrigatório: o banco é compartilhado.
 - **Segredos:** `.secret/.env.CLOUDFLARE-D1.txt` (conta `c57e…`, outra conta) tem token e chaves em texto simples; não é usado. Revogar/rotacionar.
 
+## 4c. Lane ligada ao D1 e playbook comercial (preview)
+
+- Preview: `https://preview-widget.jeffryamorim.pages.dev` (produção NÃO publicada). Binding `DB` (D1 `adsentice`) em `wrangler.toml`.
+- Playbook em `functions/data/lane-playbook.json` (estágios, habilidades, objeções, campos do briefing); decisão em [ADR-0022](../adr/ADR-0022-playbook-comercial-da-lane.md).
+- Briefing estruturado (`action: brief`) e leads em `jeffrydev_leads` (D1, com `status`). Consulta de leads: `wrangler d1 execute adsentice --remote --command "SELECT * FROM jeffrydev_leads ORDER BY id DESC"`.
+- Pendente: revisão do texto do playbook pelo fundador; notificação ao fundador; agenda integrada; decidir publicação em produção.
+
 ## 5. Corpus e memória (local)
 
 Regra (ADR-0020): só o corpus público (`services-rag.json`) pode alimentar a Lane.

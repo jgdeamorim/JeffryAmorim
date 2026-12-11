@@ -93,6 +93,9 @@ O score antigo (0,93 em `jeffrydev:boa:score`) usava constantes em `performance`
 
 ## 8. Pendências (ordem sugerida)
 
+> Plano completo, com gates e checklist: [`docs/spec/PLANO-EXECUCAO-LANE-COMERCIAL.md`](../spec/PLANO-EXECUCAO-LANE-COMERCIAL.md).
+
+
 1. **Supabase / leads (risco):** o único projeto Supabase visível pelo conector desta sessão **não tem tabelas** (`jeffrydev_leads` não existe nele). O dump de schema nos transcripts mostra a tabela em outro projeto (que também tem tabelas do adsentice). Não sei para qual projeto `SUPABASE_URL` aponta em produção. Verificar: (a) que projeto é, (b) que a tabela existe, (c) se o **RLS está ativo** (nenhuma política aparece para `jeffrydev_leads`; nome/WhatsApp de visitantes não podem ficar legíveis com a chave anon), (d) se dados do site público devem morar no banco do adsentice. Sem isso, o widget avisa corretamente "contato ainda não registrado".
 2. **Preview + teste com IA real** (seção 2) e só então produção.
 3. **Corpus público** da Lane: bio, cases, FAQ, planos revisados pelo fundador; corrigir o fallback "2 primeiros serviços".

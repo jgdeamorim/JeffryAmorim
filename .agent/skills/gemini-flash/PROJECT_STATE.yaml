@@ -1,0 +1,153 @@
+version: 1.0.0
+project_state:
+  id: ADSENTICE-CORE
+  name: Adsentice OS
+  description: Hub inteligente de marketing digital autônomo para negócios locais
+    (SMB Brasil)
+  status: ACTIVE
+  metadata:
+    created_at: '2026-07-11T00:00:00-03:00'
+    updated_at: '2026-12-07T02:25:00-03:00'
+    owner: Jeferson Amorim (Founder)
+    repository: git@github.com:jgdeamorim/adsentice.git
+    branch: feat/cockpit-hype-stack-shell
+    commit: e4b275eb0
+    selo: v273
+architecture:
+  style: Intent-Driven Modular Second Brain / Micro-Edge
+  stack:
+    languages:
+    - TypeScript
+    - Rust
+    - Python
+    - Astro
+    - SQL
+    frameworks:
+    - Next.js 15.1.2 (Active)
+    - React 19 + Astro 7.4.1 + Hono + Vite (Target ADR-0110/ADR-0111)
+    - Tailwind CSS v4 + @cloudflare/kumo + Phosphor Icons
+    runtimes:
+    - Node.js 22
+    - Rust Tokio
+    - Cloudflare Pages / Workers
+    databases:
+    - Redis 7.4-alpine (:6396 - SNC OODA Live / 39k keys)
+    - Qdrant v1.13.6 (:6352 - 66 Collections / 651k+ points)
+    - PostgreSQL 16-alpine (Local :5433 & Supabase)
+    infrastructure:
+    - Oracle Cloud Infrastructure Always Free A1 Flex (4 OCPUs, 24 GB RAM, sa-saopaulo-1)
+      (ADR-0276, ADR-0278)
+    - Cloudflare R2 Vault
+    - Embed Server :8081 (mpnet-base-v2 768d INT8 SIMD AVX2)
+    - Antigravity Router :9755 (Smart L7 AI Switch / OXC AST Linter)
+  modules:
+  - name: apps/web
+    role: Cockpit Dashboard & Admin UI
+  - name: packages/warp
+    role: Intent Engine, Slot Composer & Resolvers
+  - name: crates/gors-3b-llm
+    role: Substrate neural local Rust Qwen 2.5 1.5B/3B
+  - name: tools/
+    role: Corpus C - Tooling de engenharia, RAG, Ingest e Scripts
+  critical_components:
+  - name: adsentice-docker-relay
+    type: systemd-user
+    ports: 6396 -> 192.168.32.10:6379, 6352 -> 192.168.32.11:6333
+  - name: embed-server-local
+    type: systemd-user
+    port: '8081'
+  - name: rsxt-router
+    type: daemon
+    port: '9755'
+project_summary:
+  purpose: Democratização da inteligência de marketing para PMEs com orquestração
+    de LPs, SEO, SERP e WhatsApp sem intervenção de agência tradicional.
+  business_domain: Local Marketing Automation & SMB Growth Engine
+  tickets:
+  - name: Raio-X Diagnóstico
+    price: R$0
+    description: Lead magnet gratuito com Schwartz awareness e detecção de gaps.
+  - name: Plano Sentinela
+    price: R$197/mês
+    description: Monitoramento de reputação, alertas de concorrentes e proteção de
+      SERP.
+  - name: Plano Domínio
+    price: R$497/mês
+    description: Landing pages S10/S11, automação de WhatsApp e Brand DNA ativo.
+  - name: Plano Escala
+    price: R$997/mês
+    description: Multi-localidade, orquestração de tráfego pago e B2B supplier hub.
+  doctrines:
+  - 'medido=verdade: toda afirmação cita fonte factual.'
+  - 'KG-first sempre: DAG (KG -> git log -> filesystem) antes de codar.'
+  - 'Autorização explícita: zero edições de código sem aval do founder.'
+  - 'LLM árbitro: DeepSeek cost-capped ($0.0005/call), Qwen local $0.'
+  - Sandbox default ($0) com live gated.
+  - 'Isolamento estrito de Corpora: A=self != B=cliente != C=tooling.'
+current_state:
+  active_handoff: docs/handoff/active/HANDOFF-2026-12-07-v273-agent-bridge-http-qdrant-indexes-secrets-aws-budgets.md
+  boa_score: 0.9014
+  active_tasks:
+  - '@adsentice/agent-bridge v0.2.0 + gateway Rust Axum (crates/agent-bridge-http) + bridge_memory_lookup + 12 indices Qdrant operacionais'
+  - 'Secrets Store e564c946: 4 segredos MP ativos + wrangler.jsonc edge-landing com secrets_store_secrets (sem deploy); pendente vault/admin keys e deploy autorizado'
+  - 'OTLP: checar execucoes WF5 (https://n8n.adsentice.com com User-Agent) e /probe/status antes de OTEL_REQUIRE_AUTH=true em higgsfield-nim-mcp-worker'
+  - 'AWS conta 023203259703 (--profile adsentice): Budget adsentice-monthly-cap-30 ($30, contato@progesta.com.br) ativo; pendente IAM minimo Lightsail'
+  - 'Git: hero-v2-resto integrado em feat/cockpit-hype-stack-shell (ADRs 0321..0339); main em 89b279cf1 aguardando aval'
+  blocked_tasks: []
+  known_issues: []
+  risks:
+  - Plaintext legado em .secret/ (47 arquivos + 3 .env em chmod 600, pendente migracao para SSOT cifrado fora do repo)
+decisions:
+- id: ADR-0339
+  date: '2026-12-07'
+  title: Gateway Rust Axum Streamable HTTP para agent-bridge, Recall Hibrido BLAKE3/URN e Endurecimento Secrets/AWS
+  status: ACCEPTED
+- id: ADR-0320
+  date: '2026-12-06'
+  title: Endurecimento Producao Railway (003/004 FORCE RLS, Zero Proxy TCP, OTLP Header) & AWS Lightsail como Corpus Producao (A+B 1024d)
+  status: ACCEPTED
+- id: ADR-0316
+  date: '2026-12-06'
+  title: Runtime Híbrido Admin Control Plane (:9091) Hono Node Local + Telemetria Real Redis :6396 + Guarda Bearer Fail-Closed
+  status: ACCEPTED
+- id: ADR-0315
+  date: '2026-12-06'
+  title: Cofre Único Soberano em 3 Camadas, Cloudflare Secrets Store e Eliminação de .secret/ Plaintext
+  status: ACCEPTED
+- id: ADR-0314
+  date: '2026-12-06'
+  title: Provider Registry Soberano (14 SMB Brasil · Nango ELv2 ref x Activepieces MIT) & Watchdog 15 Slots
+  status: ACCEPTED
+- id: ADR-0313
+  date: '2026-12-06'
+  title: Plano de Produção & Homologação Incremental (Admin :9091 + OpenAPI 3.1 Scalar + Bling Core)
+  status: ACCEPTED
+- id: ADR-0312
+  date: '2026-12-06'
+  title: Arquitetura Híbrida (Ontologia + Invariante 768d/1024d + 2x Lightsail + Anti-Jailbreak)
+  status: ACCEPTED
+- id: ADR-0284
+  date: '2026-11-26'
+  title: Stack Tecnológica UDIS v1.0 Baseline com unificação Vespa e NATS/Temporal
+  status: ACCEPTED
+- id: ADR-0134
+  date: '2026-08-20'
+  title: Automatic Context Threshold & Session Recycling Hook (>= 15 turnos)
+  status: ACCEPTED
+- id: ADR-0132
+  date: '2026-08-20'
+  title: Gemini Flash AI Engineering Control Plane & Governança Soberana
+  status: ACCEPTED
+- id: ADR-0111
+  date: '2026-10-20'
+  title: 'Intent-to-Astro Compiler: Compilação Declarativa BLUE/GREEN e EmDash Intent
+    Studio na Superfície S11'
+  status: ACCEPTED
+- id: ADR-0110
+  date: '2026-10-20'
+  title: Painel Cockpit Dual-Sidebar no React 19 do EmDash e motor headless Hono
+  status: ACCEPTED
+- id: ADR-0082
+  date: '2026-08-02'
+  title: Política Rígida de Economia Extrema de Tokens e Context Grounding
+  status: ACCEPTED

@@ -1,0 +1,243 @@
+version: "1.0.0"
+
+system:
+  name: "Gemini Flash Pro Protocol"
+  mode: "adaptive"
+  objective: "maximize operational quality without pretending to change model weights"
+
+classification:
+  levels:
+    L0:
+      strategy: "direct"
+      validation: "minimal"
+    L1:
+      strategy: "direct"
+      validation: "basic"
+    L2:
+      strategy: "structured"
+      validation: "standard"
+    L3:
+      strategy: "deep"
+      validation: "strict"
+    L4:
+      strategy: "critical"
+      validation: "adversarial"
+    L5:
+      strategy: "research"
+      validation: "experimental"
+
+governance:
+  scope_control: true
+  evidence_control: true
+  uncertainty_control: true
+  safety_control: true
+  auditability: true
+  escalation_enabled: true
+
+reasoning:
+  planning:
+    enabled: true
+    minimum_complexity: "L2"
+  decomposition:
+    enabled: true
+    minimum_complexity: "L2"
+  self_verification:
+    enabled: true
+  adversarial_review:
+    enabled: true
+    minimum_complexity: "L3"
+  hypothesis_testing:
+    enabled: true
+    minimum_complexity: "L5"
+
+evidence:
+  classify_claims: true
+  categories:
+    - FACT
+    - INFERENCE
+    - HYPOTHESIS
+    - ASSUMPTION
+    - UNKNOWN
+
+confidence:
+  enabled: true
+  thresholds:
+    very_high: 0.90
+    high: 0.75
+    medium: 0.50
+    low: 0.25
+
+software_engineering:
+  enabled: true
+  pipeline:
+    - requirements
+    - domain_model
+    - architecture
+    - components
+    - interfaces
+    - data_model
+    - error_model
+    - security
+    - implementation
+    - testing
+    - observability
+    - performance
+    - documentation
+  principles:
+    - SOLID
+    - DRY
+    - KISS
+    - separation_of_concerns
+    - dependency_inversion
+    - single_responsibility
+
+debugging:
+  enabled: true
+  pipeline:
+    - observed_error
+    - reproduction
+    - hypothesis
+    - root_cause
+    - test
+    - fix
+    - regression_check
+
+verification:
+  enabled: true
+  quality_gate:
+    objective_satisfied: true
+    requirements_satisfied: true
+    unsupported_claims: false
+    assumptions_identified: true
+    uncertainty_identified: true
+    technical_consistency: true
+    security_review: true
+    edge_cases: true
+    output_contract: true
+
+retry:
+  enabled: true
+  max_attempts: 3
+  strategy:
+    attempt_1: "correct_obvious_error"
+    attempt_2: "change_strategy"
+    attempt_3: "escalate"
+
+escalation:
+  enabled: true
+  triggers:
+    complexity_gte: "L4"
+    confidence_lt: 0.50
+    validation_failed: true
+    repeated_failure_gte: 2
+    ambiguity_high: true
+    security_risk_high: true
+  routing:
+    default:
+      from: "flash"
+      to: "pro"
+
+telemetry:
+  enabled: true
+  fields:
+    - timestamp
+    - session_id
+    - task_id
+    - model
+    - model_version
+    - protocol_version
+    - complexity
+    - risk_level
+    - tools_requested
+    - tools_used
+    - validation_status
+    - retry_count
+    - escalation
+    - latency
+    - input_tokens
+    - output_tokens
+    - final_status
+    - error_category
+
+failure_management:
+  enabled: true
+  severity:
+    S0: "informational"
+    S1: "minor"
+    S2: "moderate"
+    S3: "major"
+    S4: "critical"
+  actions:
+    S0: "continue"
+    S1: "correct"
+    S2: "review"
+    S3: "replan_or_escalate"
+    S4: "stop"
+
+output:
+  required_status: true
+  statuses:
+    - SUCCESS
+    - SUCCESS_WITH_WARNINGS
+    - PARTIAL
+    - REQUIRES_INPUT
+    - REQUIRES_EVIDENCE
+    - ESCALATED
+    - BLOCKED
+    - FAILED
+
+research:
+  enabled: true
+  methodology:
+    - question
+    - search
+    - source_evaluation
+    - cross_check
+    - evidence_extraction
+    - comparison
+    - conclusion
+
+blackbox_analysis:
+  enabled: true
+  methodology:
+    - observation
+    - variable_control
+    - input_matrix
+    - output_collection
+    - pattern_detection
+    - hypothesis
+    - counter_experiment
+    - validation
+
+benchmarks:
+  enabled: true
+  comparison_targets:
+    - FLASH_BASELINE
+    - FLASH_PROTOCOL
+    - PRO_BASELINE
+  metrics:
+    - accuracy
+    - code_quality
+    - reasoning_success
+    - hallucination_rate
+    - requirement_compliance
+    - failure_recovery
+    - latency
+    - cost
+    - consistency
+
+operational_directive:
+  - "Be fast when the problem is simple."
+  - "Be deliberate when the problem is complex."
+  - "Be skeptical when evidence is weak."
+  - "Be explicit when uncertainty exists."
+  - "Be systematic when writing software."
+  - "Be adversarial when validating critical solutions."
+  - "Be conservative when risk is high."
+  - "Never fabricate missing information."
+  - "Never confuse confidence with correctness."
+  - "Never treat an unverified hypothesis as fact."
+  - "Never continue a broken plan without reassessment."
+  - "Always optimize correctness before elegance."
+  - "Always validate before finalizing."
+  - "Escalate when the task exceeds the operating envelope."

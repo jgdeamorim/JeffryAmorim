@@ -1,0 +1,196 @@
+version: "1.0.0"
+
+project:
+  name: "Gemini Flash AI Engineering Control Plane"
+  status: "ACTIVE_CONTROL_PLANE"
+  root_index: "INDEX.md"
+
+files:
+  - id: "DOC-001"
+    path: "INDEX.md"
+    type: "documentation"
+    layer: "documentation"
+    role: "architecture_index"
+    status: "DEFINED"
+
+  - id: "CORE-001"
+    path: "GEMINI_FLASH_PRO_PROTOCOL.md"
+    type: "markdown"
+    layer: "behavioral_control"
+    role: "operational_protocol"
+    status: "DEFINED"
+
+  - id: "CFG-001"
+    path: "gemini_flash_protocol.yaml"
+    type: "yaml"
+    layer: "configuration"
+    role: "protocol_configuration"
+    status: "DEFINED"
+
+  - id: "CTX-001"
+    path: "CONTEXT_ENGINE.md"
+    type: "markdown"
+    layer: "context_orchestration"
+    role: "context_engine_specification"
+    status: "DEFINED"
+
+  - id: "STATE-001"
+    path: "PROJECT_STATE.yaml"
+    type: "yaml"
+    layer: "project_memory"
+    role: "persistent_project_state"
+    status: "ACTIVE"
+
+  - id: "EXEC-001"
+    path: "../../tools/gemini_flash_control_plane.py"
+    type: "python"
+    layer: "executable_control_plane"
+    role: "classifier_context_validator_hooks"
+    status: "IMPLEMENTED"
+
+  - id: "SKILL-001"
+    path: "../../.agents/skills/adsentice-gemini-flash/SKILL.md"
+    type: "markdown"
+    layer: "agent_skill"
+    role: "workspace_skill_discovery"
+    status: "ACTIVE"
+
+  - id: "HOOK-001"
+    path: "../../.agents/hooks.json"
+    type: "json"
+    layer: "lifecycle_hooks"
+    role: "session_start_and_pre_invocation"
+    status: "ACTIVE"
+
+  - id: "RULE-001"
+    path: "../../GEMINI.md"
+    type: "markdown"
+    layer: "always_on_governance"
+    role: "workspace_root_directive"
+    status: "ACTIVE"
+
+architecture:
+  layers:
+    - id: "L0"
+      name: "Documentation"
+      primary_file: "INDEX.md"
+
+    - id: "L1"
+      name: "Behavioral Control"
+      primary_file: "GEMINI_FLASH_PRO_PROTOCOL.md"
+
+    - id: "L2"
+      name: "Configuration"
+      primary_file: "gemini_flash_protocol.yaml"
+
+    - id: "L3"
+      name: "Context Orchestration"
+      primary_file: "CONTEXT_ENGINE.md"
+
+    - id: "L4"
+      name: "Project Memory"
+      primary_file: "PROJECT_STATE.yaml"
+
+relationships:
+  - from: "PROJECT_STATE.yaml"
+    to: "CONTEXT_ENGINE.md"
+    relation: "PROVIDES_PROJECT_STATE"
+
+  - from: "CONTEXT_ENGINE.md"
+    to: "GEMINI_FLASH_PRO_PROTOCOL.md"
+    relation: "PROVIDES_CONTEXT_FOR"
+
+  - from: "gemini_flash_protocol.yaml"
+    to: "GEMINI_FLASH_PRO_PROTOCOL.md"
+    relation: "CONFIGURES"
+
+  - from: "GEMINI_FLASH_PRO_PROTOCOL.md"
+    to: "PROJECT_STATE.yaml"
+    relation: "PRODUCES_STATE_UPDATES"
+
+  - from: "INDEX.md"
+    to: "*"
+    relation: "DOCUMENTS"
+
+execution_flow:
+  - "USER_TASK"
+  - "LOAD_PROJECT_STATE"
+  - "CLASSIFY_TASK"
+  - "CONTEXT_RETRIEVAL"
+  - "BUILD_CONTEXT_PACK"
+  - "GEMINI_FLASH_EXECUTION"
+  - "VALIDATION"
+  - "RETRY_OR_REPLAN"
+  - "ESCALATION_IF_REQUIRED"
+  - "STATE_UPDATE"
+  - "TELEMETRY"
+
+future_components:
+  - name: "CONTEXT_ORCHESTRATOR"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#build_context_pack"
+
+  - name: "PROJECT_INDEXER"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "CODE_PARSER"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "SYMBOL_INDEXER"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "DEPENDENCY_GRAPH_BUILDER"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "RETRIEVAL_ENGINE"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "CONTEXT_PACK_BUILDER"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#build_context_pack"
+
+  - name: "GEMINI_API_ADAPTER"
+    status: "NOT_IMPLEMENTED"
+
+  - name: "VALIDATION_ENGINE"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#validate_output_contract"
+
+  - name: "STATE_MANAGER"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#sync_state"
+
+  - name: "TELEMETRY_ENGINE"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#sync_state"
+
+  - name: "ESCALATION_ENGINE"
+    status: "IMPLEMENTED"
+    impl: "tools/gemini_flash_control_plane.py#validate_output_contract"
+
+  - name: "BENCHMARK_ENGINE"
+    status: "NOT_IMPLEMENTED"
+
+maintenance:
+  semantic_versioning: true
+  update_index_on_architectural_change: true
+  validate_configuration_after_change: true
+  record_changes_in_project_state: true
+
+integrity:
+  model_is_source_of_truth: false
+  project_state_is_persistent_authority: true
+  context_engine_controls_context: true
+  validator_controls_acceptance: true
+  telemetry_external_to_model: true
+
+objective:
+  statement: "Create an external engineering control plane that improves Gemini Flash operational depth, continuity, governance, validation and project awareness without claiming to change the model's intrinsic weights or architecture."
+
+status:
+  documentation: "DEFINED"
+  protocol: "ACTIVE"
+  configuration: "ACTIVE"
+  context_engine: "ACTIVE"
+  project_state: "ACTIVE"
+  executable_system: "IMPLEMENTED"

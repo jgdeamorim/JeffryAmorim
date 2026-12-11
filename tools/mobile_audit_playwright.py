@@ -225,7 +225,19 @@ def run_audit(base_url: str, output_path: Path | None):
     report = {"base_url": base_url, "results": {}, "modal": {}}
     with sync_playwright() as p:
         chrome_path = "/usr/bin/google-chrome"
-        launch_kwargs = {"headless": True}
+        # In this workstation Chrome's crashpad helper can raise SIGTRAP before
+        # Playwright creates a page. These flags keep the audit deterministic;
+        # they affect only the local test browser, not production Chromium.
+        launch_kwargs = {
+            "headless": True,
+            "args": [
+                "--no-sandbox",
+                "--disable-setuid-sandbox",
+                "--disable-crashpad",
+                "--disable-dev-shm-usage",
+                "--disable-gpu",
+            ],
+        }
         if Path(chrome_path).exists():
             launch_kwargs["executable_path"] = chrome_path
         browser = p.chromium.launch(**launch_kwargs)

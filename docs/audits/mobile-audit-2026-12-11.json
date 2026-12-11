@@ -1,0 +1,3933 @@
+{
+  "base_url": "http://127.0.0.1:4174",
+  "results": {
+    "android_360": {
+      "home": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 19,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 281,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 281,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "iphone_390": {
+      "home": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 307,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 307,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "pixel_412": {
+      "home": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 25,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 8,
+        "textIssues": [
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Corporativo\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Martech\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SaaS\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Analytics\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"SEO/GEO\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Conversão\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"E-Commerce\")",
+            "fontSize": 10
+          },
+          {
+            "type": "micro_text",
+            "el": "span.portfolio-tag-title (\"Escalável\")",
+            "fontSize": 10
+          }
+        ],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 324,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 324,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "ipad_768": {
+      "home": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 22,
+        "smallTargets": [
+          {
+            "el": "a (\"Sites & Landing Pages\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Lojas Virtuais\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"UI/UX & Design Systems\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"SEO, AEO, GEO & GMB\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Sistemas Full-Stack & SaaS\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Automação ERP, CRM & NF-E\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"APIs & Cloud / Edge\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Busca & Dados Inteligentes\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Agentes De IA\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Hiper Automação\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Conteúdo & Social Manager\")",
+            "w": 316,
+            "h": 40
+          },
+          {
+            "el": "a (\"Tráfego Pago, Ads & Marketplaces\")",
+            "w": 316,
+            "h": 40
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    }
+  },
+  "modal": {
+    "android_360": {
+      "open": true,
+      "vw": 360,
+      "vh": 800,
+      "deviceAttr": "mobile",
+      "vvhVar": "800px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 427,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 434,
+          "bottom": 785,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 735,
+        "clientHeight": 735
+      }
+    },
+    "iphone_390": {
+      "open": true,
+      "vw": 390,
+      "vh": 844,
+      "deviceAttr": "mobile",
+      "vvhVar": "844px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 449,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 456,
+          "bottom": 829,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 779,
+        "clientHeight": 779
+      }
+    },
+    "pixel_412": {
+      "open": true,
+      "vw": 412,
+      "vh": 915,
+      "deviceAttr": "mobile",
+      "vvhVar": "915px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 484,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 491,
+          "bottom": 900,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 850,
+        "clientHeight": 850
+      }
+    }
+  }
+}

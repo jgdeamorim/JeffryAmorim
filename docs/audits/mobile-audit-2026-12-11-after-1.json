@@ -1,0 +1,2949 @@
+{
+  "base_url": "http://127.0.0.1:4174",
+  "results": {
+    "android_360": {
+      "home": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 135,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 6,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 111,
+          "right": 348,
+          "width": 237,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "iphone_390": {
+      "home": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 150,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 141,
+          "right": 378,
+          "width": 237,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "pixel_412": {
+      "home": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 12,
+        "smallTargets": [
+          {
+            "el": "a.portfolio-title (\"Site Corporativo — Adsentice\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"Painel de Produto SaaS — Adsenti\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a.portfolio-title (\"BBQ do Carioca — bbqcarioca.work\")",
+            "w": 161,
+            "h": 37
+          },
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 30
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 30
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 30
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 30
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 30
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 30
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 30
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 30
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 163,
+          "right": 400,
+          "width": 237,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "ipad_768": {
+      "home": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 9,
+        "smallTargets": [
+          {
+            "el": "a (\"Web & Conversão\")",
+            "w": 127,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sistemas & Operação\")",
+            "w": 154,
+            "h": 20
+          },
+          {
+            "el": "a (\"IA & Hiper Automação\")",
+            "w": 156,
+            "h": 20
+          },
+          {
+            "el": "a (\"Cases\")",
+            "w": 44,
+            "h": 20
+          },
+          {
+            "el": "a (\"BBQ do Carioca\")",
+            "w": 111,
+            "h": 20
+          },
+          {
+            "el": "a (\"Sobre mim\")",
+            "w": 77,
+            "h": 20
+          },
+          {
+            "el": "a (\"WhatsApp Direto\")",
+            "w": 119,
+            "h": 20
+          },
+          {
+            "el": "a (\"Política de Privacidade\")",
+            "w": 161,
+            "h": 20
+          },
+          {
+            "el": "a (\"Termos de Serviço\")",
+            "w": 130,
+            "h": 20
+          }
+        ],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 488,
+          "right": 756,
+          "width": 268,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    }
+  },
+  "modal": {
+    "android_360": {
+      "open": true,
+      "vw": 360,
+      "vh": 800,
+      "deviceAttr": "mobile",
+      "vvhVar": "800px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 427,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 434,
+          "bottom": 785,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 735,
+        "clientHeight": 735
+      }
+    },
+    "iphone_390": {
+      "open": true,
+      "vw": 390,
+      "vh": 844,
+      "deviceAttr": "mobile",
+      "vvhVar": "844px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 449,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 456,
+          "bottom": 829,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 779,
+        "clientHeight": 779
+      }
+    },
+    "pixel_412": {
+      "open": true,
+      "vw": 412,
+      "vh": 915,
+      "deviceAttr": "mobile",
+      "vvhVar": "915px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 484,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 491,
+          "bottom": 900,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 850,
+        "clientHeight": 850
+      }
+    }
+  }
+}

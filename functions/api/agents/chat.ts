@@ -22,6 +22,7 @@ interface LeadInfo {
 }
 
 interface ChatRequest {
+  channel?: 'support';
   mode?: 'chatbot' | 'generative';
   message?: string;
   turn?: number;
@@ -190,6 +191,8 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   const turn = Math.min(Math.max(Number(body.turn) || 1, 1), MAX_TURNS);
   const sourcePage = sanitizeSourcePage(body.sourcePage);
   const lead = isValidLead(body.lead);
+  // Widget "Falar com Agente": o lead é pedido pela interface, sem bloquear a conversa.
+  const isSupport = body.channel === 'support';
 
   if (!message) {
     return jsonResponse({ error: 'Mensagem vazia.' }, 400);
@@ -204,7 +207,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
       maxTurns: MAX_TURNS,
       intent: 'suporte',
       guardrailTriggered: true,
-      requireLead: !lead.ok && turn >= 2,
+      requireLead: !isSupport && !lead.ok && turn >= 2,
       checkmate: false,
       quickReplies: ['Sites & Landing Pages', 'Agentes de IA', 'Automação ERP/CRM'],
     });
@@ -215,7 +218,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
   const intent = classifyIntent(message);
 
   // Decide 1: Lead gate at Turn >= 2
-  if (!lead.ok && turn >= 2) {
+  if (!isSupport && !lead.ok && turn >= 2) {
     return jsonResponse({
       reply:
         'Antes de aprofundarmos sua arquitetura, me informe seu Nome e WhatsApp abaixo para eu personalizar o atendimento e gerar seu briefing ao final.',
@@ -283,9 +286,11 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
     .join('\n\n');
 
   const systemPrompt =
-    mode === 'chatbot'
+    isSupport
+      ? `Você é a Lane, agente de IA de atendimento e vendas de Jeferson Amorim. Nunca se apresente como humana. Responda em pt-BR de forma natural e objetiva (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos. Faça uma pergunta por vez para entender a necessidade, sem pedir dados de contato. Contexto:\n${ragContext}`
+      : mode === 'chatbot'
       ? `Você é o Assistente de Triagem de Jeferson Amorim. Responda em pt-BR, de forma objetiva (máx. 3 frases), usando APENAS os dados do contexto abaixo. Nunca invente preços ou prazos fixos. Contexto:\n${ragContext}`
-      : `Você é um Consultor Sênior humano da equipe de Jeferson Amorim (Vendas, Comercial e Suporte). Responda em pt-BR de forma natural, empática e técnica (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos fixos e conduza o visitante ao briefing. Contexto:\n${ragContext}`;
+      : `Você é o agente de IA consultivo de Jeferson Amorim (Vendas, Comercial e Suporte). Nunca se apresente como humano. Responda em pt-BR de forma natural, empática e técnica (máx. 4 frases), usando APENAS o contexto abaixo. Nunca invente preços ou prazos fixos e conduza o visitante ao briefing. Contexto:\n${ragContext}`;
 
   let reply = '';
   if (context.env.AI) {

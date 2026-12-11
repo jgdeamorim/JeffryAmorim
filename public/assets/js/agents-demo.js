@@ -120,7 +120,7 @@
             <div class="agent-pane__copy">
               <span class="agent-pane__badge"><i class="fa-solid fa-sparkles"></i> Aba 2 · Agente Generativo Humanizado</span>
               <h2 class="agent-pane__title">Agente de IA para Vendas, Comercial &amp; Suporte.</h2>
-              <p class="agent-pane__desc">Conversa natural como um consultor humano usando Cloudflare Workers AI, ontologia dos serviços e proteção contra alucinação.</p>
+              <p class="agent-pane__desc">Conversa natural e consultiva com IA, usando Cloudflare Workers AI, ontologia dos serviços e proteção contra alucinação.</p>
             </div>
             <ul class="agent-pane__checks">
               <li><i class="fa-solid fa-check"></i> Workers AI na Edge</li>
@@ -169,7 +169,7 @@
         <div>
           <span class="agent-pane__badge">${isChatbot ? 'Chatbot Guiado · OODA' : 'Agente Generativo · Workers AI'}</span>
           <h3 class="agent-pane__title" style="margin-top:12px;font-size:1.35rem;">
-            ${isChatbot ? 'Qualificação rápida em 6 passos.' : 'Consultor humano de Vendas & Suporte.'}
+            ${isChatbot ? 'Qualificação rápida em 6 passos.' : 'Agente de IA para Vendas & Suporte.'}
           </h3>
           <p class="agent-pane__desc" style="margin-top:8px;">
             ${
@@ -419,25 +419,59 @@
     document.body.style.overflow = '';
   }
 
+  // Widget comercial: arquivos próprios, carregados só no primeiro clique.
+  const assetsBase = new URL('../', document.currentScript.src);
+  let supportLoading = null;
+
+  function loadSupportWidget() {
+    if (supportLoading) return supportLoading;
+    const style = new Promise((resolve, reject) => {
+      const link = createEl('link');
+      link.rel = 'stylesheet';
+      link.href = new URL('css/support-widget.css', assetsBase).href;
+      link.onload = resolve;
+      link.onerror = reject;
+      document.head.appendChild(link);
+    });
+    const script = new Promise((resolve, reject) => {
+      const tag = createEl('script');
+      tag.src = new URL('js/support-widget.js', assetsBase).href;
+      tag.onload = resolve;
+      tag.onerror = reject;
+      document.body.appendChild(tag);
+    });
+    supportLoading = Promise.all([style, script]).catch((error) => {
+      supportLoading = null;
+      throw error;
+    });
+    return supportLoading;
+  }
+
+  function openSupportWidget(ev) {
+    const trigger = ev.currentTarget;
+    loadSupportWidget()
+      .then(() => window.SupportWidget.open(trigger))
+      .catch(() => window.open(`https://wa.me/${WHATSAPP_NUMBER}`, '_blank', 'noopener,noreferrer'));
+  }
+
   function mountDock() {
     if (dockEl) return;
     const dock = createEl('div', 'agents-dock');
     dock.innerHTML = `
-      <button type="button" class="agents-dock__pill" aria-haspopup="dialog" data-cta-tag="dock_falar_com_agente" aria-label="Falar com Agente — Site ou WhatsApp">
+      <button type="button" class="agents-dock__pill" aria-haspopup="dialog" data-cta-tag="dock_falar_com_agente" aria-label="Falar com Agente — Lane online">
         <span class="agents-dock__marks" aria-hidden="true">
           <span class="agents-dock__mark agents-dock__mark--site"><i class="fa-solid fa-window-maximize"></i></span>
-          <span class="agents-dock__mark agents-dock__mark--wa"><i class="fa-brands fa-whatsapp"></i></span>
         </span>
         <span class="agents-dock__copy">
           <strong>Falar com Agente</strong>
-          <small>Site ou WhatsApp</small>
+          <small>Lane online</small>
         </span>
         <span class="agents-dock__go" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
       </button>
     `;
     document.body.appendChild(dock);
     dockEl = dock;
-    dock.querySelector('.agents-dock__pill').addEventListener('click', (ev) => openModal(ev.currentTarget));
+    dock.querySelector('.agents-dock__pill').addEventListener('click', openSupportWidget);
   }
 
   function initMobileDeviceContext() {

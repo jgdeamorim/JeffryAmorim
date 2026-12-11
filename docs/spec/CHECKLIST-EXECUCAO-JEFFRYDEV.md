@@ -13,7 +13,7 @@
 
 ## Gate 1 — Isolamento funcional
 
-- [ ] `Testar Agentes` continua abrindo sua demonstração original.
+- [x] `Testar Agentes` continua abrindo sua demonstração original.
 - [x] `Falar com Agente` abre somente o novo widget comercial.
 - [x] Nenhum estado, evento ou modal é compartilhado acidentalmente.
 - [ ] `Lançar Projeto` e `Agendar Call` permanecem independentes.

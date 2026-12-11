@@ -1,14 +1,15 @@
 document.addEventListener("DOMContentLoaded", function () {
+	var hasManyTestimonials = document.querySelectorAll(".swiper-testimonial .swiper-slide").length > 1;
 	var swiperTestimonial = new Swiper(".swiper-testimonial", {
 	slidesPerView: 1,
 	spaceBetween: 20,
-	loop: true,
+	loop: hasManyTestimonials,
 	loopedSlides: 5,
-	grabCursor: true,
+	grabCursor: hasManyTestimonials,
 	observer: true,
 	observeParents: true,
 	speed: 1000,
-	autoplay: {
+	autoplay: hasManyTestimonials && {
 		delay: 2000,
 		disableOnInteraction: false,
 		pauseOnMouseEnter: true,

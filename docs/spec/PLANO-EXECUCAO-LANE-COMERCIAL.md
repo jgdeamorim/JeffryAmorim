@@ -15,7 +15,7 @@
 ## Gate 1 — Conteúdo aprovado (fonte da verdade)
 - [x] 12 serviços em `functions/data/services-rag.json`.
 - [x] Rascunho `functions/data/services-fit.json` (serve_para, sinais, não inclui, perguntas).
-- [ ] **[F]** Revisar e aprovar `services-fit.json` (mudar `status` para `aprovado` e preencher `aprovado_em`).
+- [x] Aprovado `services-fit.json` pelo fundador em 2026-12-11 (`status: aprovado`).
 - [ ] **[F]** Bio curta aprovada.
 - [ ] **[F]** Cases/depoimentos reais (ou decisão de não ter). Sem isso a Lane diz "ainda não tenho cases aprovados".
 - [ ] **[F]** FAQ aprovada (prazos, pagamento, processo só se o fundador fornecer).

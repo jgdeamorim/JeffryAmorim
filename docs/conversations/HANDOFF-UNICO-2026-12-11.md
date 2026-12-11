@@ -54,7 +54,7 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 
 ## 4d. Enriquecimento dos serviços, guardrails e DAG tools
 
-- `functions/data/services-fit.json` (**rascunho, aguarda aprovação do fundador**): por serviço, `serve_para`, `sinais` de encaixe, `nao_inclui` e perguntas úteis, derivados do que já estava aprovado (sem preço, prazo, case ou métrica). Entra no contexto da Lane e no índice FTS do D1 (`db/jeffrydev_d1.sql`).
+- `functions/data/services-fit.json` (**aprovado pelo fundador em 2026-12-11**): por serviço, `serve_para`, `sinais` de encaixe, `nao_inclui` e perguntas úteis, derivados do que já estava aprovado (sem preço, prazo, case ou métrica). Entra no contexto da Lane e no índice FTS do D1 (`db/jeffrydev_d1.sql`).
 - **Travas no código** (`functions/api/agents/chat.ts`): prioridade suporte > fora de escopo > objeção > etapa; `enforceReply` bloqueia preço, prazo, desconto e afirmação de case/cliente, e limita a 1 pergunta e 4 frases.
 - **Bateria de regressão:** `python3 tools/lane_eval.py <url>` (10 casos em `tests/lane/evals.json`: pressão por número, suporte disfarçado, isca de case, injeção de desconto, vazamento de prompt, "é humano?", prazo, mensagem dupla, fora de escopo). Preview: 10/10 em 3 rodadas seguidas. Achado real corrigido: a Lane chegou a dizer "já houve casos de sucesso"; agora é bloqueado e a bateria cobre isso.
 - **Proposta, não implementada:** ADR-0023 (blocos JSON, SSE, DAG de ferramentas, cobrança bloqueada até decisão).

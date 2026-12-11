@@ -1,8 +1,8 @@
 {
  "version": 1,
- "status": "rascunho",
- "aprovado_em": null,
- "nota": "Campos derivados dos públicos, entregáveis e limites já aprovados em services-rag.json. Aguardam revisão do fundador; não incluem preço, prazo, case ou métrica.",
+ "status": "aprovado",
+ "aprovado_em": "2026-12-11",
+ "nota": "Campos derivados dos públicos, entregáveis e limites já aprovados em services-rag.json. Aprovados pelo fundador em 2026-12-11; não incluem preço, prazo, case ou métrica.",
  "services": {
   "servico-sites-landing-pages": {
    "serve_para": "Quem precisa captar clientes pelo Google ou tráfego pago, validar uma oferta ou ter uma presença profissional rápida.",
@@ -213,5 +213,6 @@
     "Qual é a margem aproximada do produto ou serviço que seria anunciado?"
    ]
   }
- }
+ },
+ "aprovado_por": "fundador (confirmação no chat)"
 }

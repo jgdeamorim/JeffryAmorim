@@ -1,5 +1,6 @@
 import ragData from '../../data/services-rag.json';
 import playbook from '../../data/lane-playbook.json';
+import fitData from '../../data/services-fit.json';
 
 interface ServiceNode {
   id: string;
@@ -144,17 +145,53 @@ async function retrieveFromD1(env: Env, query: string): Promise<ServiceNode[] | 
   }
 }
 
-function pickSkills(message: string, turn: number): { stage: string; skills: string[] } {
+function pickSkills(message: string, turn: number): { stage: string; skills: string[]; priority: string } {
   const norm = normalizeText(message);
+  const all = playbook.skills as Record<string, string>;
+  const patterns = playbook.objection_patterns as Record<string, string>;
+  const hit = (name: string) => new RegExp(patterns[name]).test(norm);
+  // Prioridade fixa quando a mensagem mistura assuntos: suporte > objeção > etapa.
+  if (hit('suporte')) return { stage: 'suporte', skills: [all.suporte], priority: 'suporte' };
+  if (hit('fora_de_escopo')) return { stage: 'fora_de_escopo', skills: [all.fora_de_escopo], priority: 'fora_de_escopo' };
   const stage = playbook.stages.find((st) => turn >= st.turns[0] && turn <= st.turns[1]) ?? playbook.stages[playbook.stages.length - 1];
-  const skills = [(playbook.skills as Record<string, string>)[stage.skill]];
-  for (const [name, pattern] of Object.entries(playbook.objection_patterns as Record<string, string>)) {
-    if (new RegExp(pattern).test(norm)) {
-      skills.push((playbook.skills as Record<string, string>)[name]);
-      break;
+  const skills = [all[stage.skill]];
+  for (const name of ['objecao_preco', 'objecao_prazo', 'objecao_confianca', 'objecao_pensar']) {
+    if (hit(name)) {
+      skills.unshift(all[name]);
+      return { stage: stage.id, skills, priority: name };
     }
   }
-  return { stage: stage.id, skills };
+  return { stage: stage.id, skills, priority: 'etapa' };
+}
+
+// Trava no código: o prompt reduz erro, mas não garante. Valida a resposta antes de enviar.
+function enforceReply(reply: string): { text: string; changed: boolean } {
+  let text = reply.replace(/\*\*/g, '').trim();
+  let changed = false;
+  const forbidden = /(R\$\s*\d|\d+\s*(reais|mil reais)|\d+\s*%\s*de\s*desconto|\bdesconto de\b|\bem \d+\s*(dias|semanas|meses)\b)/i;
+  if (forbidden.test(text)) {
+    text = 'Valores e prazos dependem do escopo e o Jeferson confirma no briefing. Para eu organizar isso, qual é a sua prioridade neste projeto?';
+    changed = true;
+  }
+  const claimsCase = /(casos? de sucesso|j[aá] (fizemos|fiz|atendemos|entregamos|houve)|nossos (cases|clientes)|clientes satisfeitos|resultados? comprovados?)/i;
+  if (claimsCase.test(text)) {
+    text = 'Ainda não tenho cases aprovados para citar por aqui. O Jeferson pode apresentar exemplos e o processo no briefing ou na call. Qual é o seu contexto hoje?';
+    changed = true;
+  }
+  const qIndex = text.indexOf('?');
+  if (qIndex !== -1 && text.indexOf('?', qIndex + 1) !== -1) {
+    // mantém só a primeira pergunta (uma por vez)
+    const first = text.slice(0, qIndex + 1);
+    const lead = first.lastIndexOf('. ') >= 0 ? first : first;
+    text = lead.trim();
+    changed = true;
+  }
+  const sentences = text.match(/[^.!?]+[.!?]+|[^.!?]+$/g) ?? [text];
+  if (sentences.length > 4) {
+    text = sentences.slice(0, 4).join('').trim();
+    changed = true;
+  }
+  return { text, changed };
 }
 
 async function buildSlots(env: Env, history: Array<{ role: string; content: string }>): Promise<Record<string, string>> {
@@ -367,7 +404,10 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
     ? ['Nenhum serviço específico identificado ainda: pergunte o objetivo da pessoa antes de oferecer algo.']
     : matchedServices.map(
       (s) =>
-        `SERVIÇO: ${s.name} (${s.pillar})\nRESUMO: ${s.summary}\nENTREGÁVEIS: ${s.deliverables.join('; ')}\nLIMITE: ${s.boundaries}`
+        {
+          const fit = (fitData.services as Record<string, { serve_para: string; nao_inclui: string[]; perguntas: string[] }>)[s.id];
+          return `SERVIÇO: ${s.name} (${s.pillar})\nRESUMO: ${s.summary}\nSERVE PARA: ${fit?.serve_para ?? ''}\nENTREGÁVEIS: ${s.deliverables.join('; ')}\nNÃO INCLUI: ${(fit?.nao_inclui ?? []).join('; ')}\nLIMITE: ${s.boundaries}\nPERGUNTAS ÚTEIS: ${(fit?.perguntas ?? []).join(' | ')}`;
+        }
     ))
     .join('\n\n');
   const picked = pickSkills(message, turn);
@@ -394,7 +434,7 @@ export const onRequestPost = async (context: { request: Request; env: Env }): Pr
         temperature: mode === 'chatbot' ? 0.2 : 0.5,
       });
       if (aiRes?.response) {
-        reply = aiRes.response.trim();
+        reply = isSupport ? enforceReply(aiRes.response).text : aiRes.response.trim();
       }
     } catch (e: unknown) {
       void e;

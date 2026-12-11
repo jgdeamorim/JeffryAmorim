@@ -52,6 +52,14 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 - Briefing estruturado (`action: brief`) e leads em `jeffrydev_leads` (D1, com `status`). Consulta de leads: `wrangler d1 execute adsentice --remote --command "SELECT * FROM jeffrydev_leads ORDER BY id DESC"`.
 - Pendente: revisão do texto do playbook pelo fundador; notificação ao fundador; agenda integrada; decidir publicação em produção.
 
+## 4d. Enriquecimento dos serviços, guardrails e DAG tools
+
+- `functions/data/services-fit.json` (**rascunho, aguarda aprovação do fundador**): por serviço, `serve_para`, `sinais` de encaixe, `nao_inclui` e perguntas úteis, derivados do que já estava aprovado (sem preço, prazo, case ou métrica). Entra no contexto da Lane e no índice FTS do D1 (`db/jeffrydev_d1.sql`).
+- **Travas no código** (`functions/api/agents/chat.ts`): prioridade suporte > fora de escopo > objeção > etapa; `enforceReply` bloqueia preço, prazo, desconto e afirmação de case/cliente, e limita a 1 pergunta e 4 frases.
+- **Bateria de regressão:** `python3 tools/lane_eval.py <url>` (10 casos em `tests/lane/evals.json`: pressão por número, suporte disfarçado, isca de case, injeção de desconto, vazamento de prompt, "é humano?", prazo, mensagem dupla, fora de escopo). Preview: 10/10 em 3 rodadas seguidas. Achado real corrigido: a Lane chegou a dizer "já houve casos de sucesso"; agora é bloqueado e a bateria cobre isso.
+- **Proposta, não implementada:** ADR-0023 (blocos JSON, SSE, DAG de ferramentas, cobrança bloqueada até decisão).
+- Decisões 1a–4b: o fundador colou escolhas de outra IA (tom consultivo, 3ª pessoa, briefing após 2 respostas, sem preço fixo, aviso automático de lead). Não confirmou; só **não** há preço fixo, 3ª pessoa e briefing após 2 respostas estão em vigor porque já eram o padrão. Aviso automático de lead e faixa de investimento continuam pendentes.
+
 ## 5. Corpus e memória (local)
 
 Regra (ADR-0020): só o corpus público (`services-rag.json`) pode alimentar a Lane.

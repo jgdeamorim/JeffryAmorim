@@ -1,0 +1,217 @@
+{
+ "version": 1,
+ "status": "rascunho",
+ "aprovado_em": null,
+ "nota": "Campos derivados dos públicos, entregáveis e limites já aprovados em services-rag.json. Aguardam revisão do fundador; não incluem preço, prazo, case ou métrica.",
+ "services": {
+  "servico-sites-landing-pages": {
+   "serve_para": "Quem precisa captar clientes pelo Google ou tráfego pago, validar uma oferta ou ter uma presença profissional rápida.",
+   "sinais": [
+    "quer um site novo",
+    "landing page para campanha",
+    "site lento ou antigo",
+    "aparecer no google",
+    "captar contatos"
+   ],
+   "nao_inclui": [
+    "Loja com checkout e estoque (ver Lojas Virtuais)",
+    "Preço fechado ou prazo fixo antes do briefing",
+    "Posição garantida no Google"
+   ],
+   "perguntas": [
+    "Hoje você já tem site? O que não está funcionando nele?",
+    "De onde vêm os clientes que você quer atrair?"
+   ]
+  },
+  "servico-lojas-virtuais": {
+   "serve_para": "Quem vende produtos online ou quer começar, com checkout, frete e integração com estoque e nota fiscal.",
+   "sinais": [
+    "quer vender online",
+    "loja virtual",
+    "checkout",
+    "pix e cartão",
+    "integrar estoque"
+   ],
+   "nao_inclui": [
+    "Promessa de taxa de gateway ou aprovação de crédito",
+    "Captação de tráfego (ver Tráfego Pago)"
+   ],
+   "perguntas": [
+    "Você já vende online ou presencialmente? Em qual plataforma ou sistema?",
+    "Quantos produtos e pedidos por mês, aproximadamente?"
+   ]
+  },
+  "servico-ui-ux-design-systems": {
+   "serve_para": "Quem tem um produto ou site com navegação confusa, visual genérico ou atrito em formulários, onboarding e painéis.",
+   "sinais": [
+    "design system",
+    "interface confusa",
+    "redesenhar o app",
+    "identidade visual do produto",
+    "usuário desiste no cadastro"
+   ],
+   "nao_inclui": [
+    "Garantia de taxa de conversão sem histórico",
+    "Desenvolvimento completo do sistema (ver Sistemas Full-Stack)"
+   ],
+   "perguntas": [
+    "Qual parte do produto causa mais abandono ou reclamação?",
+    "Existe um time de desenvolvimento que usaria o design?"
+   ]
+  },
+  "servico-seo-aeo-geo-gmb": {
+   "serve_para": "Quem quer ser encontrado no Google, no Google Maps e em respostas de IA, com canal orgânico previsível.",
+   "sinais": [
+    "aparecer no google",
+    "google meu negócio",
+    "seo",
+    "ser citado pela ia",
+    "site não ranqueia"
+   ],
+   "nao_inclui": [
+    "Posição #1 garantida",
+    "Resultado imediato (é trabalho contínuo)"
+   ],
+   "perguntas": [
+    "Você atende uma região específica ou o Brasil todo?",
+    "Já tem site e perfil no Google Meu Negócio?"
+   ]
+  },
+  "servico-sistemas-full-stack-saas": {
+   "serve_para": "Quem quer lançar um SaaS, trocar planilhas críticas por um sistema próprio ou evoluir um MVP frágil.",
+   "sinais": [
+    "criar um sistema",
+    "saas",
+    "portal interno",
+    "substituir planilha",
+    "painel administrativo"
+   ],
+   "nao_inclui": [
+    "Cronograma fechado de meses sem levantamento funcional"
+   ],
+   "perguntas": [
+    "Qual processo ou planilha o sistema substituiria?",
+    "Quantos usuários e perfis de acesso você imagina?"
+   ]
+  },
+  "servico-automacao-erp-crm-nfe": {
+   "serve_para": "Quem tem alto volume de pedidos ou faturamento e sofre com sistemas que não conversam, notas manuais e lançamentos duplicados.",
+   "sinais": [
+    "integrar erp",
+    "emitir nota fiscal automático",
+    "crm não conversa com estoque",
+    "webhook falhando",
+    "conciliação financeira"
+   ],
+   "nao_inclui": [
+    "Compatibilidade com ERP fechado sem API (valida antes a documentação)"
+   ],
+   "perguntas": [
+    "Quais sistemas hoje precisam conversar (ERP, CRM, loja, financeiro)?",
+    "Quantos pedidos ou notas por dia, aproximadamente?"
+   ]
+  },
+  "servico-apis-cloud-edge": {
+   "serve_para": "Quem precisa de APIs rápidas e seguras, webhooks assinados ou reduzir custo e latência de infraestrutura na borda.",
+   "sinais": [
+    "criar uma api",
+    "webhook",
+    "cloudflare workers",
+    "reduzir custo de cloud",
+    "autenticação e jwt"
+   ],
+   "nao_inclui": [
+    "Exposição de detalhes internos de infraestrutura de terceiros"
+   ],
+   "perguntas": [
+    "Que sistema vai consumir essa API (app, site, parceiro)?",
+    "Já existe documentação ou integração em uso?"
+   ]
+  },
+  "servico-busca-dados-inteligentes": {
+   "serve_para": "Quem tem muitos documentos (manuais, contratos, catálogos) e quer respostas rápidas com citação da fonte.",
+   "sinais": [
+    "busca interna",
+    "base de conhecimento",
+    "pdfs e manuais",
+    "rag",
+    "chat com meus documentos"
+   ],
+   "nao_inclui": [
+    "Recuperação mágica de dados corrompidos"
+   ],
+   "perguntas": [
+    "Que tipos de documento e quantos, aproximadamente?",
+    "Quem vai consultar: equipe interna ou clientes?"
+   ]
+  },
+  "servico-agentes-ia": {
+   "serve_para": "Quem quer atender e qualificar clientes 24/7 no WhatsApp ou web, automatizar pós-venda ou ter um copiloto ligado aos próprios dados.",
+   "sinais": [
+    "chatbot",
+    "atendimento automático no whatsapp",
+    "agente de ia",
+    "qualificar leads",
+    "agendar sozinho"
+   ],
+   "nao_inclui": [
+    "Resposta sem limites: o agente trabalha só dentro do escopo definido",
+    "Promessa de substituir toda a equipe"
+   ],
+   "perguntas": [
+    "Em que canal o atendimento acontece hoje (WhatsApp, site, telefone)?",
+    "Quantos atendimentos por dia e quais perguntas se repetem mais?"
+   ]
+  },
+  "servico-hiper-automacao": {
+   "serve_para": "Quem tem rotinas manuais entre e-mail, WhatsApp, PDFs e planilhas e quer ganhar capacidade sem ampliar a equipe.",
+   "sinais": [
+    "automatizar processo",
+    "rotina manual",
+    "ler pdf automático",
+    "substituir zapier",
+    "ganhar tempo da equipe"
+   ],
+   "nao_inclui": [
+    "Eliminação de 100% da equipe"
+   ],
+   "perguntas": [
+    "Qual rotina manual consome mais horas hoje?",
+    "Quantas pessoas executam essa rotina e com que frequência?"
+   ]
+  },
+  "servico-conteudo-redes-sociais": {
+   "serve_para": "Quem quer presença profissional e constância no Instagram e LinkedIn, alinhada ao site e ao funil de vendas.",
+   "sinais": [
+    "gerenciar redes sociais",
+    "posts e reels",
+    "autoridade no instagram",
+    "calendário de conteúdo"
+   ],
+   "nao_inclui": [
+    "Número fixo de seguidores ou viralização"
+   ],
+   "perguntas": [
+    "Em quais redes você quer atuar e com que frequência hoje?",
+    "Qual é o objetivo: autoridade, contatos ou vendas?"
+   ]
+  },
+  "servico-trafego-pago-ads-marketplaces": {
+   "serve_para": "Quem quer gerar vendas ou contatos com anúncios (Google, Meta, TikTok) ou escalar em marketplaces mantendo margem.",
+   "sinais": [
+    "anúncios",
+    "google ads",
+    "meta ads",
+    "mercado livre ou shopee",
+    "reduzir acos"
+   ],
+   "nao_inclui": [
+    "ROAS específico garantido sem auditoria de verba, margem e histórico"
+   ],
+   "perguntas": [
+    "Você já anuncia hoje? Em quais plataformas?",
+    "Qual é a margem aproximada do produto ou serviço que seria anunciado?"
+   ]
+  }
+ }
+}

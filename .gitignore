@@ -9,3 +9,7 @@ releases/
 self/
 .wrangler/
 tools/__pycache__/
+
+# Transcrições brutas: ficam no Qdrant local, nunca no repositório público
+docs/conversations/adsentice-claude-desktop/
+docs/conversations/conversa-codex-openai.txt

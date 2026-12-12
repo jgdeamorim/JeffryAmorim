@@ -12,7 +12,7 @@
 - [ ] `rel="canonical"` (depende do domínio final do cliente; não verificado para `bio.jeffryamorim.pages.dev`).
 - [x] JSON-LD `ProfilePage` + `Person` só com dados que estão na página (nome, descrição, imagem OG, `sameAs`: Instagram, LinkedIn, GitHub). A URL usa o `og:url` existente; **domínio final por cliente ainda precisa ser confirmado**.
 - [x] `apple-touch-icon` em **WebP** 180×180 opaco, sem lossy (decisão do fundador: nada de PNG). **Não verificado em iPhone real**: a documentação do web.dev só cita PNG; se o iOS ignorar o WebP, o ícone na tela inicial volta a ser uma captura de tela da página (sem prejuízo ao resto).
-- [ ] Link "pular para o conteúdo" (hoje há poucos blocos; avaliar).
+- [x] Link "pular para o conteúdo" (hoje há poucos blocos; avaliar). (link visível só no foco, 45px; Enter leva o foco ao conteúdo)
 - [ ] `og:image` revisada por cliente (3 ocorrências hoje; conferir se a imagem existe e o tamanho).
 
 ## Acessibilidade e toque

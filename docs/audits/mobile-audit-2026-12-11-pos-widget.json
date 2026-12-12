@@ -1,0 +1,1129 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "results": {
+    "android_360": {
+      "home": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 742,
+          "bottom": 788,
+          "left": 131,
+          "right": 348,
+          "width": 217,
+          "height": 46,
+          "vh": 800,
+          "vw": 360,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "vw": 360,
+        "vh": 800,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": null
+      }
+    },
+    "iphone_390": {
+      "home": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 390,
+        "vh": 844,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 786,
+          "bottom": 832,
+          "left": 161,
+          "right": 378,
+          "width": 217,
+          "height": 46,
+          "vh": 844,
+          "vw": 390,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"http://127.0.0.1:8000/bio.html\", waiting until \"networkidle\"\n"
+      }
+    },
+    "pixel_412": {
+      "home": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 412,
+        "vh": 915,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 857,
+          "bottom": 903,
+          "left": 183,
+          "right": 400,
+          "width": 217,
+          "height": 46,
+          "vh": 915,
+          "vw": 412,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"http://127.0.0.1:8000/bio.html\", waiting until \"networkidle\"\n"
+      }
+    },
+    "ipad_768": {
+      "home": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "sobre": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servicos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "servico-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "cases": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "case-detalhe": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "depoimentos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "planos": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "carreira": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "faq": {
+        "vw": 768,
+        "vh": 1024,
+        "docOverflowX": 0,
+        "overflowingCount": 0,
+        "overflowing": [],
+        "smallTargetsCount": 0,
+        "smallTargets": [],
+        "smallInputs": [],
+        "textIssuesCount": 0,
+        "textIssues": [],
+        "mediaIssues": [],
+        "dockInfo": {
+          "top": 958,
+          "bottom": 1012,
+          "left": 512,
+          "right": 756,
+          "width": 244,
+          "height": 54,
+          "vh": 1024,
+          "vw": 768,
+          "footerPaddingBottom": 88
+        }
+      },
+      "bio": {
+        "error": "Page.goto: Timeout 20000ms exceeded.\nCall log:\n  - navigating to \"http://127.0.0.1:8000/bio.html\", waiting until \"networkidle\"\n"
+      }
+    }
+  },
+  "modal": {
+    "android_360": {
+      "open": true,
+      "vw": 360,
+      "vh": 800,
+      "deviceAttr": "mobile",
+      "vvhVar": "800px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 427,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 437,
+          "bottom": 788,
+          "height": 352,
+          "width": 336,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 735,
+        "clientHeight": 735
+      }
+    },
+    "iphone_390": {
+      "open": true,
+      "vw": 390,
+      "vh": 844,
+      "deviceAttr": "mobile",
+      "vvhVar": "844px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 449,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 459,
+          "bottom": 832,
+          "height": 374,
+          "width": 366,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 779,
+        "clientHeight": 779
+      }
+    },
+    "pixel_412": {
+      "open": true,
+      "vw": 412,
+      "vh": 915,
+      "deviceAttr": "mobile",
+      "vvhVar": "915px",
+      "cards": [
+        {
+          "idx": 0,
+          "top": 75,
+          "bottom": 484,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        },
+        {
+          "idx": 1,
+          "top": 494,
+          "bottom": 903,
+          "height": 409,
+          "width": 388,
+          "fitsInViewport": true,
+          "btnFits": true
+        }
+      ],
+      "stageScroll": {
+        "scrollHeight": 850,
+        "clientHeight": 850
+      }
+    }
+  },
+  "widget": {
+    "android_360": {
+      "open": true,
+      "fits": true,
+      "rect": [
+        0,
+        0,
+        360,
+        800
+      ],
+      "smallTargets": 0,
+      "hScroll": false
+    },
+    "iphone_390": {
+      "open": true,
+      "fits": true,
+      "rect": [
+        0,
+        0,
+        390,
+        844
+      ],
+      "smallTargets": 0,
+      "hScroll": false
+    },
+    "pixel_412": {
+      "open": true,
+      "fits": true,
+      "rect": [
+        0,
+        0,
+        412,
+        915
+      ],
+      "smallTargets": 0,
+      "hScroll": false
+    }
+  }
+}

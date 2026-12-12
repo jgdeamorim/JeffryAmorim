@@ -8,6 +8,26 @@
   <meta name="theme-color" content="#000000">
   <link rel="icon" href="./assets/brand/jeferson-mark.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="./assets/brand/apple-touch-icon.webp" type="image/webp">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://jeffryamorim.pages.dev/bio",
+  "inLanguage": "pt-BR",
+  "mainEntity": {
+    "@type": "Person",
+    "name": "Jeferson Amorim",
+    "description": "Full-Stack · Automação & Agentes de IA. Sistemas Full-Stack, SaaS, Automação ERP/CRM e Agentes de IA.",
+    "url": "https://jeffryamorim.pages.dev/",
+    "image": "https://jeffryamorim.pages.dev/assets/images/og-bio.jpg",
+    "sameAs": [
+      "https://instagram.com/jeffryamorim",
+      "https://www.linkedin.com/in/jeffryamorim/",
+      "https://github.com/jgdeamorim"
+    ]
+  }
+}
+  </script>
   <meta property="og:type" content="profile">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Jeferson Amorim — Full-Stack · Automação &amp; Agentes de IA">
@@ -67,14 +87,14 @@
       </header>
 
       <div class="bio-tabs" role="tablist" aria-label="Navegação da Bio">
-        <button class="bio-tab" role="tab" aria-selected="true" data-tab="links">Destaques</button>
-        <button class="bio-tab" role="tab" aria-selected="false" data-tab="servicos">Serviços</button>
-        <button class="bio-tab" role="tab" aria-selected="false" data-tab="projetos">Projetos</button>
+        <button class="bio-tab" role="tab" id="bio-tab-links" aria-controls="bio-panel-links" aria-selected="true" tabindex="0" data-tab="links">Destaques</button>
+        <button class="bio-tab" role="tab" id="bio-tab-servicos" aria-controls="bio-panel-servicos" aria-selected="false" tabindex="-1" data-tab="servicos">Serviços</button>
+        <button class="bio-tab" role="tab" id="bio-tab-projetos" aria-controls="bio-panel-projetos" aria-selected="false" tabindex="-1" data-tab="projetos">Projetos</button>
       </div>
 
       <div class="bio-content">
         <!-- Aba Destaques -->
-        <section class="bio-panel" data-panel="links">
+        <section class="bio-panel" role="tabpanel" id="bio-panel-links" aria-labelledby="bio-tab-links" tabindex="0" data-panel="links">
           <div class="bio-stack">
             <a href="https://wa.me/5527999652302?text=Ol%C3%A1%20Jeferson%2C%20vim%20da%20sua%20BIO%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es" target="_blank" rel="noopener noreferrer" class="bio-pill bio-pill--primary">
               <span class="bio-pill__icon"><i class="fa-brands fa-whatsapp"></i></span>
@@ -135,7 +155,7 @@
         </section>
 
         <!-- Aba Serviços -->
-        <section class="bio-panel" data-panel="servicos" hidden>
+        <section class="bio-panel" role="tabpanel" id="bio-panel-servicos" aria-labelledby="bio-tab-servicos" tabindex="0" data-panel="servicos" hidden>
           <div class="bio-stack">
             <a href="./servico-sites-landing-pages.html" class="bio-pill">
               <span class="bio-pill__icon"><i class="fa-solid fa-window-maximize"></i></span>
@@ -194,7 +214,7 @@
         </section>
 
         <!-- Aba Projetos -->
-        <section class="bio-panel" data-panel="projetos" hidden>
+        <section class="bio-panel" role="tabpanel" id="bio-panel-projetos" aria-labelledby="bio-tab-projetos" tabindex="0" data-panel="projetos" hidden>
           <div class="bio-stack">
             <a href="./cases.html" class="bio-pill bio-pill--primary">
               <span class="bio-pill__icon"><i class="fa-solid fa-briefcase"></i></span>

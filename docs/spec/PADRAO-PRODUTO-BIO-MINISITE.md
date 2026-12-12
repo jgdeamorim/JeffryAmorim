@@ -10,15 +10,15 @@
 - [x] Favicon em SVG (`jeferson-mark.svg`), sem 404 de `favicon.ico`.
 - [x] Um único `<h1>`: logotipo com nome acessível + texto só para leitor de tela (`.bio-sr`). Visual idêntico ao anterior (0 pixels de diferença em 390, 768 e 1440 px).
 - [ ] `rel="canonical"` (depende do domínio final do cliente; não verificado para `bio.jeffryamorim.pages.dev`).
-- [ ] JSON-LD `Person`/`ProfilePage` com `sameAs` dos links reais do cliente.
+- [x] JSON-LD `ProfilePage` + `Person` só com dados que estão na página (nome, descrição, imagem OG, `sameAs`: Instagram, LinkedIn, GitHub). A URL usa o `og:url` existente; **domínio final por cliente ainda precisa ser confirmado**.
 - [x] `apple-touch-icon` em **WebP** 180×180 opaco, sem lossy (decisão do fundador: nada de PNG). **Não verificado em iPhone real**: a documentação do web.dev só cita PNG; se o iOS ignorar o WebP, o ícone na tela inicial volta a ser uma captura de tela da página (sem prejuízo ao resto).
 - [ ] Link "pular para o conteúdo" (hoje há poucos blocos; avaliar).
 - [ ] `og:image` revisada por cliente (3 ocorrências hoje; conferir se a imagem existe e o tamanho).
 
 ## Acessibilidade e toque
 - [x] Alvos de toque ≥ 44 px, sem rolagem horizontal, sem texto cortado (5 larguras, `docs/audits/bio-audit-2026-12-12.json`).
-- [ ] Auditoria de teclado/foco e leitor de tela.
-- [ ] Contraste AA medido nos textos sobre imagem e botões.
+- [x] Teclado (medido 2026-12-12): 19 paradas de foco, todas com anel visível, ordem lógica. Abas no padrão WAI-ARIA: `tablist`/`tab`/`tabpanel`, `aria-controls`, `aria-labelledby`, rodízio de `tabindex`, setas, Home e End. **Leitor de tela real ainda não testado.**
+- [x] Contraste (medido em 390 px, 3 abas): 28 estilos de texto, 0 reais reprovados (1 apontado é o "Vamos" decorativo em contorno do rodapé, sem preenchimento). **Limite:** textos sobre foto/gradiente foram medidos contra a cor de fundo, não contra a imagem; esses precisam de revisão visual.
 - [ ] `prefers-reduced-motion` e modo escuro.
 
 ## Conteúdo e conversão

@@ -14,13 +14,34 @@
     setTimeout(() => toast.classList.remove('is-visible'), 2200);
   }
 
-  tabs.forEach((tab) => {
-    tab.addEventListener('click', () => {
-      const target = tab.dataset.tab;
-      tabs.forEach((t) => t.setAttribute('aria-selected', String(t === tab)));
-      panels.forEach((p) => {
-        p.hidden = p.dataset.panel !== target;
-      });
+  const tabList = Array.from(tabs);
+
+  function activateTab(tab, moveFocus) {
+    const target = tab.dataset.tab;
+    tabList.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+    });
+    panels.forEach((p) => {
+      p.hidden = p.dataset.panel !== target;
+    });
+    if (moveFocus) tab.focus();
+  }
+
+  tabList.forEach((tab, index) => {
+    tab.addEventListener('click', () => activateTab(tab, false));
+    tab.addEventListener('keydown', (ev) => {
+      const last = tabList.length - 1;
+      const next = {
+        ArrowRight: index === last ? 0 : index + 1,
+        ArrowLeft: index === 0 ? last : index - 1,
+        Home: 0,
+        End: last,
+      }[ev.key];
+      if (next === undefined) return;
+      ev.preventDefault();
+      activateTab(tabList[next], true);
     });
   });
 

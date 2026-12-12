@@ -173,6 +173,24 @@ html, body {
   text-align: center;
 }
 
+.bio-title {
+  margin: 0;
+  font: inherit;
+  line-height: inherit;
+}
+
+.bio-sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
 .bio-wordmark {
   display: inline-block;
   width: 99px;

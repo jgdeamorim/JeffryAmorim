@@ -1,0 +1,33 @@
+# Padrão de produto — BIO mini-site (checklist de qualidade por cliente)
+
+- Data: 2026-12-12
+- Contexto: a página `public/bio.html` é a referência para o produto "mini-site BIO" que Jeferson desenvolverá para outras pessoas. Cada entrega deve cumprir este checklist.
+- Legenda: `[x]` já na página de referência (medido) · `[ ]` pendente na referência ou a definir por cliente.
+
+## Base técnica
+- [x] `lang="pt-BR"`, `viewport` com `viewport-fit=cover`, `theme-color`.
+- [x] `<title>` e `meta description`; Open Graph e `twitter:card`.
+- [x] Favicon em SVG (`jeferson-mark.svg`), sem 404 de `favicon.ico`.
+- [x] Um único `<h1>`: logotipo com nome acessível + texto só para leitor de tela (`.bio-sr`). Visual idêntico ao anterior (0 pixels de diferença em 390, 768 e 1440 px).
+- [ ] `rel="canonical"` (depende do domínio final do cliente; não verificado para `bio.jeffryamorim.pages.dev`).
+- [ ] JSON-LD `Person`/`ProfilePage` com `sameAs` dos links reais do cliente.
+- [ ] `apple-touch-icon` (PNG exigido pelo iOS; imagem do widget/frontend: SVG ou WebP, então decidir exceção).
+- [ ] Link "pular para o conteúdo" (hoje há poucos blocos; avaliar).
+- [ ] `og:image` revisada por cliente (3 ocorrências hoje; conferir se a imagem existe e o tamanho).
+
+## Acessibilidade e toque
+- [x] Alvos de toque ≥ 44 px, sem rolagem horizontal, sem texto cortado (5 larguras, `docs/audits/bio-audit-2026-12-12.json`).
+- [ ] Auditoria de teclado/foco e leitor de tela.
+- [ ] Contraste AA medido nos textos sobre imagem e botões.
+- [ ] `prefers-reduced-motion` e modo escuro.
+
+## Conteúdo e conversão
+- [x] Links de contato por cliente (WhatsApp com mensagem pré-preenchida, Instagram).
+- [ ] Nenhum dado, número, case ou depoimento inventado; tudo vem do cliente e é aprovado por ele.
+- [ ] Evento de clique por link (sem dados pessoais), para o cliente medir.
+- [ ] Domínio próprio ou subdomínio do cliente configurado e verificado.
+
+## Entrega
+- [ ] Auditoria Playwright (`tools/mobile_audit_playwright.py`) verde antes de entregar.
+- [ ] Imagens só SVG ou WebP de boa qualidade.
+- [ ] Documento curto de entrega: o que foi feito, como editar, quem hospeda.

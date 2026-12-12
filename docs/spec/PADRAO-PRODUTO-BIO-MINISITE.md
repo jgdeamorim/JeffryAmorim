@@ -11,7 +11,7 @@
 - [x] Um único `<h1>`: logotipo com nome acessível + texto só para leitor de tela (`.bio-sr`). Visual idêntico ao anterior (0 pixels de diferença em 390, 768 e 1440 px).
 - [ ] `rel="canonical"` (depende do domínio final do cliente; não verificado para `bio.jeffryamorim.pages.dev`).
 - [ ] JSON-LD `Person`/`ProfilePage` com `sameAs` dos links reais do cliente.
-- [ ] `apple-touch-icon` (PNG exigido pelo iOS; imagem do widget/frontend: SVG ou WebP, então decidir exceção).
+- [x] `apple-touch-icon` em **WebP** 180×180 opaco, sem lossy (decisão do fundador: nada de PNG). **Não verificado em iPhone real**: a documentação do web.dev só cita PNG; se o iOS ignorar o WebP, o ícone na tela inicial volta a ser uma captura de tela da página (sem prejuízo ao resto).
 - [ ] Link "pular para o conteúdo" (hoje há poucos blocos; avaliar).
 - [ ] `og:image` revisada por cliente (3 ocorrências hoje; conferir se a imagem existe e o tamanho).
 

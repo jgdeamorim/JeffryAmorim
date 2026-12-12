@@ -1,0 +1,49 @@
+{
+ "pagina": "/bio.html",
+ "data": "2026-12-12",
+ "motivo": "reauditoria: 3 timeouts anteriores eram do servidor local sem memória",
+ "viewports": {
+  "android_360": {
+   "docOverflowX": 0,
+   "overflowingCount": 0,
+   "smallTargetsCount": 0,
+   "textIssuesCount": 0,
+   "smallInputs": [],
+   "erros_console": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)"
+   ]
+  },
+  "iphone_390": {
+   "docOverflowX": 0,
+   "overflowingCount": 0,
+   "smallTargetsCount": 0,
+   "textIssuesCount": 0,
+   "smallInputs": [],
+   "erros_console": []
+  },
+  "pixel_412": {
+   "docOverflowX": 0,
+   "overflowingCount": 0,
+   "smallTargetsCount": 0,
+   "textIssuesCount": 0,
+   "smallInputs": [],
+   "erros_console": []
+  },
+  "ipad_768": {
+   "docOverflowX": 0,
+   "overflowingCount": 0,
+   "smallTargetsCount": 0,
+   "textIssuesCount": 0,
+   "smallInputs": [],
+   "erros_console": []
+  },
+  "desktop_1440": {
+   "docOverflowX": 0,
+   "overflowingCount": 0,
+   "smallTargetsCount": 0,
+   "textIssuesCount": 0,
+   "smallInputs": [],
+   "erros_console": []
+  }
+ }
+}

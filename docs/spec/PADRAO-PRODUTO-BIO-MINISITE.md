@@ -25,7 +25,7 @@
 ## Conteúdo e conversão
 - [x] Links de contato por cliente (WhatsApp com mensagem pré-preenchida, Instagram).
 - [ ] Nenhum dado, número, case ou depoimento inventado; tudo vem do cliente e é aprovado por ele.
-- [ ] Evento de clique por link (sem dados pessoais), para o cliente medir.
+- [x] Evento de clique por link (sem dados pessoais), para o cliente medir. (sendBeacon -> /api/events -> D1 jeffrydev_events; só página, id do link e aba; respeita DNT/GPC; sem IP, UA ou cookie)
 - [ ] Domínio próprio ou subdomínio do cliente configurado e verificado.
 
 ## Entrega

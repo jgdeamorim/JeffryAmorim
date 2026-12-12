@@ -95,3 +95,26 @@
     if (e.target === dialog) dialog.close();
   });
 })();
+
+// Eventos de clique (sem dados pessoais): envia só página, id do link e aba.
+// Respeita Do Not Track / Global Privacy Control. Não usa cookie nem id de visitante.
+(() => {
+  if (navigator.doNotTrack === '1' || navigator.globalPrivacyControl) return;
+  const linkId = (a) => {
+    let u;
+    try { u = new URL(a.getAttribute('href'), location.href); } catch { return null; }
+    if (u.hostname === 'wa.me') return 'whatsapp';
+    if (u.origin !== location.origin) return u.hostname.replace(/^(www\.|m\.)/, '').replace(/\.[a-z]+$/, '');
+    const name = u.pathname.split('/').pop().replace(/\.html$/, '');
+    return name || null;
+  };
+  document.addEventListener('click', (e) => {
+    const a = e.target instanceof Element ? e.target.closest('a[href]') : null;
+    if (!a || a.getAttribute('href').startsWith('#')) return;
+    const link = linkId(a);
+    if (!link) return;
+    const tab = a.closest('[data-panel]')?.getAttribute('data-panel') || null;
+    const body = JSON.stringify({ page: 'bio', link, tab });
+    try { navigator.sendBeacon('/api/events', new Blob([body], { type: 'application/json' })); } catch { /* ignora */ }
+  }, { capture: true });
+})();

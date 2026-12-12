@@ -19,7 +19,8 @@
 - [x] Alvos de toque ≥ 44 px, sem rolagem horizontal, sem texto cortado (5 larguras, `docs/audits/bio-audit-2026-12-12.json`).
 - [x] Teclado (medido 2026-12-12): 19 paradas de foco, todas com anel visível, ordem lógica. Abas no padrão WAI-ARIA: `tablist`/`tab`/`tabpanel`, `aria-controls`, `aria-labelledby`, rodízio de `tabindex`, setas, Home e End. **Leitor de tela real ainda não testado.**
 - [x] Contraste (medido em 390 px, 3 abas): 28 estilos de texto, 0 reais reprovados (1 apontado é o "Vamos" decorativo em contorno do rodapé, sem preenchimento). **Limite:** textos sobre foto/gradiente foram medidos contra a cor de fundo, não contra a imagem; esses precisam de revisão visual.
-- [ ] `prefers-reduced-motion` e modo escuro.
+- [x] `prefers-reduced-motion` (medido 2026-12-12, emulando `reduce`): 0 elementos com transição ou animação contínua (antes: 4, entre abas e aviso). Regra de segurança global no fim de `bio.css`.
+- [x] Esquema escuro: a bio é **escura por padrão** (fundo `#000000`); declarado `color-scheme: dark` no CSS e `<meta name="color-scheme" content="dark">`, para controles nativos e barras de rolagem. **Não há tema claro**: se o produto precisar oferecer um, é decisão de design por cliente.
 
 ## Conteúdo e conversão
 - [x] Links de contato por cliente (WhatsApp com mensagem pré-preenchida, Instagram).

@@ -1,4 +1,5 @@
 :root {
+  color-scheme: dark;
   --bio-bg: #000000;
   --bio-backdrop: #0b0d0c;
   --bio-surface: #0e1311;
@@ -643,4 +644,11 @@ html, body {
 @media (prefers-reduced-motion: reduce) {
   .bio-status-dot { animation: none; }
   .bio-pill, .bio-bento-card, .bio-social-link, .bio-icon-btn { transition: none; }
+  /* Rede de segurança: qualquer animação/transição futura respeita a preferência. */
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

@@ -267,11 +267,25 @@ def run_audit(base_url: str, output_path: Path | None):
                 try:
                     page.goto(base_url.rstrip("/") + "/", wait_until="networkidle", timeout=20000)
                     page.wait_for_timeout(300)
+                    # "Testar Agentes" (modal comparativo) — o dock agora abre a Lane, não este modal.
+                    page.evaluate("() => document.querySelector('.agents-test-link')?.click()")
+                    page.wait_for_timeout(500)
+                    report["modal"][vp["name"]] = page.evaluate(MODAL_AUDIT_JS)
+                    # Widget "Falar com Agente" (Lane): painel dentro do viewport, ao abrir pelo dock.
+                    page.goto(base_url.rstrip("/") + "/", wait_until="networkidle", timeout=20000)
+                    page.wait_for_timeout(300)
                     dock = page.locator(".agents-dock")
                     if dock.count() > 0:
                         dock.first.click()
-                        page.wait_for_timeout(350)
-                        report["modal"][vp["name"]] = page.evaluate(MODAL_AUDIT_JS)
+                        page.wait_for_selector("#support-widget.is-open, #support-widget:not([hidden])", timeout=6000)
+                        page.wait_for_timeout(500)
+                        report.setdefault("widget", {})[vp["name"]] = page.evaluate(
+                            """() => { const w = document.querySelector('#support-widget'); if (!w) return {open:false};
+                            const r = w.getBoundingClientRect(); const small = [...w.querySelectorAll('button,a,input,textarea')]
+                            .filter(e => { const b = e.getBoundingClientRect(); return b.width && (b.height < 44 || b.width < 44); }).length;
+                            return {open:true, fits: r.left >= 0 && r.top >= 0 && r.right <= innerWidth + 1 && r.bottom <= innerHeight + 1,
+                            rect:[Math.round(r.left),Math.round(r.top),Math.round(r.right),Math.round(r.bottom)], smallTargets: small,
+                            hScroll: document.documentElement.scrollWidth > innerWidth}; }""")
                 except Exception as exc:
                     report["modal"][vp["name"]] = {"error": str(exc)}
 

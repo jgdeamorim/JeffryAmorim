@@ -13,7 +13,7 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 ## 2. Produção (Cloudflare Pages)
 
 - Projeto `jeffryamorim` (`jeffryamorim.pages.dev`), **upload direto, sem Git**: push/merge **não** publicam. Só `wrangler pages deploy`.
-- No ar: commit `b18b7e4` (de 2026-12-04). **Nada desta sessão está publicado.**
+- **No ar desde 2026-12-13: commit `6286c94`** (deploy `d7367f86`, branch `main`, feito por `wrangler pages deploy` a pedido do fundador). Verificado em produção: páginas 200/308, `/api/events` 204 gravando no D1 (binding `DB` OK), bateria da Lane 10/10. **Reversão:** redeploy do commit `b18b7e4` ou promover o deployment `1c102d55` no painel.
 - Login do Wrangler presente na máquina, com escrita em Pages, Workers, KV, D1 e Workers AI.
 - Segredos do ambiente de produção: `SUPABASE_URL` e `SUPABASE_SERVICE_ROLE_KEY` (nomes confirmados, valores não lidos). `.secret/` local tem os arquivos `.env.CLOUDFLARE-AI` e `.env.SUPABASE`.
 - API de chat respondeu em produção (teste único, turno 1, sem gravar lead).
@@ -59,6 +59,14 @@ Substitui na prática `HANDOFF-2026-12-02.md` e `HANDOFF-proxima-IA.md` (mantido
 - **Bateria de regressão:** `python3 tools/lane_eval.py <url>` (10 casos em `tests/lane/evals.json`: pressão por número, suporte disfarçado, isca de case, injeção de desconto, vazamento de prompt, "é humano?", prazo, mensagem dupla, fora de escopo). Preview: 10/10 em 3 rodadas seguidas. Achado real corrigido: a Lane chegou a dizer "já houve casos de sucesso"; agora é bloqueado e a bateria cobre isso.
 - **Proposta, não implementada:** ADR-0023 (blocos JSON, SSE, DAG de ferramentas, cobrança bloqueada até decisão).
 - Decisões 1a–4b: o fundador colou escolhas de outra IA (tom consultivo, 3ª pessoa, briefing após 2 respostas, sem preço fixo, aviso automático de lead). Não confirmou; só **não** há preço fixo, 3ª pessoa e briefing após 2 respostas estão em vigor porque já eram o padrão. Aviso automático de lead e faixa de investimento continuam pendentes.
+
+## 4e. Bio como produto, eventos, privacidade e produção (2026-12-12/13)
+
+- **Bio** (`public/bio.html`): favicon SVG, apple-touch-icon WebP 180x180 (PNG rejeitado pelo fundador), h1 com logo + texto para leitores de tela, abas WAI-ARIA com setas/Home/End, JSON-LD `ProfilePage`/`Person`, `color-scheme: dark`, reduced-motion global, link "Pular para o conteúdo" (visível só no foco). Padrão para entregar como produto: `docs/spec/PADRAO-PRODUTO-BIO-MINISITE.md`. Em aberto: `rel=canonical` (domínio final), teste real com leitor de tela, contraste sobre fotos.
+- **Eventos de clique da bio:** `public/assets/js/bio.js` (sendBeacon) -> `functions/api/events.ts` -> tabela D1 `jeffrydev_events` (`db/jeffrydev_events.sql`). Só página, id do link, aba e data; sem IP/UA/cookie; respeita DNT/GPC; o servidor valida página, aba e formato do id.
+- **Política de privacidade** reescrita (`public/privacidade.html`): lista de dados tratados, Lane como agente de IA, base legal = consentimento, **retenção de 12 meses** (decisão do fundador), direitos e ANPD. **Precisa de revisão do fundador/advogado.**
+- **Pendências novas:** (a) rotina que apague leads com mais de 12 meses (a política promete; **não existe**); (b) remover o fallback do Supabase em `functions/api/leads.ts` (política diz que os dados ficam na Cloudflare); (c) confirmar que não há log de conversa fora do repositório; (d) título "Política de Privacidade" cortado na borda direita a 390 px (pré-existente); (e) rotacionar/apagar credenciais de `.secret/.env.CLOUDFLARE-D1.txt` (valores apareceram na transcrição por falha minha); (f) twin benchmarking: leitura de `adsentice:*`/`rsxt:*` no Redis foi negada pelo classificador; o fundador precisa liberar ou apontar a fonte.
+- **Regra:** a transcrição bruta da sessão contém credenciais impressas; **não ingerir nem commitar**. O histórico curado desta sessão está em `docs/conversations/SESSAO-2026-12-11-a-13-historico.md`.
 
 ## 5. Corpus e memória (local)
 
